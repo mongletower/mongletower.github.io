@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>確率情報 · モングルタワー</title>
+<link rel="alternate" hreflang="ko" href="../ko/odds.html">
+<link rel="alternate" hreflang="en" href="../en/odds.html">
+<link rel="alternate" hreflang="ja" href="../ja/odds.html">
+<link rel="alternate" hreflang="zh-Hant" href="../zh-Hant/odds.html">
+<link rel="alternate" hreflang="zh-Hans" href="../zh-Hans/odds.html">
+<link rel="alternate" hreflang="th" href="../th/odds.html">
+<link rel="alternate" hreflang="vi" href="../vi/odds.html">
+<link rel="alternate" hreflang="id" href="../id/odds.html">
+<link rel="alternate" hreflang="es" href="../es/odds.html">
+<link rel="alternate" hreflang="pt-BR" href="../pt/odds.html">
+<link rel="alternate" hreflang="de" href="../de/odds.html">
+<link rel="alternate" hreflang="fr" href="../fr/odds.html">
+<style>
+:root{--bg:#fbf7ff;--card:#fff;--ink:#3a2a4a;--sub:#7d6c8e;--pink:#e0559a;--line:#eadff3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Hiragino Sans','Noto Sans JP','PingFang TC','PingFang SC','Noto Sans Thai',sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.top{max-width:880px;margin:0 auto;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.brand{font-weight:800;color:var(--pink);text-decoration:none;font-size:19px;margin-right:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{padding:4px 11px;border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px;background:#f4ecfa}
+nav a[aria-current]{background:var(--pink);color:#fff}
+details{font-size:14px;width:100%}
+summary{cursor:pointer;color:var(--sub)}
+.langs{display:flex;flex-wrap:wrap;gap:4px 12px;padding:6px 0 2px}
+.langs a[aria-current]{font-weight:800}
+main{max-width:880px;margin:16px auto;padding:22px 24px;background:var(--card);border-radius:18px;box-shadow:0 2px 12px rgba(80,40,120,.08)}
+h1{font-size:24px;line-height:1.35;margin:0 0 8px;color:var(--pink)}
+h2{font-size:18px;margin:14px 0 4px}
+p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+p.li{padding-left:1.1em;text-indent:-1.1em}
+.gap{height:10px}
+.c{color:var(--c);color:color-mix(in srgb,var(--c) 70%,#2a1240)}
+.s{font-size:13px;color:var(--sub)}
+.l{font-size:18px}
+a{color:#7a3fbf}
+footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-size:13px}
+@media (max-width:520px){main{margin:10px 8px;padding:16px}h1{font-size:21px}}
+</style>
+</head>
+<body>
+<header><div class="top">
+<a class="brand" href="index.html">モングルタワー</a>
+<nav><a href="index.html">お問い合わせ</a><a href="odds.html" aria-current="page">確率情報</a><a href="terms.html">利用規約</a><a href="privacy.html">プライバシーポリシー</a><a href="delete.html">アカウント削除</a></nav>
+<details><summary>言語 · 日本語</summary><div class="langs"><a href="../ko/odds.html" lang="ko">한국어</a><a href="../en/odds.html" lang="en">English</a><a href="../ja/odds.html" lang="ja" aria-current="true">日本語</a><a href="../zh-Hant/odds.html" lang="zh-Hant">繁體中文</a><a href="../zh-Hans/odds.html" lang="zh-Hans">简体中文</a><a href="../th/odds.html" lang="th">ไทย</a><a href="../vi/odds.html" lang="vi">Tiếng Việt</a><a href="../id/odds.html" lang="id">Bahasa Indonesia</a><a href="../es/odds.html" lang="es">Español</a><a href="../pt/odds.html" lang="pt-BR">Português (Brasil)</a><a href="../de/odds.html" lang="de">Deutsch</a><a href="../fr/odds.html" lang="fr">Français</a></div></details>
+</div></header>
+<main>
+<h1>確率情報</h1>
+<p><span class="s">始めたばかりのアカウントを基準に計算しています。ゲーム内の確率画面では、今持っているものと天井の回数に合わせて表示します。</span></p>
+<div class="gap"></div>
+<p>確率型アイテムの確率公開（すべての値はこのバージョンの計算そのまま）</p>
+<div class="gap"></div>
+<h2>装備召喚</h2>
+<p><span class="c" style="--c:#ffc94d">不滅 0.05%</span>  <span class="c" style="--c:#22d3b0">超越 0.25%</span>  <span class="c" style="--c:#ff4058">神話 0.9%</span>  <span class="c" style="--c:#ffb51e">伝説 2.5%</span>  <span class="c" style="--c:#a463ff">英雄 8%</span>  <span class="c" style="--c:#4f95ff">希少 17%</span>  <span class="c" style="--c:#62c94a">高級 31.3%</span>  <span class="c" style="--c:#a9a3b8">一般 40%</span></p>
+<p>80回以内に伝説以上が出なければ、次は伝説</p>
+<div class="gap"></div>
+<h2>キャラクター召喚</h2>
+<p><span class="c" style="--c:#ffb51e">伝説 2%</span>  <span class="c" style="--c:#a463ff">英雄 8%</span>  <span class="c" style="--c:#4f95ff">希少 15%</span>  <span class="c" style="--c:#62c94a">高級 30%</span>  <span class="c" style="--c:#a9a3b8">一般 45%</span></p>
+<p>80回以内に伝説以上が出なければ、次は伝説</p>
+<div class="gap"></div>
+<p><b>遺物 · ペット召喚</b>（所持済みは除外され、残りの等級で分け合います）</p>
+<p><span class="c" style="--c:#ffc94d">不滅 0.3%</span>  <span class="c" style="--c:#ff4058">神話 1.7%</span>  <span class="c" style="--c:#ffb51e">伝説 5%</span>  <span class="c" style="--c:#a463ff">英雄 13%</span>  <span class="c" style="--c:#4f95ff">希少 30%</span>  <span class="c" style="--c:#a9a3b8">一般 50%</span></p>
+<div class="gap"></div>
+<h2>古びた装備箱</h2>
+<p><span class="c" style="--c:#4f95ff">希少 5%</span>  <span class="c" style="--c:#62c94a">高級 25%</span>  <span class="c" style="--c:#a9a3b8">一般 70%</span></p>
+<h2>一般装備箱</h2>
+<p><span class="c" style="--c:#a463ff">英雄 2%</span>  <span class="c" style="--c:#4f95ff">希少 11%</span>  <span class="c" style="--c:#62c94a">高級 32%</span>  <span class="c" style="--c:#a9a3b8">一般 55%</span></p>
+<h2>高級装備箱</h2>
+<p><span class="c" style="--c:#ffb51e">伝説 0.5%</span>  <span class="c" style="--c:#a463ff">英雄 4.5%</span>  <span class="c" style="--c:#4f95ff">希少 15%</span>  <span class="c" style="--c:#62c94a">高級 32%</span>  <span class="c" style="--c:#a9a3b8">一般 48%</span></p>
+<h2>最高級装備箱</h2>
+<p><span class="c" style="--c:#22d3b0">超越 0.1%</span>  <span class="c" style="--c:#ff4058">神話 0.4%</span>  <span class="c" style="--c:#ffb51e">伝説 2%</span>  <span class="c" style="--c:#a463ff">英雄 6%</span>  <span class="c" style="--c:#4f95ff">希少 16%</span>  <span class="c" style="--c:#62c94a">高級 31.5%</span>  <span class="c" style="--c:#a9a3b8">一般 44%</span></p>
+<h2>伝説の宝箱</h2>
+<p><span class="c" style="--c:#ffc94d">不滅 0.05%</span>  <span class="c" style="--c:#22d3b0">超越 0.25%</span>  <span class="c" style="--c:#ff4058">神話 0.9%</span>  <span class="c" style="--c:#ffb51e">伝説 2.5%</span>  <span class="c" style="--c:#a463ff">英雄 8%</span>  <span class="c" style="--c:#4f95ff">希少 17%</span>  <span class="c" style="--c:#62c94a">高級 31.3%</span>  <span class="c" style="--c:#a9a3b8">一般 40%</span></p>
+<div class="gap"></div>
+<h2>装備合成</h2>
+<p>同じ等級の装備を集めて、1つ上の等級の装備を1個作ります（種類はランダム）。</p>
+<p>失敗すると入れた装備の半分（切り捨て）が戻り、その等級の次の成功確率が上がります。</p>
+<div class="gap"></div>
+<p><span class="c" style="--c:#a9a3b8">一般</span> 3個 &gt; <span class="c" style="--c:#62c94a">高級</span>  成功 100%（失敗1回ごとに +10%、現在 100%）</p>
+<p><span class="c" style="--c:#62c94a">高級</span> 3個 &gt; <span class="c" style="--c:#4f95ff">希少</span>  成功 70%（失敗1回ごとに +10%、現在 70%）</p>
+<p><span class="c" style="--c:#4f95ff">希少</span> 4個 &gt; <span class="c" style="--c:#a463ff">英雄</span>  成功 50%（失敗1回ごとに +10%、現在 50%） · エッセンス 1 · 結晶 0</p>
+<p><span class="c" style="--c:#a463ff">英雄</span> 5個 &gt; <span class="c" style="--c:#ffb51e">伝説</span>  成功 30%（失敗1回ごとに +10%、現在 30%） · エッセンス 3 · 結晶 5</p>
+<p><span class="c" style="--c:#ffb51e">伝説</span> 5個 &gt; <span class="c" style="--c:#ff4058">神話</span>  成功 30%（失敗1回ごとに +10%、現在 30%） · エッセンス 5 · 結晶 20</p>
+<p><span class="c" style="--c:#ff4058">神話</span> 5個 &gt; <span class="c" style="--c:#22d3b0">超越</span>  成功 25%（失敗1回ごとに +10%、現在 25%） · エッセンス 15 · 結晶 60</p>
+<p><span class="c" style="--c:#22d3b0">超越</span> 5個 &gt; <span class="c" style="--c:#ffc94d">不滅</span>  成功 20%（失敗1回ごとに +10%、現在 20%） · エッセンス 40 · 結晶 150</p>
+<div class="gap"></div>
+<p>作られる装備の部位：武器 40% · 防具 30% · アクセサリー 30%、種類は部位内で同確率</p>
+<div class="gap"></div>
+<h2>キャラクター召喚の確率</h2>
+<p><b>等級別確率</b>  （基本確率 / 天井込みの実際の平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>天井</b>  80回以内に伝説以上が出なければ、次は伝説確定。伝説以上が出ると0から数え直し</p>
+<p><b>マイレージ</b>  1回1点、300点で伝説キャラクター選択券</p>
+<p><b>同じ等級内では均等</b> · 所持キャラは突破 +1</p>
+<div class="gap"></div>
+<p><b>個別確率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ルーク   9%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ミナ   9%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  トト   9%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  シルヴィ   9%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ルル   9%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  エリン   6%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  カヤ   6%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  バウ   6%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ベラ   6%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  マリン   6%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  アイビー   3%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  イグニス   3%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ドダム   3%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  アルテ   3%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ナヤ   3%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  シルフィア   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  カエン   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ロカ   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  セレナ   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  シリン   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  シエル   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  イフリア   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  テラ   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  アルジェン   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ノクス   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
+<div class="gap"></div>
+<h2>装備召喚の確率</h2>
+<p><b>等級別確率</b>  （基本確率 / 天井込みの実際の平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>天井</b>  80回以内に伝説以上が出なければ、次は伝説確定。伝説以上が出ると0から数え直し</p>
+<p><b>マイレージ</b>  1回1点、1000点で不滅装備選択券</p>
+<p><b>部位</b>  武器 40% · 防具 30% · アクセサリー 30%  · 部位内で種類は均等</p>
+<div class="gap"></div>
+<p><b>個別確率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  剣（一般）   1.6%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  大剣（一般）   1.6%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  短剣（一般）   1.6%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  手裏剣（一般）   1.6%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  弓（一般）   1.6%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  クロスボウ（一般）   1.6%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  杖（一般）   1.6%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ワンド（一般）   1.6%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  オーブ（一般）   1.6%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  聖典（一般）   1.6%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ローブ（一般）   4%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  布の鎧（一般）   4%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  チェインメイル（一般）   4%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  指輪（一般）   4%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ネックレス（一般）   4%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ブレスレット（一般）   4%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  剣（高級）   1.25%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  大剣（高級）   1.25%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  短剣（高級）   1.25%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  手裏剣（高級）   1.25%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  弓（高級）   1.25%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  クロスボウ（高級）   1.25%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  杖（高級）   1.25%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ワンド（高級）   1.25%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  オーブ（高級）   1.25%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  聖典（高級）   1.25%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ローブ（高級）   3.13%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  布の鎧（高級）   3.13%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  チェインメイル（高級）   3.13%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  指輪（高級）   3.13%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ネックレス（高級）   3.13%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ブレスレット（高級）   3.13%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  剣（希少）   0.68%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  大剣（希少）   0.68%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  短剣（希少）   0.68%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  手裏剣（希少）   0.68%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  弓（希少）   0.68%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  クロスボウ（希少）   0.68%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  杖（希少）   0.68%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ワンド（希少）   0.68%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  オーブ（希少）   0.68%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  聖典（希少）   0.68%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ローブ（希少）   1.7%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  布の鎧（希少）   1.7%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  チェインメイル（希少）   1.7%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  指輪（希少）   1.7%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ネックレス（希少）   1.7%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ブレスレット（希少）   1.7%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  剣（英雄）   0.32%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  大剣（英雄）   0.32%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  短剣（英雄）   0.32%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  手裏剣（英雄）   0.32%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  弓（英雄）   0.32%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  クロスボウ（英雄）   0.32%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  杖（英雄）   0.32%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ワンド（英雄）   0.32%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  オーブ（英雄）   0.32%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  聖典（英雄）   0.32%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ローブ（英雄）   0.8%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  布の鎧（英雄）   0.8%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  チェインメイル（英雄）   0.8%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  指輪（英雄）   0.8%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ネックレス（英雄）   0.8%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ブレスレット（英雄）   0.8%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  剣（伝説）   0.1%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  大剣（伝説）   0.1%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  短剣（伝説）   0.1%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  手裏剣（伝説）   0.1%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  弓（伝説）   0.1%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  クロスボウ（伝説）   0.1%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  杖（伝説）   0.1%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ワンド（伝説）   0.1%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  オーブ（伝説）   0.1%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  聖典（伝説）   0.1%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ローブ（伝説）   0.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  布の鎧（伝説）   0.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  チェインメイル（伝説）   0.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  指輪（伝説）   0.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ネックレス（伝説）   0.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ブレスレット（伝説）   0.25%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  剣（神話）   0.036%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  大剣（神話）   0.036%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  短剣（神話）   0.036%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  手裏剣（神話）   0.036%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  弓（神話）   0.036%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  クロスボウ（神話）   0.036%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  杖（神話）   0.036%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  ワンド（神話）   0.036%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  オーブ（神話）   0.036%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  聖典（神話）   0.036%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  ローブ（神話）   0.09%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  布の鎧（神話）   0.09%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  チェインメイル（神話）   0.09%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  指輪（神話）   0.09%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  ネックレス（神話）   0.09%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  ブレスレット（神話）   0.09%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  剣（超越）   0.01%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  大剣（超越）   0.01%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  短剣（超越）   0.01%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  手裏剣（超越）   0.01%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  弓（超越）   0.01%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  クロスボウ（超越）   0.01%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  杖（超越）   0.01%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  ワンド（超越）   0.01%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  オーブ（超越）   0.01%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  聖典（超越）   0.01%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  ローブ（超越）   0.025%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  布の鎧（超越）   0.025%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  チェインメイル（超越）   0.025%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  指輪（超越）   0.025%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  ネックレス（超越）   0.025%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  ブレスレット（超越）   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  剣（不滅）   0.002%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  大剣（不滅）   0.002%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  短剣（不滅）   0.002%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  手裏剣（不滅）   0.002%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  弓（不滅）   0.002%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  クロスボウ（不滅）   0.002%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  杖（不滅）   0.002%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ワンド（不滅）   0.002%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  オーブ（不滅）   0.002%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  聖典（不滅）   0.002%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ローブ（不滅）   0.005%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  布の鎧（不滅）   0.005%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  チェインメイル（不滅）   0.005%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  指輪（不滅）   0.005%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ネックレス（不滅）   0.005%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ブレスレット（不滅）   0.005%</p>
+<div class="gap"></div>
+<p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
+<div class="gap"></div>
+<h2>遺物召喚の確率</h2>
+<p><b>等級別確率</b>  （基本 / 残り数 / 現在の確率 / 1個あたり現在）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>   50%  /  24個  /  50%  /  2.08%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>   30%  /  20個  /  30%  /  1.5%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   13%  /  16個  /  13%  /  0.8125%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>   5%  /  12個  /  5%  /  0.4167%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   1.7%  /  12個  /  1.7%  /  0.1417%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>   0.3%  /  12個  /  0.3%  /  0.025%</p>
+<div class="gap"></div>
+<p><b>ルール</b>  すでに持っている遺物は再び出ません。すべて集めた等級は除外され、残りの等級で基本確率の比率どおりに分けます（現在の確率 = 基本 × 100 / 残り等級の基本の合計）。同じ等級内では均等。天井·マイレージなし、最大96回ですべて集まります</p>
+<div class="gap"></div>
+<p><b>一覧</b>  （現在の確率、所持品は[所持]）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  草の指輪  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  野花のブレスレット  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  新芽のヘアピン  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  露のしずく  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  火種の指輪  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  炎のお守り  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  炭火のランプ  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  赤い羽根  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  風の羽根  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  疾風のブーツ  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  かざぐるま  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  口笛の笛  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  鋼の盾  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  鋼の兜  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  鋼の籠手  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  鋼のベルト  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  四つ葉のクローバー  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  幸運のコイン  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  蹄鉄  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  幸運のサイコロ  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  古い地図  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  冒険者のコンパス  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  革のリュック  2.08%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  冒険日誌  2.08%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  太陽のスカラベ  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  砂時計  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  砂漠のバラ  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  オアシスの水筒  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  氷の結晶  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  霜の王冠  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  雪の花のブローチ  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  氷河の盾  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  毒しずくのネックレス  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  毒の小瓶  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  毒グモの指輪  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  沼のともしび  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  水晶玉  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  水晶の笏  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  水晶のイヤリング  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  水晶の鏡  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  雲のマント  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  雷の羽根  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  虹のかけら  1.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  流れ星の瓶  1.5%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  真珠のネックレス  0.8125%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  珊瑚の王冠  0.8125%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  人魚のウロコ  0.8125%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  深海のともしび  0.8125%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  月光の指輪  0.8125%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  銀のハープ  0.8125%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  夜のヴェール  0.8125%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  月の涙  0.8125%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  精霊の笛  0.8125%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  木の葉の王冠  0.8125%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  花のエッセンス  0.8125%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  古木の杖  0.8125%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  名匠のハンマー  0.8125%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  炎の金床  0.8125%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  真鍮の歯車  0.8125%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  魔法の砥石  0.8125%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  竜の心臓  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  竜のウロコ  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  竜の爪  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  竜の瞳  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  魔王の角  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  魔王の指輪  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  魔王のマント  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  魔王の笏  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  世界樹の葉  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  世界樹の種  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  世界樹の花  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  世界樹の根  0.4167%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  天空の翼  0.1417%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  天空の剣  0.1417%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  天使の輪  0.1417%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  空の鍵  0.1417%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  時の歯車  0.1417%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  永遠の砂  0.1417%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  時計塔の鍵  0.1417%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  時の瞳  0.1417%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  黄金の王冠  0.1417%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  黄金の天秤  0.1417%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  黄金の笏  0.1417%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  黄金の聖杯  0.1417%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  星の心臓  0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  星座の羽根  0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  銀河のコンパス  0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  流星の王冠  0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  覇王の鞘  0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  血の盟約書  0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  闘神の兜  0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  覇王の印章  0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  永劫の鍵  0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  賢者の石  0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  幸運の聖杯  0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  鍛冶神のハンマー  0.025%</p>
+<div class="gap"></div>
+<p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
+<div class="gap"></div>
+<h2>ペット召喚の確率</h2>
+<p><b>等級別確率</b>  （基本 / 残り数 / 現在の確率 / 1個あたり現在）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>   50%  /  30個  /  50%  /  1.67%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>   30%  /  24個  /  30%  /  1.25%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   13%  /  18個  /  13%  /  0.7222%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>   5%  /  12個  /  5%  /  0.4167%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   1.7%  /  6個  /  1.7%  /  0.2833%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>   0.3%  /  6個  /  0.3%  /  0.05%</p>
+<div class="gap"></div>
+<p><b>ルール</b>  すでに持っているペットは再び出ません。すべて集めた等級は除外され、残りの等級で基本確率の比率どおりに分けます（現在の確率 = 基本 × 100 / 残り等級の基本の合計）。同じ等級内では均等。天井·マイレージなし、最大96回ですべて集まります</p>
+<div class="gap"></div>
+<p><b>一覧</b>  （現在の確率、所持品は[所持]）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ひよこ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  子ウサギ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  リス  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ハムスター  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ハリネズミ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  子ブタ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ガーガーアヒル  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  アマガエル  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  カタツムリ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  テントウムシ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  いもむし  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  子ヒツジ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  子ヤギ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ハツカネズミ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  スズメ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ハト  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  子ガメ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  子ペンギン  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  金魚  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  子ガニ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  子ギツネ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  子グマ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  タヌキ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  子ネコ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ミツバチ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  チョウ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  モグラ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  子コウモリ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  サンショウウオ  1.67%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ちびタコ  1.67%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ぶち猫  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  忠実な子犬  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  銀狼  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ミミズク  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ワシ  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  シカ  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  パンダ  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  コアラ  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  カワウソ  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  レッサーパンダ  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  クジャク  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  フラミンゴ  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  オウム  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  イルカ  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  タツノオトシゴ  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  子ザメ  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  カメレオン  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  火トカゲ  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ユキウサギ  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ホッキョクギツネ  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ホタルの妖精  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  キノコの妖精  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ちびゴーレム  1.25%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  しずくスライム  1.25%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  影の豹  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  炎の獅子  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  霜のフクロウ  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  水晶シカ  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  サソリ王  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  風の鷹  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  溶岩ガメ  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  森の精霊鹿  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  雷の羊  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  星明かりの蝶  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ちびワイバーン  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  鉄甲サイ  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  クラゲの妖精  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  雪の花ギツネ  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  黄金のスカラベ  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ちびクラーケン  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  月光の狼  0.7222%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  虹色オウム  0.7222%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  九尾の狐  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  嵐のグリフォン  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  光のユニコーン  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  不死鳥  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  麒麟  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ペガサス  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  氷竜  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  雷狼  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  月ウサギ  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  黄金の亀  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  星クジラ  0.4167%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  古代竜  0.4167%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  白虎  0.2833%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  青龍  0.2833%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  玄武  0.2833%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  朱雀  0.2833%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  黄龍  0.2833%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  ヘテ  0.2833%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  太初の竜  0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  星雲クジラ  0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  天雷鳥  0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  破滅の黒竜  0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  戦の獅子王  0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  地獄の番犬  0.05%</p>
+<div class="gap"></div>
+<p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
+</main>
+<footer>モングルタワー · 更新 2026-12-09</footer>
+</body>
+</html>
