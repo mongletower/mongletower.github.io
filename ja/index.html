@@ -66,6 +66,14 @@ html[lang=ko] .intro,html[lang=ja] .intro h1,html[lang^=zh] .intro h1{word-break
 .pics{max-width:880px;margin:14px auto 0;padding:2px 0 12px;display:grid;grid-auto-flow:column;grid-auto-columns:min(78%,420px);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
 .pics img{display:block;width:100%;height:auto;border-radius:14px;scroll-snap-align:start;background:#eadff3}
 @media (max-width:900px){.hero{margin:10px 8px 0}.pics{padding-left:8px;padding-right:8px;scroll-padding-left:8px}.intro h1{font-size:22px}}
+.album{max-width:880px;margin:14px auto 0;padding:0 8px}
+.album h2{margin:0 6px 8px;color:var(--pink)}
+.album div{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.album a.p{display:block;background:#fff;padding:7px 7px 0;border-radius:12px;box-shadow:0 2px 12px rgba(80,40,120,.12);text-decoration:none;color:var(--ink);font-weight:700;font-size:14px;text-align:center;line-height:1.35}
+.album img{display:block;width:100%;height:auto;border-radius:7px}
+.album span{display:block;padding:6px 2px 9px;word-break:keep-all;text-wrap:balance}
+.album .m{display:block;margin:10px 6px 0;text-align:right}
+@media (max-width:520px){.album a.p{font-size:12.5px;padding:5px 5px 0}.album div{gap:6px}}
 </style>
 </head>
 <body>
@@ -83,6 +91,11 @@ html[lang=ko] .intro,html[lang=ja] .intro h1,html[lang^=zh] .intro h1{word-break
 <small>iPhone · 基本プレイ無料（アプリ内課金あり）</small>
 </section>
 <div class="pics"><img src="home/2.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/3.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/4.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/5.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/6.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/7.jpg" width="960" height="442" alt="" loading="lazy"></div>
+<section class="album">
+<h2>みんなの休日</h2>
+<div><a class="p" href="photos/nox-rabbits.html"><img src="../photos/t/nox-rabbits.jpg" width="440" height="301" alt="ノクス" loading="lazy"><span>…自分で<wbr>かぶった<wbr>わけじゃない。</span></a><a class="p" href="photos/snowman.html"><img src="../photos/t/snowman.jpg" width="440" height="301" alt="ルークとミナ" loading="lazy"><span>鼻は、<wbr>ぼくが<wbr>つけました！</span></a><a class="p" href="photos/argen-kittens.html"><img src="../photos/t/argen-kittens.jpg" width="440" height="301" alt="アルジェン" loading="lazy"><span>誰にも<wbr>言わないで。</span></a></div>
+<a class="m" href="photos/index.html">ほかの写真を見る</a>
+</section>
 <main>
 <h2>モングルタワー</h2>
 <p>かわいいキャラクターたちと一万階の塔をのぼる放置系RPGです。</p>
