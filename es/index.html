@@ -3,19 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Atención al cliente · Mongle Tower</title>
-<link rel="alternate" hreflang="ko" href="../ko/index.html">
-<link rel="alternate" hreflang="en" href="../en/index.html">
-<link rel="alternate" hreflang="ja" href="../ja/index.html">
-<link rel="alternate" hreflang="zh-Hant" href="../zh-Hant/index.html">
-<link rel="alternate" hreflang="zh-Hans" href="../zh-Hans/index.html">
-<link rel="alternate" hreflang="th" href="../th/index.html">
-<link rel="alternate" hreflang="vi" href="../vi/index.html">
-<link rel="alternate" hreflang="id" href="../id/index.html">
-<link rel="alternate" hreflang="es" href="../es/index.html">
-<link rel="alternate" hreflang="pt-BR" href="../pt/index.html">
-<link rel="alternate" hreflang="de" href="../de/index.html">
-<link rel="alternate" hreflang="fr" href="../fr/index.html">
+<title>Mongle Tower · RPG idle con héroes adorables</title>
+<meta name="description" content="Tres héroes adorables vencen monstruos piso a piso, solos. ¡Las recompensas se acumulan mientras no estás! Reúne y evoluciona a 25 héroes hasta el piso 10,000.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mongle Tower · RPG idle con héroes adorables">
+<meta property="og:description" content="Tres héroes adorables vencen monstruos piso a piso, solos. ¡Las recompensas se acumulan mientras no estás! Reúne y evoluciona a 25 héroes hasta el piso 10,000.">
+<meta property="og:image" content="https://mongletower.github.io/es/home/1.jpg">
+<meta property="og:url" content="https://mongletower.github.io/es/index.html">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="ko" href="https://mongletower.github.io/ko/index.html">
+<link rel="alternate" hreflang="en" href="https://mongletower.github.io/en/index.html">
+<link rel="alternate" hreflang="ja" href="https://mongletower.github.io/ja/index.html">
+<link rel="alternate" hreflang="zh-Hant" href="https://mongletower.github.io/zh-Hant/index.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://mongletower.github.io/zh-Hans/index.html">
+<link rel="alternate" hreflang="th" href="https://mongletower.github.io/th/index.html">
+<link rel="alternate" hreflang="vi" href="https://mongletower.github.io/vi/index.html">
+<link rel="alternate" hreflang="id" href="https://mongletower.github.io/id/index.html">
+<link rel="alternate" hreflang="es" href="https://mongletower.github.io/es/index.html">
+<link rel="alternate" hreflang="pt-BR" href="https://mongletower.github.io/pt/index.html">
+<link rel="alternate" hreflang="de" href="https://mongletower.github.io/de/index.html">
+<link rel="alternate" hreflang="fr" href="https://mongletower.github.io/fr/index.html">
+<link rel="alternate" hreflang="x-default" href="https://mongletower.github.io/">
 <style>
 :root{--bg:#fbf7ff;--card:#fff;--ink:#3a2a4a;--sub:#7d6c8e;--pink:#e0559a;--line:#eadff3}
 *{box-sizing:border-box}
@@ -42,6 +50,18 @@ p.li{padding-left:1.1em;text-indent:-1.1em}
 a{color:#7a3fbf}
 footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-size:13px}
 @media (max-width:520px){main{margin:10px 8px;padding:16px}h1{font-size:21px}}
+.hero{max-width:880px;margin:16px auto 0;border-radius:18px;overflow:hidden;box-shadow:0 2px 12px rgba(80,40,120,.12);background:#cdb7ef}
+.hero img{display:block;width:100%;height:auto}
+.intro{max-width:880px;margin:0 auto;padding:18px 20px 4px;text-align:center}
+.intro h1{font-size:26px;margin:0 0 6px;text-wrap:balance}
+html[lang=ko] .intro,html[lang=ja] .intro h1,html[lang^=zh] .intro h1{word-break:keep-all;overflow-wrap:anywhere}
+.intro p{max-width:640px;margin:0 auto;color:var(--ink);text-wrap:pretty}
+.get{display:inline-block;margin:14px 0 4px;padding:12px 26px;border-radius:999px;background:var(--pink);color:#fff;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 3px 0 #b83d79}
+.get:active{transform:translateY(2px);box-shadow:0 1px 0 #b83d79}
+.intro small{display:block;color:var(--sub);font-size:13px}
+.pics{max-width:880px;margin:14px auto 0;padding:2px 0 12px;display:grid;grid-auto-flow:column;grid-auto-columns:min(78%,420px);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+.pics img{display:block;width:100%;height:auto;border-radius:14px;scroll-snap-align:start;background:#eadff3}
+@media (max-width:900px){.hero{margin:10px 8px 0}.pics{padding-left:8px;padding-right:8px;scroll-padding-left:8px}.intro h1{font-size:22px}}
 </style>
 </head>
 <body>
@@ -50,6 +70,14 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <nav><a href="index.html" aria-current="page">Atención al cliente</a><a href="odds.html">Probabilidades</a><a href="terms.html">Términos de servicio</a><a href="privacy.html">Política de privacidad</a><a href="delete.html">Eliminar cuenta</a></nav>
 <details><summary>Idioma · Español</summary><div class="langs"><a href="../ko/index.html" lang="ko">한국어</a><a href="../en/index.html" lang="en">English</a><a href="../ja/index.html" lang="ja">日本語</a><a href="../zh-Hant/index.html" lang="zh-Hant">繁體中文</a><a href="../zh-Hans/index.html" lang="zh-Hans">简体中文</a><a href="../th/index.html" lang="th">ไทย</a><a href="../vi/index.html" lang="vi">Tiếng Việt</a><a href="../id/index.html" lang="id">Bahasa Indonesia</a><a href="../es/index.html" lang="es" aria-current="true">Español</a><a href="../pt/index.html" lang="pt-BR">Português (Brasil)</a><a href="../de/index.html" lang="de">Deutsch</a><a href="../fr/index.html" lang="fr">Français</a></div></details>
 </div></header>
+<div class="hero"><img src="home/1.jpg" width="1320" height="608" alt="Mongle Tower"></div>
+<section class="intro">
+<h1>RPG idle con héroes adorables</h1>
+<p>Tres héroes adorables vencen monstruos piso a piso, solos. ¡Las recompensas se acumulan mientras no estás! Reúne y evoluciona a 25 héroes hasta el piso 10,000.</p>
+<a class="get" href="https://apps.apple.com/app/id6844950974">Descargar en App Store</a>
+<small>Aún no está disponible en todos los países.</small>
+</section>
+<div class="pics"><img src="home/2.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/3.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/4.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/5.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/6.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/7.jpg" width="960" height="442" alt="" loading="lazy"></div>
 <main>
 <h1>Mongle Tower</h1>
 <p>Un RPG idle en el que subes una torre de diez mil pisos con personajes adorables.</p>
@@ -62,6 +90,6 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <h2>Información</h2>
 <p>Probabilidades · Términos de servicio · Política de privacidad · Eliminar cuenta están en el menú de arriba.</p>
 </main>
-<footer>Mongle Tower · Actualizado 2026-12-12</footer>
+<footer>Mongle Tower · Actualizado 2026-12-24</footer>
 </body>
 </html>
