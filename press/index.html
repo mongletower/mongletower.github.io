@@ -43,6 +43,7 @@ ul.feat b{color:#5b2b8c}
 video{width:100%;border-radius:14px;background:#1d1230;display:block}
 .dl{display:inline-block;margin-top:8px;font-size:14px}
 .shots{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:12px}
+.shots .wide{grid-column:1/-1}
 .shots img{width:100%;height:auto;border-radius:12px;display:block;box-shadow:0 3px 10px rgba(0,0,0,.08)}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .tile{border-radius:14px;padding:14px;text-align:center;background:#f7f2fd;font-size:14px}
@@ -53,7 +54,7 @@ video{width:100%;border-radius:14px;background:#1d1230;display:block}
 .keyart img{width:100%;height:auto;border-radius:10px;display:block}
 .note{font-size:14px;color:#7a5a99;margin:12px 0 0}
 footer{text-align:center;color:#9a86b0;font-size:13px;padding:10px 16px 28px}
-@media (max-width:760px){.vids,.shots,.keyart{grid-template-columns:1fr}.grid3{grid-template-columns:1fr 1fr}.facts th{width:96px}.card{padding:18px}h1{font-size:23px}}
+@media (max-width:760px){.vids,.shots,.keyart{grid-template-columns:1fr}.shots .wide{grid-column:auto}.grid3{grid-template-columns:1fr 1fr}.facts th{width:96px}.card{padding:18px}h1{font-size:23px}}
 </style>
 </head>
 <body>
@@ -147,30 +148,37 @@ footer{text-align:center;color:#9a86b0;font-size:13px;padding:10px 16px 28px}
 </ul>
 </section>
 
+<section class="card">
+<h2><span class="ko">새 소식 · 1.0.9 업데이트 (2026년 12월 24일)</span><span class="ja">最新情報・1.0.9アップデート（2026年12月24日）</span><span class="en">What's new · Update 1.0.9 (December 24, 2026)</span></h2>
+<p class="ko">캐릭터 25명을 모두 새로 그렸습니다. 카드와 일러스트, 전투 모습까지 진화 네 단계가 전부 새 그림입니다. 무기와 갑옷, 스킬 아이콘도 더 화려하게 바뀌었고, 새로 시작하면 탑을 오를 때마다 새 기능이 하나씩 열리며 선물이 옵니다.</p>
+<p class="ja">キャラクター25人をすべて描き直しました。カードもイラストもバトルの姿も、進化4段階すべてが新しい絵です。武器・防具・スキルアイコンもより華やかになり、新しく始めると、塔を登るたびに新機能がひとつずつ解放されてプレゼントが届きます。</p>
+<p class="en">All 25 characters have been redrawn: cards, illustrations and battle looks, for all four evolution stages. Weapons, armor and skill icons have new art too, and new players now unlock features one by one as they climb, each with a gift.</p>
+</section>
+
 <section class="card event">
-<h2><span class="ko">겨울 이벤트 · 12월 20일 시작 예정</span><span class="ja">冬のイベント・12月20日開始予定</span><span class="en">Winter event · planned from December 20</span></h2>
-<p class="ko">12월 20일부터 크리스마스·새해 이벤트가 열릴 예정입니다. 탑에 눈이 내리고, 몬스터가 떨어뜨리는 '눈꽃'을 모아 이벤트 상점에서 보상으로 바꿀 수 있습니다. 이벤트 기간에 12일 출석하면 전설 캐릭터 선택권을 받고, 새해에는 매일 미션과 복주머니가 더해집니다.</p>
-<p class="ja">12月20日から、クリスマス・お正月イベントを開催予定です。塔に雪が降り、モンスターが落とす「雪の結晶」を集めて、イベントショップで報酬と交換できます。期間中に12日ログインすると伝説キャラ選択券をプレゼント。お正月にはデイリーミッションと福袋が加わります。</p>
-<p class="en">From December 20, Mongle Tower plans to host a Christmas and New Year event. Snow falls on the tower, and players collect snowflakes dropped by monsters to trade for rewards in the event shop. Logging in on 12 days during the event earns a Legendary Character Selector, and the New Year adds daily missions and a free daily lucky bag.</p>
-<p class="ko"><b>출시 기념 쿠폰</b> — 게임 안 '설정 → 쿠폰 입력'에 <b>WELCOME</b>을 넣으면 보석 1,000개 등을 받을 수 있습니다 (1인 1회).</p>
-<p class="ja"><b>配信記念クーポン</b> — ゲーム内の「設定 → クーポン入力」で <b>WELCOME</b> と入力すると、ジェム1,000個などを受け取れます（お一人様1回まで）。</p>
-<p class="en"><b>Launch coupon</b> — Enter <b>WELCOME</b> in Settings → Enter Coupon to receive 1,000 Gems and more (one use per player).</p>
+<h2><span class="ko">겨울 이벤트 · 1월 20일까지</span><span class="ja">冬のイベント・1月20日まで</span><span class="en">Winter event · until January 20</span></h2>
+<p class="ko">크리스마스·새해 이벤트가 열리고 있습니다. 탑에 눈이 내리고, 몬스터가 떨어뜨리는 '눈꽃'을 모아 이벤트 상점에서 보상으로 바꿀 수 있습니다. 이벤트 기간에 12일 출석하면 전설 캐릭터 선택권을 받고, 새해에는 매일 미션과 복주머니가 더해집니다.</p>
+<p class="ja">クリスマス・お正月イベントを開催中です。塔に雪が降り、モンスターが落とす「雪の結晶」を集めて、イベントショップで報酬と交換できます。期間中に12日ログインすると伝説キャラ選択券をプレゼント。お正月にはデイリーミッションと福袋が加わります。</p>
+<p class="en">The Christmas and New Year event is on. Snow falls on the tower, and players collect snowflakes dropped by monsters to trade for rewards in the event shop. Logging in on 12 days during the event earns a Legendary Character Selector, and the New Year adds daily missions and a free daily lucky bag.</p>
+<p class="ko"><b>처음 7일 선물</b> — 처음 시작하면 접속만 해도 7일 동안 선물을 받습니다. 2일째에는 전설 장비, 4일째에는 전설 캐릭터, 7일째에는 신화 장비를 직접 골라 받습니다.</p>
+<p class="ja"><b>はじめの7日間プレゼント</b> — 新しく始めると、ログインするだけで7日間プレゼントを受け取れます。2日目は伝説装備、4日目は伝説キャラクター、7日目は神話装備を、自分で選んで受け取れます。</p>
+<p class="en"><b>First 7 days</b> — New players receive a gift each day just for logging in, including a Legendary gear piece of their choice on day 2, a Legendary character of their choice on day 4 and a Mythic gear piece of their choice on day 7.</p>
 <p class="note"><span class="ko">이벤트 세부 내용은 바뀔 수 있습니다.</span><span class="ja">イベントの内容は変更になる場合があります。</span><span class="en">Event details may change.</span></p>
 </section>
 
 <section class="card">
 <h2><span class="ko">영상</span><span class="ja">動画</span><span class="en">Videos</span></h2>
 <div class="vids ko">
-<div><p>트레일러 (16:9 · 1920×1080 · 28초)</p><video controls preload="none" playsinline poster="img/poster_trailer_ko.jpg" src="video/mongletower_trailer_ko.mp4"></video><a class="dl" href="video/mongletower_trailer_ko.mp4" download>MP4 받기 (26 MB)</a></div>
-<div><p>세로 영상 (9:16 · 1080×1920 · 28초)</p><video controls preload="none" playsinline poster="img/poster_vertical_ko.jpg" src="video/mongletower_vertical_ko.mp4"></video><a class="dl" href="video/mongletower_vertical_ko.mp4" download>MP4 받기 (13 MB)</a></div>
+<div><p>트레일러 (16:9 · 1920×1080 · 25초)</p><video controls preload="none" playsinline poster="img/poster_trailer_ko.jpg" src="video/mongletower_trailer_ko.mp4"></video><a class="dl" href="video/mongletower_trailer_ko.mp4" download>MP4 받기 (20 MB)</a></div>
+<div><p>세로 영상 (9:16 · 1080×1920 · 25초)</p><video controls preload="none" playsinline poster="img/poster_vertical_ko.jpg" src="video/mongletower_vertical_ko.mp4"></video><a class="dl" href="video/mongletower_vertical_ko.mp4" download>MP4 받기 (14 MB)</a></div>
 </div>
 <div class="vids ja">
-<div><p>トレーラー（16:9・1920×1080・28秒）</p><video controls preload="none" playsinline poster="img/poster_trailer_ja.jpg" src="video/mongletower_trailer_ja.mp4"></video><a class="dl" href="video/mongletower_trailer_ja.mp4" download>MP4をダウンロード（26 MB）</a></div>
-<div><p>縦型動画（9:16・1080×1920・28秒）</p><video controls preload="none" playsinline poster="img/poster_vertical_ja.jpg" src="video/mongletower_vertical_ja.mp4"></video><a class="dl" href="video/mongletower_vertical_ja.mp4" download>MP4をダウンロード（13 MB）</a></div>
+<div><p>トレーラー（16:9・1920×1080・25秒）</p><video controls preload="none" playsinline poster="img/poster_trailer_ja.jpg" src="video/mongletower_trailer_ja.mp4"></video><a class="dl" href="video/mongletower_trailer_ja.mp4" download>MP4をダウンロード（20 MB）</a></div>
+<div><p>縦型動画（9:16・1080×1920・25秒）</p><video controls preload="none" playsinline poster="img/poster_vertical_ja.jpg" src="video/mongletower_vertical_ja.mp4"></video><a class="dl" href="video/mongletower_vertical_ja.mp4" download>MP4をダウンロード（14 MB）</a></div>
 </div>
 <div class="vids en">
-<div><p>Trailer (16:9 · 1920×1080 · 0:28)</p><video controls preload="none" playsinline poster="img/poster_trailer_en.jpg" src="video/mongletower_trailer_en.mp4"></video><a class="dl" href="video/mongletower_trailer_en.mp4" download>Download MP4 (26 MB)</a></div>
-<div><p>Vertical video (9:16 · 1080×1920 · 0:28)</p><video controls preload="none" playsinline poster="img/poster_vertical_en.jpg" src="video/mongletower_vertical_en.mp4"></video><a class="dl" href="video/mongletower_vertical_en.mp4" download>Download MP4 (13 MB)</a></div>
+<div><p>Trailer (16:9 · 1920×1080 · 0:25)</p><video controls preload="none" playsinline poster="img/poster_trailer_en.jpg" src="video/mongletower_trailer_en.mp4"></video><a class="dl" href="video/mongletower_trailer_en.mp4" download>Download MP4 (20 MB)</a></div>
+<div><p>Vertical video (9:16 · 1080×1920 · 0:25)</p><video controls preload="none" playsinline poster="img/poster_vertical_en.jpg" src="video/mongletower_vertical_en.mp4"></video><a class="dl" href="video/mongletower_vertical_en.mp4" download>Download MP4 (14 MB)</a></div>
 </div>
 </section>
 
@@ -178,28 +186,31 @@ footer{text-align:center;color:#9a86b0;font-size:13px;padding:10px 16px 28px}
 <h2><span class="ko">스크린샷</span><span class="ja">スクリーンショット</span><span class="en">Screenshots</span></h2>
 <p class="note" style="margin-top:0"><span class="ko">2868×1320 JPG · 누르면 원본 크기로 열립니다. 다른 언어판은 위의 언어 단추로 바꿔 보세요.</span><span class="ja">2868×1320 JPG・クリックで原寸表示。他の言語版は上の言語ボタンで切り替えられます。</span><span class="en">2868×1320 JPG · click for full size. Use the language buttons above for other language versions.</span></p>
 <div class="shots ko">
-<a href="img/screens/ko/mongletower_ko_01_battle.jpg"><img loading="lazy" src="img/screens/ko/t/mongletower_ko_01_battle.jpg" alt="자동 사냥 전투" width="720" height="331"></a>
-<a href="img/screens/ko/mongletower_ko_02_boss.jpg"><img loading="lazy" src="img/screens/ko/t/mongletower_ko_02_boss.jpg" alt="만 층의 탑, 20개의 세계" width="720" height="331"></a>
-<a href="img/screens/ko/mongletower_ko_03_summon.jpg"><img loading="lazy" src="img/screens/ko/t/mongletower_ko_03_summon.jpg" alt="전설 소환" width="720" height="331"></a>
-<a href="img/screens/ko/mongletower_ko_04_heroes.jpg"><img loading="lazy" src="img/screens/ko/t/mongletower_ko_04_heroes.jpg" alt="4단계 진화와 장비" width="720" height="331"></a>
-<a href="img/screens/ko/mongletower_ko_05_collection.jpg"><img loading="lazy" src="img/screens/ko/t/mongletower_ko_05_collection.jpg" alt="모으고 키우는 재미" width="720" height="331"></a>
-<a href="img/screens/ko/mongletower_ko_06_bonds.jpg"><img loading="lazy" src="img/screens/ko/t/mongletower_ko_06_bonds.jpg" alt="캐릭터끼리 숨은 인연" width="720" height="331"></a>
+<a class="wide" href="img/screens/ko/mongletower_ko_01_hero.jpg"><img loading="lazy" src="img/screens/ko/t/mongletower_ko_01_hero.jpg" alt="귀여운 25명의 동료" width="1100" height="506"></a>
+<a href="img/screens/ko/mongletower_ko_02_battle.jpg"><img loading="lazy" src="img/screens/ko/t/mongletower_ko_02_battle.jpg" alt="자동 사냥 전투" width="720" height="331"></a>
+<a href="img/screens/ko/mongletower_ko_03_boss.jpg"><img loading="lazy" src="img/screens/ko/t/mongletower_ko_03_boss.jpg" alt="만 층의 탑, 20개의 세계" width="720" height="331"></a>
+<a href="img/screens/ko/mongletower_ko_04_evolution.jpg"><img loading="lazy" src="img/screens/ko/t/mongletower_ko_04_evolution.jpg" alt="4단계 진화와 장비" width="720" height="331"></a>
+<a href="img/screens/ko/mongletower_ko_05_summon.jpg"><img loading="lazy" src="img/screens/ko/t/mongletower_ko_05_summon.jpg" alt="전설 소환" width="720" height="331"></a>
+<a href="img/screens/ko/mongletower_ko_06_collection.jpg"><img loading="lazy" src="img/screens/ko/t/mongletower_ko_06_collection.jpg" alt="모으고 키우는 재미" width="720" height="331"></a>
+<a href="img/screens/ko/mongletower_ko_07_bonds.jpg"><img loading="lazy" src="img/screens/ko/t/mongletower_ko_07_bonds.jpg" alt="캐릭터끼리 숨은 인연" width="720" height="331"></a>
 </div>
 <div class="shots ja">
-<a href="img/screens/ja/mongletower_ja_01_battle.jpg"><img loading="lazy" src="img/screens/ja/t/mongletower_ja_01_battle.jpg" alt="オートバトル" width="720" height="331"></a>
-<a href="img/screens/ja/mongletower_ja_02_boss.jpg"><img loading="lazy" src="img/screens/ja/t/mongletower_ja_02_boss.jpg" alt="1万階の塔と20の世界" width="720" height="331"></a>
-<a href="img/screens/ja/mongletower_ja_03_summon.jpg"><img loading="lazy" src="img/screens/ja/t/mongletower_ja_03_summon.jpg" alt="伝説の召喚" width="720" height="331"></a>
-<a href="img/screens/ja/mongletower_ja_04_heroes.jpg"><img loading="lazy" src="img/screens/ja/t/mongletower_ja_04_heroes.jpg" alt="4段階の進化と装備" width="720" height="331"></a>
-<a href="img/screens/ja/mongletower_ja_05_collection.jpg"><img loading="lazy" src="img/screens/ja/t/mongletower_ja_05_collection.jpg" alt="集めて育てる楽しさ" width="720" height="331"></a>
-<a href="img/screens/ja/mongletower_ja_06_bonds.jpg"><img loading="lazy" src="img/screens/ja/t/mongletower_ja_06_bonds.jpg" alt="キャラクター同士の隠れた絆" width="720" height="331"></a>
+<a class="wide" href="img/screens/ja/mongletower_ja_01_hero.jpg"><img loading="lazy" src="img/screens/ja/t/mongletower_ja_01_hero.jpg" alt="かわいい25人の仲間" width="1100" height="506"></a>
+<a href="img/screens/ja/mongletower_ja_02_battle.jpg"><img loading="lazy" src="img/screens/ja/t/mongletower_ja_02_battle.jpg" alt="オートバトル" width="720" height="331"></a>
+<a href="img/screens/ja/mongletower_ja_03_boss.jpg"><img loading="lazy" src="img/screens/ja/t/mongletower_ja_03_boss.jpg" alt="1万階の塔と20の世界" width="720" height="331"></a>
+<a href="img/screens/ja/mongletower_ja_04_evolution.jpg"><img loading="lazy" src="img/screens/ja/t/mongletower_ja_04_evolution.jpg" alt="4段階の進化と装備" width="720" height="331"></a>
+<a href="img/screens/ja/mongletower_ja_05_summon.jpg"><img loading="lazy" src="img/screens/ja/t/mongletower_ja_05_summon.jpg" alt="伝説の召喚" width="720" height="331"></a>
+<a href="img/screens/ja/mongletower_ja_06_collection.jpg"><img loading="lazy" src="img/screens/ja/t/mongletower_ja_06_collection.jpg" alt="集めて育てる楽しさ" width="720" height="331"></a>
+<a href="img/screens/ja/mongletower_ja_07_bonds.jpg"><img loading="lazy" src="img/screens/ja/t/mongletower_ja_07_bonds.jpg" alt="キャラクター同士の隠れた絆" width="720" height="331"></a>
 </div>
 <div class="shots en">
-<a href="img/screens/en/mongletower_en_01_battle.jpg"><img loading="lazy" src="img/screens/en/t/mongletower_en_01_battle.jpg" alt="Auto battle" width="720" height="331"></a>
-<a href="img/screens/en/mongletower_en_02_boss.jpg"><img loading="lazy" src="img/screens/en/t/mongletower_en_02_boss.jpg" alt="A 10,000-floor tower and 20 worlds" width="720" height="331"></a>
-<a href="img/screens/en/mongletower_en_03_summon.jpg"><img loading="lazy" src="img/screens/en/t/mongletower_en_03_summon.jpg" alt="Legendary summon" width="720" height="331"></a>
-<a href="img/screens/en/mongletower_en_04_heroes.jpg"><img loading="lazy" src="img/screens/en/t/mongletower_en_04_heroes.jpg" alt="Four evolution stages and gear" width="720" height="331"></a>
-<a href="img/screens/en/mongletower_en_05_collection.jpg"><img loading="lazy" src="img/screens/en/t/mongletower_en_05_collection.jpg" alt="Collect and grow" width="720" height="331"></a>
-<a href="img/screens/en/mongletower_en_06_bonds.jpg"><img loading="lazy" src="img/screens/en/t/mongletower_en_06_bonds.jpg" alt="Hidden bonds between heroes" width="720" height="331"></a>
+<a class="wide" href="img/screens/en/mongletower_en_01_hero.jpg"><img loading="lazy" src="img/screens/en/t/mongletower_en_01_hero.jpg" alt="25 cute heroes" width="1100" height="506"></a>
+<a href="img/screens/en/mongletower_en_02_battle.jpg"><img loading="lazy" src="img/screens/en/t/mongletower_en_02_battle.jpg" alt="Auto battle" width="720" height="331"></a>
+<a href="img/screens/en/mongletower_en_03_boss.jpg"><img loading="lazy" src="img/screens/en/t/mongletower_en_03_boss.jpg" alt="A 10,000-floor tower and 20 worlds" width="720" height="331"></a>
+<a href="img/screens/en/mongletower_en_04_evolution.jpg"><img loading="lazy" src="img/screens/en/t/mongletower_en_04_evolution.jpg" alt="Four evolution stages and gear" width="720" height="331"></a>
+<a href="img/screens/en/mongletower_en_05_summon.jpg"><img loading="lazy" src="img/screens/en/t/mongletower_en_05_summon.jpg" alt="Legendary summon" width="720" height="331"></a>
+<a href="img/screens/en/mongletower_en_06_collection.jpg"><img loading="lazy" src="img/screens/en/t/mongletower_en_06_collection.jpg" alt="Collect and grow" width="720" height="331"></a>
+<a href="img/screens/en/mongletower_en_07_bonds.jpg"><img loading="lazy" src="img/screens/en/t/mongletower_en_07_bonds.jpg" alt="Hidden bonds between heroes" width="720" height="331"></a>
 </div>
 </section>
 
