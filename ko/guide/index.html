@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>몽글몽글 만층탑 공략: 처음 하는 분을 위한 안내</title>
+<meta name="description" content="몽글몽글 만층탑 공략. 파티 자리, 속성 상성, 보스의 다섯 가지 힘과 막는 동료, 무기 10종, 날마다 하면 좋은 일까지 한 쪽에 모았어요.">
+<link rel="canonical" href="https://mongletower.github.io/ko/guide/index.html">
+<meta name="apple-itunes-app" content="app-id=6844950974">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="몽글몽글 만층탑">
+<meta property="og:title" content="몽글몽글 만층탑 공략: 처음 하는 분을 위한 안내">
+<meta property="og:description" content="몽글몽글 만층탑 공략. 파티 자리, 속성 상성, 보스의 다섯 가지 힘과 막는 동료, 무기 10종, 날마다 하면 좋은 일까지 한 쪽에 모았어요.">
+<meta property="og:image" content="https://mongletower.github.io/guide/card/ko.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://mongletower.github.io/ko/guide/index.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@MongleStudio">
+<meta name="twitter:image" content="https://mongletower.github.io/guide/card/ko.jpg">
+<link rel="alternate" hreflang="ko" href="https://mongletower.github.io/ko/guide/index.html">
+<link rel="alternate" hreflang="en" href="https://mongletower.github.io/en/guide/index.html">
+<link rel="alternate" hreflang="ja" href="https://mongletower.github.io/ja/guide/index.html">
+<link rel="alternate" hreflang="x-default" href="https://mongletower.github.io/en/guide/index.html">
+<style>
+:root{--bg:#fbf7ff;--card:#fff;--ink:#3a2a4a;--sub:#7d6c8e;--pink:#e0559a;--line:#eadff3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Hiragino Sans','Noto Sans JP','PingFang TC','PingFang SC','Noto Sans Thai',sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.top{max-width:880px;margin:0 auto;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.brand{font-weight:800;color:var(--pink);text-decoration:none;font-size:19px;margin-right:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{padding:4px 11px;border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px;background:#f4ecfa}
+nav a[aria-current]{background:var(--pink);color:#fff}
+details{font-size:14px;width:100%}
+summary{cursor:pointer;color:var(--sub)}
+.langs{display:flex;flex-wrap:wrap;gap:4px 12px;padding:6px 0 2px}
+.langs a[aria-current]{font-weight:800}
+main{max-width:880px;margin:16px auto;padding:22px 24px;background:var(--card);border-radius:18px;box-shadow:0 2px 12px rgba(80,40,120,.08)}
+h1{font-size:24px;line-height:1.35;margin:0 0 8px;color:var(--pink)}
+h2{font-size:18px;margin:14px 0 4px}
+p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+p.li{padding-left:1.1em;text-indent:-1.1em}
+.gap{height:10px}
+.c{color:var(--c);color:color-mix(in srgb,var(--c) 70%,#2a1240)}
+.s{font-size:13px;color:var(--sub)}
+.l{font-size:18px}
+a{color:#7a3fbf}
+footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-size:13px}
+@media (max-width:520px){main{margin:10px 8px;padding:16px}h1{font-size:21px}}
+.get{display:inline-block;margin:14px 0 4px;padding:12px 26px;border-radius:999px;background:var(--pink);color:#fff;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 3px 0 #b83d79}
+.get:active{transform:translateY(2px);box-shadow:0 1px 0 #b83d79}
+.wrap{max-width:820px;margin:16px auto;padding:0 12px}
+.lead{text-align:center;padding:6px 8px 12px}
+.lead h1{font-size:28px;line-height:1.3;margin:0 0 6px;text-wrap:balance}
+.lead p{max-width:600px;margin:0 auto;text-wrap:balance}
+html[lang=ko] .wrap,html[lang=ja] h1,html[lang=ja] h2,html[lang=ja] b,html[lang=ja] .fl,html[lang=ja] .cl{word-break:keep-all}
+html[lang=ja] .wrap{word-break:auto-phrase}
+.sec li,.sec dd,.sec p{text-wrap:pretty}
+.wp .it span,.bs span{text-wrap:balance}
+.toc{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:0 0 16px;padding:0}
+.toc a{padding:6px 13px;border-radius:999px;background:#fff;box-shadow:0 1px 6px rgba(80,40,120,.1);color:var(--ink);text-decoration:none;font-size:14px;font-weight:700}
+.sec{background:#fff;border-radius:20px;padding:18px 18px 16px;margin:0 0 14px;box-shadow:0 2px 14px rgba(80,40,120,.08);scroll-margin-top:12px}
+.sec h2{font-size:21px;line-height:1.3;margin:0 0 10px;color:var(--pink);text-wrap:balance}
+.sec>p{margin:0 0 12px}
+.sec img{max-width:100%;height:auto}
+.step{list-style:none;margin:0;padding:0;counter-reset:s}
+.step li{counter-increment:s;position:relative;padding:0 0 13px 46px;min-height:34px}
+.step li:last-child{padding-bottom:0}
+.step li::before{content:counter(s);position:absolute;left:0;top:1px;width:32px;height:32px;border-radius:50%;background:var(--pink);color:#fff;font-weight:800;font-size:17px;line-height:32px;text-align:center}
+.step b,.pts b{display:block;font-size:17px}
+.pts{margin:0;padding:0;list-style:none}
+.pts li{position:relative;padding:0 0 10px 20px}
+.pts li:last-child{padding-bottom:0}
+.pts li::before{content:"";position:absolute;left:3px;top:.62em;width:8px;height:8px;border-radius:50%;background:#f08bb9}
+.shot{display:block;width:100%;border-radius:14px;margin:0 0 12px}
+.el{display:grid;grid-template-columns:270px 1fr;gap:6px 22px;align-items:center}
+.el svg{display:block;width:100%;height:auto;max-width:290px;margin:0 auto}
+.bs{display:grid;gap:9px}
+.bs div{display:grid;grid-template-columns:62px 1fr minmax(0,300px);gap:4px 14px;align-items:center;background:#faf6fd;border-radius:14px;padding:10px 12px}
+.bs .fl{font-weight:800;color:#6d3fa8;font-size:15px;line-height:1.25;text-align:center}
+.bs b{display:block;font-size:17px;line-height:1.35}
+.bs a{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);background:#fff;border-radius:12px;padding:6px 10px 6px 6px;box-shadow:0 1px 6px rgba(80,40,120,.12);font-size:14.5px;line-height:1.35}
+.bs a img{width:46px;height:46px;border-radius:50%;background:#fdeef6;flex:none}
+.bs a b{font-size:15.5px;color:var(--pink)}
+.wp{display:grid;gap:9px}
+.wp div{display:grid;grid-template-columns:104px 1fr 1fr;gap:9px;align-items:stretch}
+.wp .cl{display:flex;align-items:center;justify-content:center;background:#f4ecfa;border-radius:12px;font-weight:800;font-size:15.5px;text-align:center;padding:4px}
+.wp .it{display:flex;align-items:center;gap:10px;background:#faf6fd;border-radius:12px;padding:8px 11px;font-size:14.5px;line-height:1.4}
+.wp .it img{width:48px;height:48px;flex:none}
+.wp .it b{display:block;font-size:16px}
+.tw{overflow-x:auto;margin:12px 0 0}
+table{border-collapse:separate;border-spacing:0 5px;width:100%;font-size:14.5px;line-height:1.35}
+td{background:#faf6fd;padding:7px 10px;vertical-align:middle}
+td:first-child{border-radius:10px 0 0 10px;white-space:nowrap;font-weight:800}
+td:last-child{border-radius:0 10px 10px 0}
+td img{width:20px;height:20px;vertical-align:-4px;margin-right:4px}
+.dy{display:inline-block;min-width:26px;padding:1px 7px;margin:1px 3px 1px 0;border-radius:999px;background:#fff;border:1.5px solid #dccbeb;font-weight:700;font-size:13px;text-align:center}
+.op{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:7px;margin:0;padding:0;list-style:none}
+.op li{display:flex;align-items:center;gap:9px;background:#faf6fd;border-radius:11px;padding:7px 11px;font-weight:700;font-size:14.5px;line-height:1.3}
+.op span{flex:none;min-width:58px;color:#6d3fa8;font-weight:800}
+dl{margin:0}
+dt{font-weight:800;font-size:16.5px;margin:0 0 2px}
+dd{margin:0 0 13px}
+dd:last-child{margin-bottom:0}
+.game{margin:18px 0;padding:18px 16px;text-align:center;background:#fff;border-radius:18px;box-shadow:0 2px 12px rgba(80,40,120,.08)}
+.game p{max-width:560px;margin:0 auto;text-wrap:balance}
+.game small,.ver{display:block;color:var(--sub);font-size:13px;text-align:center}
+@media (max-width:640px){.lead h1{font-size:24px}.sec{padding:16px 14px 14px}.el{grid-template-columns:1fr}.bs div{grid-template-columns:54px 1fr}.bs a{grid-column:1/3}.wp div{grid-template-columns:1fr 1fr}.wp .cl{grid-column:1/3;padding:5px}.wp .it{flex-direction:column;text-align:center;gap:4px;padding:9px 7px;font-size:13.5px}.op{grid-template-columns:1fr 1fr}.op li{flex-direction:column;align-items:flex-start;gap:0;font-size:14px}}
+</style>
+</head>
+<body>
+<header><div class="top">
+<a class="brand" href="../index.html">몽글몽글 만층탑</a>
+<nav><a href="../index.html">홈</a><a href="index.html" aria-current="page">공략</a><a href="../heroes/index.html">동료 25명</a><a href="../photos/index.html">사진첩</a></nav><nav><a href="../../ko/guide/index.html" lang="ko" aria-current="true">한국어</a><a href="../../en/guide/index.html" lang="en">English</a><a href="../../ja/guide/index.html" lang="ja">日本語</a></nav>
+</div></header>
+<div class="wrap">
+<section class="lead">
+<h1>처음 하는 분을 위한 공략</h1>
+<p>켜 두기만 해도 알아서 싸우지만, 몇 가지만 알아 두면 훨씬 빨리 올라가요. 게임을 만드는 몽글스튜디오가 직접 정리했어요.</p>
+</section>
+<nav class="toc"><a href="#s1">처음 10분</a><a href="#s2">파티 자리</a><a href="#s3">속성 상성</a><a href="#s4">50층마다 보스</a><a href="#s5">무기 10종</a><a href="#s6">더 강해지는 길</a><a href="#s7">날마다 하면 좋은 일</a><a href="#s8">언제 무엇이 열리나요</a><a href="#s9">자주 묻는 것</a></nav>
+<section class="sec" id="s1">
+<h2>처음 10분</h2>
+<ol class="step"><li><b>마음에 드는 동료 고르기</b>첫 소환을 마치면 영웅 등급 동료 한 명을 직접 골라 받아요. 누구든 네 단계까지 진화하니, 마음이 가는 동료를 골라도 괜찮아요.</li><li><b>레벨업은 꾹</b>골드가 모이면 캐릭터 화면에서 레벨업 단추를 꾹 눌러 보세요. 누르는 동안 계속 올라가요.</li><li><b>10층에서 장비 소환</b>10층에 닿으면 장비가 열리고 보석 900개를 받아요. 장비 10회 소환에 딱 맞는 양이에요. 뽑은 다음에는 파티 자동 장착을 눌러요.</li><li><b>50층에서 첫 보스</b>졌다면 바로 다시 도전하기보다 레벨업과 장비 합성을 먼저 해 보세요.</li><li><b>7일 동안 접속 선물</b>4일째에 전설 캐릭터를, 7일째에 신화 장비를 직접 골라 받아요.</li></ol>
+</section>
+<section class="sec" id="s2">
+<h2>파티 자리</h2>
+<img class="shot" src="../../guide/party_ko.jpg" width="1200" height="495" alt="1번 루루, 2번 미나, 3번 루크가 나란히 서서 몬스터와 싸우는 화면">
+<ul class="pts"><li>3번이 맨 앞이에요. 적의 공격은 맨 앞 동료가 막으니, 체력이 높은 검사를 세워요.</li><li>힐러 바로 앞자리 동료는 그 힐러의 버프를 1.5배로 받아요. 가장 센 동료를 거기에 두세요.</li><li>그래서 1번 힐러, 2번 딜러, 3번 검사가 기본이에요. 고민되면 추천 파티를 눌러요.</li></ul>
+</section>
+<section class="sec" id="s3">
+<h2>속성 상성</h2>
+<div class="el"><div><svg viewBox="0 0 300 300" role="img" aria-label="목은 토에, 토는 수에, 수는 화에, 화는 금에, 금은 목에 강한 속성 그림"><path d="M192.3 55.0A104 104 0 0 1 226.1 79.1" fill="none" stroke="#43a047" stroke-width="6" stroke-linecap="round"/><path d="M234.1 88.9L217.2 82.8L229.9 70.1Z" fill="#43a047"/><path d="M253.4 160.9A104 104 0 0 1 241.0 200.4" fill="none" stroke="#c19a3b" stroke-width="6" stroke-linecap="round"/><path d="M234.1 211.1L234.6 193.1L250.7 201.3Z" fill="#c19a3b"/><path d="M171.6 251.7A104 104 0 0 1 130.2 252.1" fill="none" stroke="#3d8bfd" stroke-width="6" stroke-linecap="round"/><path d="M117.9 248.9L135.1 243.8L132.3 261.6Z" fill="#3d8bfd"/><path d="M59.9 202.0A104 104 0 0 1 46.8 162.7" fill="none" stroke="#e8553a" stroke-width="6" stroke-linecap="round"/><path d="M46.0 150.0L56.2 164.9L38.4 167.7Z" fill="#e8553a"/><path d="M72.7 80.4A104 104 0 0 1 106.0 55.7" fill="none" stroke="#7f8794" stroke-width="6" stroke-linecap="round"/><path d="M117.9 51.1L106.9 65.4L98.7 49.3Z" fill="#7f8794"/><circle cx="150.0" cy="46.0" r="33" fill="#fff" stroke="#43a047" stroke-width="3.5"/><image href="../../heroes/f/el0.webp" x="135.0" y="21.0" width="30" height="30"/><text x="150.0" y="67.0" text-anchor="middle" font-size="15" font-weight="800" fill="#4a305c">목</text><circle cx="248.9" cy="117.9" r="33" fill="#fff" stroke="#c19a3b" stroke-width="3.5"/><image href="../../heroes/f/el2.webp" x="233.9" y="92.9" width="30" height="30"/><text x="248.9" y="138.9" text-anchor="middle" font-size="15" font-weight="800" fill="#4a305c">토</text><circle cx="211.1" cy="234.1" r="33" fill="#fff" stroke="#3d8bfd" stroke-width="3.5"/><image href="../../heroes/f/el4.webp" x="196.1" y="209.1" width="30" height="30"/><text x="211.1" y="255.1" text-anchor="middle" font-size="15" font-weight="800" fill="#4a305c">수</text><circle cx="88.9" cy="234.1" r="33" fill="#fff" stroke="#e8553a" stroke-width="3.5"/><image href="../../heroes/f/el1.webp" x="73.9" y="209.1" width="30" height="30"/><text x="88.9" y="255.1" text-anchor="middle" font-size="15" font-weight="800" fill="#4a305c">화</text><circle cx="51.1" cy="117.9" r="33" fill="#fff" stroke="#7f8794" stroke-width="3.5"/><image href="../../heroes/f/el3.webp" x="36.1" y="92.9" width="30" height="30"/><text x="51.1" y="138.9" text-anchor="middle" font-size="15" font-weight="800" fill="#4a305c">금</text></svg></div><div><p style="margin:0 0 9px;font-weight:700">화살표가 가리키는 속성에 강해요.</p><ul class="pts"><li>유리하면 피해를 1.5배 주고 0.7배만 받아요. 불리하면 0.7배만 주고 1.3배를 받아요.</li><li>몬스터의 속성은 한 층 오를 때마다 목, 화, 토, 금, 수 차례로 바뀌어요. 50층마다 나오는 보스는 언제나 수 속성이라, 토 속성 동료가 든든해요.</li><li>서로 돕는 짝도 있어요. 목과 화, 화와 토, 토와 금, 금과 수, 수와 목. 파티에 짝이 하나 있을 때마다 공격력과 체력이 10% 올라요.</li></ul></div></div>
+</section>
+<section class="sec" id="s4">
+<h2>50층마다 보스</h2>
+<p>보스의 힘은 다섯 가지이고, 이 차례로 되풀이돼요. 막아 주는 동료가 파티에 있으면 훨씬 쉬워져요.</p>
+<div class="bs"><div><span class="fl">50층</span><span><b>보호막</b>체력 30%만큼의 보호막부터 깎아야 해요</span><a href="../heroes/bella.html"><img src="../../heroes/f/bella-1.webp" width="112" height="112" alt="" loading="lazy"><span><b>벨라</b>보호막에 주는 피해가 3배</span></a></div><div><span class="fl">100층</span><span><b>광폭화</b>체력이 절반 아래로 내려가면 공격력이 2배가 돼요</span><a href="../heroes/lulu.html"><img src="../../heroes/f/lulu-1.webp" width="112" height="112" alt="" loading="lazy"><span><b>루루</b>광폭화해도 세지지 않아요</span></a></div><div><span class="fl">150층</span><span><b>재생</b>1초마다 체력을 2%씩 회복해요</span><a href="../heroes/sylphia.html"><img src="../../heroes/f/sylphia-1.webp" width="112" height="112" alt="" loading="lazy"><span><b>실피아</b>보스가 회복하지 못해요</span></a></div><div><span class="fl">200층</span><span><b>대지 강타</b>5초마다 파티 모두를 때려요</span><a href="../heroes/terra.html"><img src="../../heroes/f/terra-1.webp" width="112" height="112" alt="" loading="lazy"><span><b>테라</b>대지 강타 피해가 절반</span></a></div><div><span class="fl">250층</span><span><b>가시 갑옷</b>때릴 때마다 피해가 되돌아와요</span><a href="../heroes/dodam.html"><img src="../../heroes/f/dodam-1.webp" width="112" height="112" alt="" loading="lazy"><span><b>도담</b>가시 피해를 받지 않아요</span></a></div></div>
+</section>
+<section class="sec" id="s5">
+<h2>무기 10종</h2>
+<p>직업마다 두 가지 무기를 쓸 수 있어요. 같은 동료라도 무기를 바꾸면 스킬 방식이 달라져요.</p>
+<div class="wp"><div><span class="cl">검사</span><span class="it"><img src="../../guide/w_sword.webp" width="120" height="120" alt="" loading="lazy"><span><b>검</b>골고루 좋아요. 스킬을 쓰면 4초 동안 덜 아파요</span></span><span class="it"><img src="../../guide/w_great.webp" width="120" height="120" alt="" loading="lazy"><span><b>대검</b>느리지만 세요. 유리한 속성에는 10% 더</span></span></div><div><span class="cl">도적</span><span class="it"><img src="../../guide/w_dagger.webp" width="120" height="120" alt="" loading="lazy"><span><b>단검</b>빨라요. 치명타 확률 +15%</span></span><span class="it"><img src="../../guide/w_star.webp" width="120" height="120" alt="" loading="lazy"><span><b>표창</b>아주 빨라요. 5% 확률로 한 번 더</span></span></div><div><span class="cl">궁수</span><span class="it"><img src="../../guide/w_bow.webp" width="120" height="120" alt="" loading="lazy"><span><b>활</b>치명타 피해 +30%</span></span><span class="it"><img src="../../guide/w_xbow.webp" width="120" height="120" alt="" loading="lazy"><span><b>석궁</b>보스에게 주는 피해 +15%</span></span></div><div><span class="cl">마법사</span><span class="it"><img src="../../guide/w_staff.webp" width="120" height="120" alt="" loading="lazy"><span><b>스태프</b>스킬 피해 +20%</span></span><span class="it"><img src="../../guide/w_wand.webp" width="120" height="120" alt="" loading="lazy"><span><b>완드</b>스킬 쿨타임 −10%</span></span></div><div><span class="cl">힐러</span><span class="it"><img src="../../guide/w_orb.webp" width="120" height="120" alt="" loading="lazy"><span><b>오브</b>회복량 +20%</span></span><span class="it"><img src="../../guide/w_book.webp" width="120" height="120" alt="" loading="lazy"><span><b>성서</b>버프가 2초 더 오래가요</span></span></div></div>
+</section>
+<section class="sec" id="s6">
+<h2>더 강해지는 길</h2>
+<ul class="pts"><li><b>합성</b>같은 등급 장비를 모아 합성해 보세요. 성공하면 한 등급 위 장비가 나오고, 실패해도 절반은 돌려받아요.</li><li><b>돌파와 진화</b>이미 있는 동료가 또 나오면 돌파가 하나 올라요. 다섯 번 돌파하면 진화! 모습이 바뀌고 전투력이 크게 뛰어요.</li><li><b>모으기만 해도</b>파티에 없는 동료도 힘이 돼요. 한 명 모을 때마다 모두의 공격력과 체력이 3% 올라요.</li><li><b>숨은 인연</b>함께 사냥하다 보면 특별한 인연이 드러나는 두 사람이 있어요. 누구와 누구인지는 천천히 찾아보세요.</li><li><b>환생</b>1,000층을 넘으면 환생할 수 있어요. 레벨도 골드도 장비도 그대로 둔 채, 더 높아진 탑을 처음부터 다시 올라요. 받은 포인트로는 공격이나 골드 같은 능력을 계속 키울 수 있어요. 몬스터가 버거워졌을 때가 환생하기 좋은 때예요.</li></ul>
+</section>
+<section class="sec" id="s7">
+<h2>날마다 하면 좋은 일</h2>
+<ul class="pts"><li>접속 선물과 일일 퀘스트 받기</li><li>무한 탑에 하루 세 번 도전하기</li><li>친구와 보석 선물 주고받기</li><li>쉬는 동안에도 최대 4시간까지 보상이 쌓여요. 자기 전과 일어난 뒤에 한 번씩 들러 보세요.</li></ul>
+<p style="margin:14px 0 0">501층부터는 요일마다 다른 사원이 열려요.</p>
+<div class="tw"><table><tr><td><img src="../../heroes/f/el0.webp" width="48" height="48" alt="">목의 사원</td><td><span class="dy">월</span><span class="dy">수</span><span class="dy">목</span><span class="dy">일</span></td><td>펫 성장 열매</td></tr><tr><td><img src="../../heroes/f/el1.webp" width="48" height="48" alt="">화의 사원</td><td><span class="dy">화</span><span class="dy">목</span><span class="dy">일</span></td><td>원소 결정 · 보스의 정수</td></tr><tr><td><img src="../../heroes/f/el2.webp" width="48" height="48" alt="">토의 사원</td><td><span class="dy">화</span><span class="dy">토</span><span class="dy">일</span></td><td>강화석</td></tr><tr><td><img src="../../heroes/f/el3.webp" width="48" height="48" alt="">금의 사원</td><td><span class="dy">월</span><span class="dy">금</span><span class="dy">토</span><span class="dy">일</span></td><td>유물 고대 파편</td></tr><tr><td><img src="../../heroes/f/el4.webp" width="48" height="48" alt="">수의 사원</td><td><span class="dy">수</span><span class="dy">금</span><span class="dy">일</span></td><td>속성석</td></tr></table></div>
+</section>
+<section class="sec" id="s8">
+<h2>언제 무엇이 열리나요</h2>
+<p>층이 오를 때마다 하나씩 열리고, 열릴 때마다 선물이 와요. 보석만 모두 5,000개예요.</p>
+<ul class="op"><li><span>10층</span>장비</li><li><span>30층</span>퀘스트 · 출석</li><li><span>51층</span>이벤트</li><li><span>70층</span>유물</li><li><span>85층</span>상점</li><li><span>101층</span>무한 탑</li><li><span>120층</span>펫</li><li><span>135층</span>배속</li><li><span>151층</span>친구 · 순위표</li><li><span>201층</span>훈련장</li><li><span>251층</span>영구 특성 트리</li><li><span>301층</span>길드</li><li><span>501층</span>일일 던전</li><li><span>701층</span>성장 각인</li><li><span>1,000층</span>결투장 · 환생</li></ul>
+</section>
+<section class="sec" id="s9">
+<h2>자주 묻는 것</h2>
+<dl><dt>돈을 안 써도 되나요?</dt><dd>네. 결제하지 않아도 만 층까지 오를 수 있게 만들었어요. 소환 확률은 게임 안과 <a href="../odds.html">확률 안내</a>에서 모두 볼 수 있어요.</dd><dt>광고를 봐야 하나요?</dt><dd>아니요. 보고 싶을 때만 눌러서 보는 광고예요. 저절로 뜨는 광고는 없어요.</dd><dt>앱을 꺼 두면 어떻게 되나요?</dt><dd>층은 그대로 있고, 최대 4시간까지 방치 보상이 쌓여요.</dd><dt>안드로이드에서도 할 수 있나요?</dt><dd>지금은 iPhone에서 할 수 있어요. 안드로이드판은 준비하고 있어요.</dd></dl>
+</section>
+<section class="game">
+<p>귀여운 동료 25명과 만 층 탑을 오르는 방치형 RPG예요. 켜 두기만 해도 알아서 싸워요.</p>
+<a class="get" href="https://apps.apple.com/app/id6844950974">App Store에서 받기</a>
+<small>iPhone · 기본 무료 (인앱 구매 있음)</small>
+</section>
+<p class="ver">1.0.9 기준으로 적었어요. 업데이트로 숫자가 달라질 수 있어요.</p>
+</div>
+<footer>몽글몽글 만층탑 · <a href="https://x.com/MongleStudio">X</a> · <a href="https://www.instagram.com/monglestudio.official/">Instagram</a> · <a href="https://www.tiktok.com/@monglestudio">TikTok</a></footer>
+</body>
+</html>

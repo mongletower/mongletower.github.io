@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mongle Tower Guide: Tips for New Players</title>
+<meta name="description" content="The Mongle Tower guide: party order, element matchups, the five boss powers and who stops them, all ten weapons, and what to do every day, on one page.">
+<link rel="canonical" href="https://mongletower.github.io/en/guide/index.html">
+<meta name="apple-itunes-app" content="app-id=6844950974">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Mongle Tower">
+<meta property="og:title" content="Mongle Tower Guide: Tips for New Players">
+<meta property="og:description" content="The Mongle Tower guide: party order, element matchups, the five boss powers and who stops them, all ten weapons, and what to do every day, on one page.">
+<meta property="og:image" content="https://mongletower.github.io/guide/card/en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://mongletower.github.io/en/guide/index.html">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@MongleStudio">
+<meta name="twitter:image" content="https://mongletower.github.io/guide/card/en.jpg">
+<link rel="alternate" hreflang="ko" href="https://mongletower.github.io/ko/guide/index.html">
+<link rel="alternate" hreflang="en" href="https://mongletower.github.io/en/guide/index.html">
+<link rel="alternate" hreflang="ja" href="https://mongletower.github.io/ja/guide/index.html">
+<link rel="alternate" hreflang="x-default" href="https://mongletower.github.io/en/guide/index.html">
+<style>
+:root{--bg:#fbf7ff;--card:#fff;--ink:#3a2a4a;--sub:#7d6c8e;--pink:#e0559a;--line:#eadff3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Hiragino Sans','Noto Sans JP','PingFang TC','PingFang SC','Noto Sans Thai',sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.top{max-width:880px;margin:0 auto;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.brand{font-weight:800;color:var(--pink);text-decoration:none;font-size:19px;margin-right:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{padding:4px 11px;border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px;background:#f4ecfa}
+nav a[aria-current]{background:var(--pink);color:#fff}
+details{font-size:14px;width:100%}
+summary{cursor:pointer;color:var(--sub)}
+.langs{display:flex;flex-wrap:wrap;gap:4px 12px;padding:6px 0 2px}
+.langs a[aria-current]{font-weight:800}
+main{max-width:880px;margin:16px auto;padding:22px 24px;background:var(--card);border-radius:18px;box-shadow:0 2px 12px rgba(80,40,120,.08)}
+h1{font-size:24px;line-height:1.35;margin:0 0 8px;color:var(--pink)}
+h2{font-size:18px;margin:14px 0 4px}
+p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+p.li{padding-left:1.1em;text-indent:-1.1em}
+.gap{height:10px}
+.c{color:var(--c);color:color-mix(in srgb,var(--c) 70%,#2a1240)}
+.s{font-size:13px;color:var(--sub)}
+.l{font-size:18px}
+a{color:#7a3fbf}
+footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-size:13px}
+@media (max-width:520px){main{margin:10px 8px;padding:16px}h1{font-size:21px}}
+.get{display:inline-block;margin:14px 0 4px;padding:12px 26px;border-radius:999px;background:var(--pink);color:#fff;font-weight:800;font-size:17px;text-decoration:none;box-shadow:0 3px 0 #b83d79}
+.get:active{transform:translateY(2px);box-shadow:0 1px 0 #b83d79}
+.wrap{max-width:820px;margin:16px auto;padding:0 12px}
+.lead{text-align:center;padding:6px 8px 12px}
+.lead h1{font-size:28px;line-height:1.3;margin:0 0 6px;text-wrap:balance}
+.lead p{max-width:600px;margin:0 auto;text-wrap:balance}
+html[lang=ko] .wrap,html[lang=ja] h1,html[lang=ja] h2,html[lang=ja] b,html[lang=ja] .fl,html[lang=ja] .cl{word-break:keep-all}
+html[lang=ja] .wrap{word-break:auto-phrase}
+.sec li,.sec dd,.sec p{text-wrap:pretty}
+.wp .it span,.bs span{text-wrap:balance}
+.toc{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:0 0 16px;padding:0}
+.toc a{padding:6px 13px;border-radius:999px;background:#fff;box-shadow:0 1px 6px rgba(80,40,120,.1);color:var(--ink);text-decoration:none;font-size:14px;font-weight:700}
+.sec{background:#fff;border-radius:20px;padding:18px 18px 16px;margin:0 0 14px;box-shadow:0 2px 14px rgba(80,40,120,.08);scroll-margin-top:12px}
+.sec h2{font-size:21px;line-height:1.3;margin:0 0 10px;color:var(--pink);text-wrap:balance}
+.sec>p{margin:0 0 12px}
+.sec img{max-width:100%;height:auto}
+.step{list-style:none;margin:0;padding:0;counter-reset:s}
+.step li{counter-increment:s;position:relative;padding:0 0 13px 46px;min-height:34px}
+.step li:last-child{padding-bottom:0}
+.step li::before{content:counter(s);position:absolute;left:0;top:1px;width:32px;height:32px;border-radius:50%;background:var(--pink);color:#fff;font-weight:800;font-size:17px;line-height:32px;text-align:center}
+.step b,.pts b{display:block;font-size:17px}
+.pts{margin:0;padding:0;list-style:none}
+.pts li{position:relative;padding:0 0 10px 20px}
+.pts li:last-child{padding-bottom:0}
+.pts li::before{content:"";position:absolute;left:3px;top:.62em;width:8px;height:8px;border-radius:50%;background:#f08bb9}
+.shot{display:block;width:100%;border-radius:14px;margin:0 0 12px}
+.el{display:grid;grid-template-columns:270px 1fr;gap:6px 22px;align-items:center}
+.el svg{display:block;width:100%;height:auto;max-width:290px;margin:0 auto}
+.bs{display:grid;gap:9px}
+.bs div{display:grid;grid-template-columns:62px 1fr minmax(0,300px);gap:4px 14px;align-items:center;background:#faf6fd;border-radius:14px;padding:10px 12px}
+.bs .fl{font-weight:800;color:#6d3fa8;font-size:15px;line-height:1.25;text-align:center}
+.bs b{display:block;font-size:17px;line-height:1.35}
+.bs a{display:flex;align-items:center;gap:9px;text-decoration:none;color:var(--ink);background:#fff;border-radius:12px;padding:6px 10px 6px 6px;box-shadow:0 1px 6px rgba(80,40,120,.12);font-size:14.5px;line-height:1.35}
+.bs a img{width:46px;height:46px;border-radius:50%;background:#fdeef6;flex:none}
+.bs a b{font-size:15.5px;color:var(--pink)}
+.wp{display:grid;gap:9px}
+.wp div{display:grid;grid-template-columns:104px 1fr 1fr;gap:9px;align-items:stretch}
+.wp .cl{display:flex;align-items:center;justify-content:center;background:#f4ecfa;border-radius:12px;font-weight:800;font-size:15.5px;text-align:center;padding:4px}
+.wp .it{display:flex;align-items:center;gap:10px;background:#faf6fd;border-radius:12px;padding:8px 11px;font-size:14.5px;line-height:1.4}
+.wp .it img{width:48px;height:48px;flex:none}
+.wp .it b{display:block;font-size:16px}
+.tw{overflow-x:auto;margin:12px 0 0}
+table{border-collapse:separate;border-spacing:0 5px;width:100%;font-size:14.5px;line-height:1.35}
+td{background:#faf6fd;padding:7px 10px;vertical-align:middle}
+td:first-child{border-radius:10px 0 0 10px;white-space:nowrap;font-weight:800}
+td:last-child{border-radius:0 10px 10px 0}
+td img{width:20px;height:20px;vertical-align:-4px;margin-right:4px}
+.dy{display:inline-block;min-width:26px;padding:1px 7px;margin:1px 3px 1px 0;border-radius:999px;background:#fff;border:1.5px solid #dccbeb;font-weight:700;font-size:13px;text-align:center}
+.op{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:7px;margin:0;padding:0;list-style:none}
+.op li{display:flex;align-items:center;gap:9px;background:#faf6fd;border-radius:11px;padding:7px 11px;font-weight:700;font-size:14.5px;line-height:1.3}
+.op span{flex:none;min-width:58px;color:#6d3fa8;font-weight:800}
+dl{margin:0}
+dt{font-weight:800;font-size:16.5px;margin:0 0 2px}
+dd{margin:0 0 13px}
+dd:last-child{margin-bottom:0}
+.game{margin:18px 0;padding:18px 16px;text-align:center;background:#fff;border-radius:18px;box-shadow:0 2px 12px rgba(80,40,120,.08)}
+.game p{max-width:560px;margin:0 auto;text-wrap:balance}
+.game small,.ver{display:block;color:var(--sub);font-size:13px;text-align:center}
+@media (max-width:640px){.lead h1{font-size:24px}.sec{padding:16px 14px 14px}.el{grid-template-columns:1fr}.bs div{grid-template-columns:54px 1fr}.bs a{grid-column:1/3}.wp div{grid-template-columns:1fr 1fr}.wp .cl{grid-column:1/3;padding:5px}.wp .it{flex-direction:column;text-align:center;gap:4px;padding:9px 7px;font-size:13.5px}.op{grid-template-columns:1fr 1fr}.op li{flex-direction:column;align-items:flex-start;gap:0;font-size:14px}}
+</style>
+</head>
+<body>
+<header><div class="top">
+<a class="brand" href="../index.html">Mongle Tower</a>
+<nav><a href="../index.html">Home</a><a href="index.html" aria-current="page">Guide</a><a href="../heroes/index.html">25 Heroes</a><a href="../photos/index.html">Photos</a></nav><nav><a href="../../ko/guide/index.html" lang="ko">한국어</a><a href="../../en/guide/index.html" lang="en" aria-current="true">English</a><a href="../../ja/guide/index.html" lang="ja">日本語</a></nav>
+</div></header>
+<div class="wrap">
+<section class="lead">
+<h1>A Guide for New Players</h1>
+<p>The heroes fight on their own, but a few tips will get you up the tower much faster. Written by Mongle Studio, the makers of the game.</p>
+</section>
+<nav class="toc"><a href="#s1">Your first 10 minutes</a><a href="#s2">Party order</a><a href="#s3">Elements</a><a href="#s4">A boss every 50 floors</a><a href="#s5">The ten weapons</a><a href="#s6">Getting stronger</a><a href="#s7">Good things to do every day</a><a href="#s8">What opens when</a><a href="#s9">Questions</a></nav>
+<section class="sec" id="s1">
+<h2>Your first 10 minutes</h2>
+<ol class="step"><li><b>Pick a hero you like</b>After your first summon you choose one Epic hero for free. Every hero evolves through four stages, so go with the one you like best.</li><li><b>Hold to level up</b>Got gold? Open Characters and hold the Level Up button. It keeps going for as long as you hold it.</li><li><b>Summon gear on floor 10</b>Floor 10 unlocks gear and gives you 900 gems, exactly enough for a 10x gear summon. Then tap Party Auto‑Equip.</li><li><b>Your first boss on floor 50</b>Lost? Level up and merge your gear before you try again.</li><li><b>Seven days of login gifts</b>Choose a Legendary hero on day 4 and Mythic gear on day 7.</li></ol>
+</section>
+<section class="sec" id="s2">
+<h2>Party order</h2>
+<img class="shot" src="../../guide/party_en.jpg" width="1200" height="495" alt="Lulu in slot 1, Mina in slot 2 and Luke in slot 3 fighting a monster">
+<ul class="pts"><li>Slot 3 is the front. The hero in front takes the hits, so put a sturdy Swordsman there.</li><li>The hero right in front of a Healer gets that Healer&#x27;s buff at 1.5x. Give the spot to your strongest attacker.</li><li>So the basic order is 1 Healer, 2 attacker, 3 Swordsman. Not sure? Tap Recommended Party.</li></ul>
+</section>
+<section class="sec" id="s3">
+<h2>Elements</h2>
+<div class="el"><div><svg viewBox="0 0 300 300" role="img" aria-label="Wood beats Earth, Earth beats Water, Water beats Fire, Fire beats Metal, Metal beats Wood"><path d="M192.3 55.0A104 104 0 0 1 226.1 79.1" fill="none" stroke="#43a047" stroke-width="6" stroke-linecap="round"/><path d="M234.1 88.9L217.2 82.8L229.9 70.1Z" fill="#43a047"/><path d="M253.4 160.9A104 104 0 0 1 241.0 200.4" fill="none" stroke="#c19a3b" stroke-width="6" stroke-linecap="round"/><path d="M234.1 211.1L234.6 193.1L250.7 201.3Z" fill="#c19a3b"/><path d="M171.6 251.7A104 104 0 0 1 130.2 252.1" fill="none" stroke="#3d8bfd" stroke-width="6" stroke-linecap="round"/><path d="M117.9 248.9L135.1 243.8L132.3 261.6Z" fill="#3d8bfd"/><path d="M59.9 202.0A104 104 0 0 1 46.8 162.7" fill="none" stroke="#e8553a" stroke-width="6" stroke-linecap="round"/><path d="M46.0 150.0L56.2 164.9L38.4 167.7Z" fill="#e8553a"/><path d="M72.7 80.4A104 104 0 0 1 106.0 55.7" fill="none" stroke="#7f8794" stroke-width="6" stroke-linecap="round"/><path d="M117.9 51.1L106.9 65.4L98.7 49.3Z" fill="#7f8794"/><circle cx="150.0" cy="46.0" r="33" fill="#fff" stroke="#43a047" stroke-width="3.5"/><image href="../../heroes/f/el0.webp" x="135.0" y="21.0" width="30" height="30"/><text x="150.0" y="67.0" text-anchor="middle" font-size="15" font-weight="800" fill="#4a305c">Wood</text><circle cx="248.9" cy="117.9" r="33" fill="#fff" stroke="#c19a3b" stroke-width="3.5"/><image href="../../heroes/f/el2.webp" x="233.9" y="92.9" width="30" height="30"/><text x="248.9" y="138.9" text-anchor="middle" font-size="15" font-weight="800" fill="#4a305c">Earth</text><circle cx="211.1" cy="234.1" r="33" fill="#fff" stroke="#3d8bfd" stroke-width="3.5"/><image href="../../heroes/f/el4.webp" x="196.1" y="209.1" width="30" height="30"/><text x="211.1" y="255.1" text-anchor="middle" font-size="15" font-weight="800" fill="#4a305c">Water</text><circle cx="88.9" cy="234.1" r="33" fill="#fff" stroke="#e8553a" stroke-width="3.5"/><image href="../../heroes/f/el1.webp" x="73.9" y="209.1" width="30" height="30"/><text x="88.9" y="255.1" text-anchor="middle" font-size="15" font-weight="800" fill="#4a305c">Fire</text><circle cx="51.1" cy="117.9" r="33" fill="#fff" stroke="#7f8794" stroke-width="3.5"/><image href="../../heroes/f/el3.webp" x="36.1" y="92.9" width="30" height="30"/><text x="51.1" y="138.9" text-anchor="middle" font-size="15" font-weight="800" fill="#4a305c">Metal</text></svg></div><div><p style="margin:0 0 9px;font-weight:700">Each element is strong against the one its arrow points to.</p><ul class="pts"><li>With the advantage you deal 1.5x damage and take only 0.7x. At a disadvantage you deal 0.7x and take 1.3x.</li><li>Monsters change element on every floor: Wood, Fire, Earth, Metal, Water. The boss on every 50th floor is always Water, so Earth heroes are a great help.</li><li>Some elements help each other: Wood and Fire, Fire and Earth, Earth and Metal, Metal and Water, Water and Wood. Every pair in your party adds 10% ATK and HP.</li></ul></div></div>
+</section>
+<section class="sec" id="s4">
+<h2>A boss every 50 floors</h2>
+<p>Bosses have five powers that repeat in this order. The right hero in your party makes each one much easier.</p>
+<div class="bs"><div><span class="fl">Floor 50</span><span><b>Shield</b>A shield worth 30% of its HP has to go first</span><a href="../heroes/bella.html"><img src="../../heroes/f/bella-1.webp" width="112" height="112" alt="" loading="lazy"><span><b>Bella</b>Triple damage to the shield</span></a></div><div><span class="fl">Floor 100</span><span><b>Berserk</b>Its attack doubles below half HP</span><a href="../heroes/lulu.html"><img src="../../heroes/f/lulu-1.webp" width="112" height="112" alt="" loading="lazy"><span><b>Lulu</b>It no longer gets stronger</span></a></div><div><span class="fl">Floor 150</span><span><b>Regeneration</b>It heals 2% of its HP every second</span><a href="../heroes/sylphia.html"><img src="../../heroes/f/sylphia-1.webp" width="112" height="112" alt="" loading="lazy"><span><b>Sylphia</b>It can no longer heal</span></a></div><div><span class="fl">Floor 200</span><span><b>Earth Slam</b>It hits the whole party every 5 seconds</span><a href="../heroes/terra.html"><img src="../../heroes/f/terra-1.webp" width="112" height="112" alt="" loading="lazy"><span><b>Terra</b>The slam does half damage</span></a></div><div><span class="fl">Floor 250</span><span><b>Thorn Armor</b>It hurts whoever hits it</span><a href="../heroes/dodam.html"><img src="../../heroes/f/dodam-1.webp" width="112" height="112" alt="" loading="lazy"><span><b>Dodam</b>No more thorn damage</span></a></div></div>
+</section>
+<section class="sec" id="s5">
+<h2>The ten weapons</h2>
+<p>Each class can use two kinds of weapon. Switch the weapon and the same hero&#x27;s skill works differently.</p>
+<div class="wp"><div><span class="cl">Swordsman</span><span class="it"><img src="../../guide/w_sword.webp" width="120" height="120" alt="" loading="lazy"><span><b>Sword</b>Balanced. You take less damage for 4 seconds after a skill</span></span><span class="it"><img src="../../guide/w_great.webp" width="120" height="120" alt="" loading="lazy"><span><b>Greatsword</b>Slow but strong. 10% more with an element advantage</span></span></div><div><span class="cl">Rogue</span><span class="it"><img src="../../guide/w_dagger.webp" width="120" height="120" alt="" loading="lazy"><span><b>Dagger</b>Fast. +15% crit rate</span></span><span class="it"><img src="../../guide/w_star.webp" width="120" height="120" alt="" loading="lazy"><span><b>Shuriken</b>Very fast. 5% chance to strike again</span></span></div><div><span class="cl">Archer</span><span class="it"><img src="../../guide/w_bow.webp" width="120" height="120" alt="" loading="lazy"><span><b>Bow</b>+30% crit damage</span></span><span class="it"><img src="../../guide/w_xbow.webp" width="120" height="120" alt="" loading="lazy"><span><b>Crossbow</b>+15% damage to bosses</span></span></div><div><span class="cl">Mage</span><span class="it"><img src="../../guide/w_staff.webp" width="120" height="120" alt="" loading="lazy"><span><b>Staff</b>+20% skill damage</span></span><span class="it"><img src="../../guide/w_wand.webp" width="120" height="120" alt="" loading="lazy"><span><b>Wand</b>−10% skill cooldown</span></span></div><div><span class="cl">Healer</span><span class="it"><img src="../../guide/w_orb.webp" width="120" height="120" alt="" loading="lazy"><span><b>Orb</b>+20% healing</span></span><span class="it"><img src="../../guide/w_book.webp" width="120" height="120" alt="" loading="lazy"><span><b>Holy Tome</b>Buffs last 2 seconds longer</span></span></div></div>
+</section>
+<section class="sec" id="s6">
+<h2>Getting stronger</h2>
+<ul class="pts"><li><b>Merge</b>Put gear of the same grade together. If it works you get gear one grade higher, and if it fails you still get half of it back.</li><li><b>Break and evolve</b>Summon a hero you already have and it gains one Break. After five Breaks it evolves: a new look and a big jump in power.</li><li><b>Collecting helps too</b>Heroes outside your party count as well. Each one you own gives everyone +3% ATK and HP.</li><li><b>Hidden bonds</b>Some pairs of heroes share a secret bond that shows itself when they hunt together. Take your time finding out who.</li><li><b>Rebirth</b>Past floor 1,000 you can be reborn. You keep your levels, gold and gear, and climb an even taller tower from the start. The points you earn buy lasting boosts to attack, gold and more. A good time for it is when the monsters get too tough.</li></ul>
+</section>
+<section class="sec" id="s7">
+<h2>Good things to do every day</h2>
+<ul class="pts"><li>Collect the login gift and daily quests</li><li>Try the Endless Tower three times</li><li>Swap gem gifts with friends</li><li>Rewards pile up for up to 4 hours while you are away, so drop by before bed and after you wake up.</li></ul>
+<p style="margin:14px 0 0">From floor 501, different temples open each day.</p>
+<div class="tw"><table><tr><td><img src="../../heroes/f/el0.webp" width="48" height="48" alt="">Wood Temple</td><td><span class="dy">Mon</span><span class="dy">Wed</span><span class="dy">Thu</span><span class="dy">Sun</span></td><td>Pet Growth Fruit</td></tr><tr><td><img src="../../heroes/f/el1.webp" width="48" height="48" alt="">Fire Temple</td><td><span class="dy">Tue</span><span class="dy">Thu</span><span class="dy">Sun</span></td><td>Crystals, Boss Essence</td></tr><tr><td><img src="../../heroes/f/el2.webp" width="48" height="48" alt="">Earth Temple</td><td><span class="dy">Tue</span><span class="dy">Sat</span><span class="dy">Sun</span></td><td>Upgrade Stones</td></tr><tr><td><img src="../../heroes/f/el3.webp" width="48" height="48" alt="">Metal Temple</td><td><span class="dy">Mon</span><span class="dy">Fri</span><span class="dy">Sat</span><span class="dy">Sun</span></td><td>Relic Shards</td></tr><tr><td><img src="../../heroes/f/el4.webp" width="48" height="48" alt="">Water Temple</td><td><span class="dy">Wed</span><span class="dy">Fri</span><span class="dy">Sun</span></td><td>Element Stones</td></tr></table></div>
+</section>
+<section class="sec" id="s8">
+<h2>What opens when</h2>
+<p>Features open one at a time as you climb, each with a gift. The gems alone add up to 5,000.</p>
+<ul class="op"><li><span>F10</span>Gear</li><li><span>F30</span>Quests, Check-in</li><li><span>F51</span>Events</li><li><span>F70</span>Relics</li><li><span>F85</span>Shop</li><li><span>F101</span>Endless Tower</li><li><span>F120</span>Pets</li><li><span>F135</span>Speed</li><li><span>F151</span>Friends, Leaderboard</li><li><span>F201</span>Training Ground</li><li><span>F251</span>Eternal Talent Tree</li><li><span>F301</span>Guild</li><li><span>F501</span>Daily Dungeon</li><li><span>F701</span>Growth Seal</li><li><span>F1,000</span>Arena, Rebirth</li></ul>
+</section>
+<section class="sec" id="s9">
+<h2>Questions</h2>
+<dl><dt>Can I play for free?</dt><dd>Yes. The game is made so that you can reach floor 10,000 without paying. Every summon rate is shown in the game and on our <a href="../odds.html">odds page</a>.</dd><dt>Do I have to watch ads?</dt><dd>No. Ads only play when you tap to watch one. Nothing pops up on its own.</dd><dt>What happens while the app is closed?</dt><dd>Your floor stays where it is, and up to 4 hours of idle rewards pile up.</dd><dt>Is it on Android?</dt><dd>For now it is on iPhone. An Android version is on the way.</dd></dl>
+</section>
+<section class="game">
+<p>A cute idle RPG: climb a 10,000-floor tower with 25 little heroes who fight on their own.</p>
+<a class="get" href="https://apps.apple.com/app/id6844950974">Get it on the App Store</a>
+<small>iPhone · Free to play (in-app purchases)</small>
+</section>
+<p class="ver">Written for version 1.0.9. Numbers can change with updates.</p>
+</div>
+<footer>Mongle Tower · <a href="https://x.com/MongleStudio">X</a> · <a href="https://www.instagram.com/monglestudio.official/">Instagram</a> · <a href="https://www.tiktok.com/@monglestudio">TikTok</a></footer>
+</body>
+</html>

@@ -74,6 +74,13 @@ html[lang=ko] .intro,html[lang=ja] .intro h1,html[lang^=zh] .intro h1{word-break
 .album span{display:block;padding:6px 2px 9px;word-break:keep-all;text-wrap:balance}
 .album .m{display:block;margin:10px 6px 0;text-align:right}
 @media (max-width:520px){.album a.p{font-size:12.5px;padding:5px 5px 0}.album div{gap:6px}}
+.tips{max-width:880px;margin:14px auto 0;padding:0 8px}
+.tips a{display:flex;align-items:center;gap:14px;background:#fff;border-radius:18px;padding:10px 18px 10px 10px;box-shadow:0 2px 12px rgba(80,40,120,.12);text-decoration:none;color:var(--ink)}
+.tips img{width:150px;height:62px;object-fit:cover;object-position:0 60%;border-radius:12px;flex:none}
+.tips b{display:block;color:var(--pink);font-size:18px;line-height:1.3;word-break:keep-all}
+.tips span span{display:block;font-size:14px;line-height:1.4;word-break:keep-all;text-wrap:balance}
+.tips i{margin-left:auto;flex:none;width:11px;height:11px;border:solid var(--pink);border-width:3px 3px 0 0;transform:rotate(45deg)}
+@media (max-width:520px){.tips img{width:104px;height:58px}.tips a{gap:11px;padding-right:14px}.tips b{font-size:16px}.tips span span{font-size:13px}}
 .crew{max-width:880px;margin:14px auto 0;padding:0 8px}
 .crew h2{margin:0 6px 8px;color:var(--pink)}
 .crew div{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
@@ -104,6 +111,9 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI"
 <small>iPhone · 基本プレイ無料（アプリ内課金あり）</small>
 </section>
 <div class="pics"><img src="home/2.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/3.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/4.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/5.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/6.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/7.jpg" width="960" height="442" alt="" loading="lazy"></div>
+<section class="tips">
+<a href="guide/index.html"><img src="../guide/party_ja.jpg" width="1200" height="495" alt="" loading="lazy"><span><b>はじめての方への攻略ガイド</b><span>並び順、属性の相性、ボス対策、武器10種</span></span><i></i></a>
+</section>
 <section class="crew">
 <h2>仲間25人</h2>
 <div><a class="p c0" href="heroes/ciel.html"><img src="../heroes/ciel.webp" width="360" height="480" alt="風の神弓" loading="lazy">シエル</a><a class="p c1" href="heroes/ifria.html"><img src="../heroes/ifria.webp" width="360" height="480" alt="紅炎の大魔法使い" loading="lazy">イフリア</a><a class="p c2" href="heroes/terra.html"><img src="../heroes/terra.webp" width="360" height="480" alt="大地の大司祭" loading="lazy">テラ</a><a class="p c3" href="heroes/argen.html"><img src="../heroes/argen.webp" width="360" height="480" alt="剣聖ソードマスター" loading="lazy">アルジェン</a><a class="p c4" href="heroes/nox.html"><img src="../heroes/nox.webp" width="360" height="480" alt="深淵の暗殺者" loading="lazy">ノクス</a></div>
