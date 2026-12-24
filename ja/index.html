@@ -74,6 +74,19 @@ html[lang=ko] .intro,html[lang=ja] .intro h1,html[lang^=zh] .intro h1{word-break
 .album span{display:block;padding:6px 2px 9px;word-break:keep-all;text-wrap:balance}
 .album .m{display:block;margin:10px 6px 0;text-align:right}
 @media (max-width:520px){.album a.p{font-size:12.5px;padding:5px 5px 0}.album div{gap:6px}}
+.crew{max-width:880px;margin:14px auto 0;padding:0 8px}
+.crew h2{margin:0 6px 8px;color:var(--pink)}
+.crew div{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.crew a.p{display:block;padding:8px 2px 8px;border-radius:14px;box-shadow:0 2px 12px rgba(80,40,120,.12);text-decoration:none;color:var(--ink);font-weight:800;font-size:15px;text-align:center;line-height:1.25;overflow:hidden}
+.crew img{display:block;width:94%;height:auto;margin:0 auto 3px}
+.crew .m{display:block;margin:10px 6px 0;text-align:right}
+@media (max-width:520px){.crew div{display:flex;overflow-x:auto;gap:8px;padding:0 0 6px;scroll-snap-type:x proximity}.crew a.p{flex:0 0 31%;font-size:13.5px;scroll-snap-align:start}}
+.crew .c0{background:linear-gradient(#e8f9de,#aade9e)}
+.crew .c1{background:linear-gradient(#ffecde,#ffb496)}
+.crew .c2{background:linear-gradient(#fcf3dc,#e8cb8e)}
+.crew .c3{background:linear-gradient(#f1f3fb,#bec8e0)}
+.crew .c4{background:linear-gradient(#e2f3ff,#9ccefa)}
+body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI",Meiryo,system-ui,"Noto Sans JP",sans-serif}
 </style>
 </head>
 <body>
@@ -91,6 +104,11 @@ html[lang=ko] .intro,html[lang=ja] .intro h1,html[lang^=zh] .intro h1{word-break
 <small>iPhone · 基本プレイ無料（アプリ内課金あり）</small>
 </section>
 <div class="pics"><img src="home/2.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/3.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/4.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/5.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/6.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/7.jpg" width="960" height="442" alt="" loading="lazy"></div>
+<section class="crew">
+<h2>仲間25人</h2>
+<div><a class="p c0" href="heroes/ciel.html"><img src="../heroes/ciel.webp" width="360" height="480" alt="風の神弓" loading="lazy">シエル</a><a class="p c1" href="heroes/ifria.html"><img src="../heroes/ifria.webp" width="360" height="480" alt="紅炎の大魔法使い" loading="lazy">イフリア</a><a class="p c2" href="heroes/terra.html"><img src="../heroes/terra.webp" width="360" height="480" alt="大地の大司祭" loading="lazy">テラ</a><a class="p c3" href="heroes/argen.html"><img src="../heroes/argen.webp" width="360" height="480" alt="剣聖ソードマスター" loading="lazy">アルジェン</a><a class="p c4" href="heroes/nox.html"><img src="../heroes/nox.webp" width="360" height="480" alt="深淵の暗殺者" loading="lazy">ノクス</a></div>
+<a class="m" href="heroes/index.html">仲間をすべて見る</a>
+</section>
 <section class="album">
 <h2>みんなの休日</h2>
 <div><a class="p" href="photos/nox-rabbits.html"><img src="../photos/t/nox-rabbits.jpg" width="440" height="301" alt="ノクス" loading="lazy"><span>…自分で<wbr>かぶった<wbr>わけじゃない。</span></a><a class="p" href="photos/snowman.html"><img src="../photos/t/snowman.jpg" width="440" height="301" alt="ルークとミナ" loading="lazy"><span>鼻は、<wbr>ぼくが<wbr>つけました！</span></a><a class="p" href="photos/argen-kittens.html"><img src="../photos/t/argen-kittens.jpg" width="440" height="301" alt="アルジェン" loading="lazy"><span>誰にも<wbr>言わないで。</span></a></div>

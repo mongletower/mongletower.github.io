@@ -74,6 +74,18 @@ html[lang=ko] .intro,html[lang=ja] .intro h1,html[lang^=zh] .intro h1{word-break
 .album span{display:block;padding:6px 2px 9px;word-break:keep-all;text-wrap:balance}
 .album .m{display:block;margin:10px 6px 0;text-align:right}
 @media (max-width:520px){.album a.p{font-size:12.5px;padding:5px 5px 0}.album div{gap:6px}}
+.crew{max-width:880px;margin:14px auto 0;padding:0 8px}
+.crew h2{margin:0 6px 8px;color:var(--pink)}
+.crew div{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.crew a.p{display:block;padding:8px 2px 8px;border-radius:14px;box-shadow:0 2px 12px rgba(80,40,120,.12);text-decoration:none;color:var(--ink);font-weight:800;font-size:15px;text-align:center;line-height:1.25;overflow:hidden}
+.crew img{display:block;width:94%;height:auto;margin:0 auto 3px}
+.crew .m{display:block;margin:10px 6px 0;text-align:right}
+@media (max-width:520px){.crew div{display:flex;overflow-x:auto;gap:8px;padding:0 0 6px;scroll-snap-type:x proximity}.crew a.p{flex:0 0 31%;font-size:13.5px;scroll-snap-align:start}}
+.crew .c0{background:linear-gradient(#e8f9de,#aade9e)}
+.crew .c1{background:linear-gradient(#ffecde,#ffb496)}
+.crew .c2{background:linear-gradient(#fcf3dc,#e8cb8e)}
+.crew .c3{background:linear-gradient(#f1f3fb,#bec8e0)}
+.crew .c4{background:linear-gradient(#e2f3ff,#9ccefa)}
 </style>
 </head>
 <body>
@@ -92,6 +104,11 @@ html[lang=ko] .intro,html[lang=ja] .intro h1,html[lang^=zh] .intro h1{word-break
 <small>Not available in every country yet.</small>
 </section>
 <div class="pics"><img src="home/2.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/3.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/4.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/5.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/6.jpg" width="960" height="442" alt="" loading="lazy"><img src="home/7.jpg" width="960" height="442" alt="" loading="lazy"></div>
+<section class="crew">
+<h2>25 Heroes</h2>
+<div><a class="p c0" href="heroes/ciel.html"><img src="../heroes/ciel.webp" width="360" height="480" alt="Divine Archer of the Wind" loading="lazy">Ciel</a><a class="p c1" href="heroes/ifria.html"><img src="../heroes/ifria.webp" width="360" height="480" alt="Crimson Flame Archmage" loading="lazy">Ifria</a><a class="p c2" href="heroes/terra.html"><img src="../heroes/terra.webp" width="360" height="480" alt="High Priestess of the Earth" loading="lazy">Terra</a><a class="p c3" href="heroes/argen.html"><img src="../heroes/argen.webp" width="360" height="480" alt="Sword Saint" loading="lazy">Argen</a><a class="p c4" href="heroes/nox.html"><img src="../heroes/nox.webp" width="360" height="480" alt="Abyss Assassin" loading="lazy">Nox</a></div>
+<a class="m" href="heroes/index.html">See all heroes</a>
+</section>
 <section class="album">
 <h2>Days Off</h2>
 <div><a class="p" href="photos/nox-rabbits.html"><img src="../photos/t/nox-rabbits.jpg" width="440" height="301" alt="Nox" loading="lazy"><span>…I didn&#x27;t put this on.</span></a><a class="p" href="photos/snowman.html"><img src="../photos/t/snowman.jpg" width="440" height="301" alt="Luke &amp; Mina" loading="lazy"><span>I did the nose!</span></a><a class="p" href="photos/argen-kittens.html"><img src="../photos/t/argen-kittens.jpg" width="440" height="301" alt="Argen" loading="lazy"><span>Don&#x27;t tell anyone.</span></a></div>

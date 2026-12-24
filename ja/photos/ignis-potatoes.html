@@ -62,6 +62,9 @@ html[lang=ja] p{word-break:auto-phrase}
 .big .say{display:block;font-size:26px;line-height:1.35;font-weight:800;color:var(--ink);text-wrap:balance}
 .big .who{display:inline-flex;align-items:center;gap:6px;margin-top:8px;color:var(--pink);font-weight:800}
 .big p{margin:10px auto 0;max-width:560px;text-wrap:pretty}
+.hs{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin:14px 0 0}
+.hs a{display:inline-flex;align-items:center;gap:8px;padding:4px 16px 4px 5px;border-radius:999px;background:#f4ecfa;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+.hs img{width:38px;height:38px;border-radius:50%;background:#fff}
 .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
 .grid .pola{padding:8px 8px 0;transition:transform .15s}
 .grid .pola:hover{transform:translateY(-3px)}
@@ -75,15 +78,16 @@ html[lang=ja] p{word-break:auto-phrase}
 .nx{display:flex;justify-content:space-between;gap:8px;margin:12px 2px 0}
 .nx a{padding:7px 16px;border-radius:999px;background:#f4ecfa;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
 @media (max-width:620px){.grid{grid-template-columns:repeat(2,1fr);gap:10px}.big .say{font-size:22px}.lead h1{font-size:24px}}
+body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI",Meiryo,system-ui,"Noto Sans JP",sans-serif}
 </style>
 </head>
 <body>
 <header><div class="top">
 <a class="brand" href="../index.html">モングルタワー</a>
-<nav><a href="../index.html">ホーム</a><a href="index.html">みんなの休日</a></nav><nav><a href="../../ko/photos/ignis-potatoes.html" lang="ko">한국어</a><a href="../../en/photos/ignis-potatoes.html" lang="en">English</a><a href="../../ja/photos/ignis-potatoes.html" lang="ja" aria-current="true">日本語</a></nav>
+<nav><a href="../index.html">ホーム</a><a href="index.html">みんなの休日</a><a href="../heroes/index.html">仲間25人</a></nav><nav><a href="../../ko/photos/ignis-potatoes.html" lang="ko">한국어</a><a href="../../en/photos/ignis-potatoes.html" lang="en">English</a><a href="../../ja/photos/ignis-potatoes.html" lang="ja" aria-current="true">日本語</a></nav>
 </div></header>
 <div class="wrap">
-<div class="pola big"><img src="../../photos/ignis-potatoes.jpg" width="1216" height="832" alt="イグニス"><div class="cap"><span class="say">俺の剣は<wbr>冷めない。</span><span class="who">イグニス</span><p>おかげで焼きいもが、とてもよく焼けます。</p></div></div>
+<div class="pola big"><img src="../../photos/ignis-potatoes.jpg" width="1216" height="832" alt="イグニス"><div class="cap"><span class="say">俺の剣は<wbr>冷めない。</span><span class="who">イグニス</span><p>おかげで焼きいもが、とてもよく焼けます。</p><div class="hs"><a href="../heroes/ignis.html"><img src="../../heroes/f/ignis-1.webp" width="112" height="112" alt="">イグニスを見る</a></div></div></div>
 <div class="nx"><a href="sirin-icecream.html" aria-label="シリン">←</a><a href="index.html">アルバムへ</a><a href="lulu-slime.html" aria-label="ルル">→</a></div>
 <section class="game">
 <p>かわいい仲間25人と1万階の塔を登る放置RPGです。つけておくだけで、自動で戦ってくれます。</p>
