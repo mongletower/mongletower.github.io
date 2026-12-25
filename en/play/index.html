@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mongle Tower Browser Demo - Play in 1 Minute, No Install</title>
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta name="description" content="No install, no sign-up: summon 10 heroes right in your browser, pick your favorite three and set off. It takes about a minute.">
+<link rel="canonical" href="https://mongletower.github.io/en/play/">
+<meta name="apple-itunes-app" content="app-id=6844950974">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Mongle Tower">
+<meta property="og:title" content="Mongle Tower Browser Demo - Play in 1 Minute, No Install">
+<meta property="og:description" content="No install, no sign-up: summon 10 heroes right in your browser, pick your favorite three and set off. It takes about a minute.">
+<meta property="og:image" content="https://mongletower.github.io/play/card/en.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://mongletower.github.io/en/play/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@MongleStudio">
+<meta name="twitter:image" content="https://mongletower.github.io/play/card/en.jpg">
+<link rel="alternate" hreflang="ko" href="https://mongletower.github.io/ko/play/">
+<link rel="alternate" hreflang="en" href="https://mongletower.github.io/en/play/">
+<link rel="alternate" hreflang="ja" href="https://mongletower.github.io/ja/play/">
+<link rel="alternate" hreflang="x-default" href="https://mongletower.github.io/en/play/">
+<style>
+:root{--bg:#fbf7ff;--card:#fff;--ink:#3a2a4a;--sub:#7d6c8e;--pink:#e0559a;--line:#eadff3}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,'Segoe UI','Apple SD Gothic Neo','Malgun Gothic','Noto Sans KR','Hiragino Sans','Noto Sans JP','PingFang TC','PingFang SC','Noto Sans Thai',sans-serif}
+header{background:#fff;border-bottom:1px solid var(--line)}
+.top{max-width:880px;margin:0 auto;padding:10px 16px;display:flex;flex-wrap:wrap;gap:8px 14px;align-items:center}
+.brand{font-weight:800;color:var(--pink);text-decoration:none;font-size:19px;margin-right:auto}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{padding:4px 11px;border-radius:999px;color:var(--ink);text-decoration:none;font-size:14px;background:#f4ecfa}
+nav a[aria-current]{background:var(--pink);color:#fff}
+details{font-size:14px;width:100%}
+summary{cursor:pointer;color:var(--sub)}
+.langs{display:flex;flex-wrap:wrap;gap:4px 12px;padding:6px 0 2px}
+.langs a[aria-current]{font-weight:800}
+main{max-width:880px;margin:16px auto;padding:22px 24px;background:var(--card);border-radius:18px;box-shadow:0 2px 12px rgba(80,40,120,.08)}
+h1{font-size:24px;line-height:1.35;margin:0 0 8px;color:var(--pink)}
+h2{font-size:18px;margin:14px 0 4px}
+p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+p.li{padding-left:1.1em;text-indent:-1.1em}
+.gap{height:10px}
+.c{color:var(--c);color:color-mix(in srgb,var(--c) 70%,#2a1240)}
+.s{font-size:13px;color:var(--sub)}
+.l{font-size:18px}
+a{color:#7a3fbf}
+footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-size:13px}
+@media (max-width:520px){main{margin:10px 8px;padding:16px}h1{font-size:21px}}
+.wrap{max-width:900px;margin:12px auto;padding:0 12px}
+html[lang=ko] .wrap{word-break:keep-all}
+html[lang=ja] .wrap{word-break:auto-phrase}
+button{font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+.box{position:relative;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 2px 16px rgba(80,40,120,.14);margin:0 0 14px}
+#intro,#sum,#play,#end{display:none}
+body:not(.on) #intro,.s-sum #sum,.s-play #play,.s-end #end{display:block}
+#intro{text-align:center;background:#6a4aa8 url(../../play/ui/title.webp) center 30%/cover}
+.iv{padding:min(26vw,190px) 16px 26px;background:linear-gradient(rgba(60,24,96,0) 30%,rgba(60,24,96,.82));color:#fff}
+.iv .lg{display:block;width:min(62%,330px);height:auto;margin:0 auto 12px;filter:drop-shadow(0 4px 10px rgba(60,20,90,.45))}
+.iv h1{color:#fff;font-size:29px;margin:0 0 4px;text-wrap:balance;text-shadow:0 2px 10px rgba(50,20,80,.6)}
+.iv p{font-size:16.5px;text-wrap:balance;text-shadow:0 1px 6px rgba(50,20,80,.7)}
+.iv small{display:block;margin-top:9px;font-size:13px;opacity:.92}
+.go{display:inline-block;border:0;margin:16px 0 0;padding:15px 34px;border-radius:99px;background:var(--pink);color:#fff;font-weight:800;font-size:20px;line-height:1.25;text-decoration:none;box-shadow:0 4px 0 #b83d79}
+.go:active{transform:translateY(3px);box-shadow:0 1px 0 #b83d79}
+.go:disabled{background:#c9b9d6;box-shadow:0 4px 0 #a894b8;cursor:default}
+.gh{border:0;border-radius:99px;background:#f1e8f8;padding:12px 20px;font-weight:800;font-size:16px;line-height:1.3;color:var(--ink)}
+.nogl #begin{display:none}
+.nogl .ng{display:block!important;margin-top:16px;font-weight:700}
+/* 소환 */
+#sum{background:linear-gradient(#4b3a86,#8a62b8 60%,#c58acb);padding:14px 12px 18px;text-align:center;color:#fff}
+#sumh{font-size:20px;font-weight:800;margin:0 0 10px;text-shadow:0 1px 6px rgba(40,16,70,.6);text-wrap:balance}
+.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;max-width:660px;margin:0 auto;perspective:900px}
+.cd{position:relative;border:0;padding:0;background:none;aspect-ratio:224/290;border-radius:12px;animation:cin .38s backwards cubic-bezier(.2,.9,.3,1.15);outline-offset:3px}
+@keyframes cin{from{opacity:0;transform:translateY(26px) scale(.86)}}
+.in{position:absolute;inset:0;transform-style:preserve-3d;transition:transform .42s cubic-bezier(.3,.7,.3,1)}
+.f .in{transform:rotateY(180deg)}
+.bk,.ft{position:absolute;inset:0;width:100%;height:100%;border-radius:11px;backface-visibility:hidden;-webkit-backface-visibility:hidden}
+.bk{object-fit:fill;box-shadow:0 3px 9px rgba(40,16,70,.35)}
+.ft{transform:rotateY(180deg);overflow:hidden;border:3px solid var(--g);box-shadow:0 3px 9px rgba(40,16,70,.35)}
+.ft img{position:absolute;left:50%;top:3%;height:93%;width:auto;max-width:none;transform:translateX(-50%)}
+.nm{position:absolute;left:0;right:0;bottom:0;padding:9px 2px 3px;font-size:14px;font-weight:800;line-height:1.2;color:#fff;background:linear-gradient(transparent,var(--g) 55%);text-shadow:0 1px 2px rgba(0,0,0,.45)}
+.ft em{position:absolute;left:3px;top:3px;background:#ff5a8a;color:#fff;border-radius:6px;font:800 9px/1.45 system-ui;padding:0 4px}
+.g4 .bk,.g4.f .ft{box-shadow:0 0 18px 3px rgba(255,214,110,.75)}
+.cd u{position:absolute;inset:-5px;border-radius:15px;border:4px solid transparent;pointer-events:none;transition:border-color .15s}
+.cd.pk u{border-color:#ffe27a}
+.cd.pk::after{content:"";position:absolute;right:-6px;top:-7px;width:26px;height:26px;border-radius:50%;background:#ffe27a url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 26 26'%3E%3Cpath d='M7 13.5l4.2 4.2L19 9.5' fill='none' stroke='%235a3a10' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/100%;box-shadow:0 2px 5px rgba(40,16,70,.4)}
+.cbt{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:10px;margin-top:16px;min-height:58px}
+.cbt .go{margin:0;font-size:18px;padding:13px 26px}
+.team{display:flex;justify-content:center;align-items:center;gap:8px;margin:14px auto 0;width:max-content;max-width:100%;padding:7px 14px 5px;border-radius:18px;background:rgba(40,18,66,.34)}
+.team>b{font-size:14.5px;margin-right:4px}
+.tm{border:0;background:none;padding:0;width:62px;color:#fff;font-size:12.5px;font-weight:700;line-height:1.3}
+.tm img,.tm i{display:block;width:48px;height:48px;margin:0 auto 2px;border-radius:50%;border:3px solid var(--g);background:#fff}
+.tm i{border:3px dashed rgba(255,255,255,.6);background:none}
+.tm span{display:block;white-space:nowrap;overflow:hidden;text-overflow:clip}
+#cnt{display:block;margin-top:9px;font-size:13.5px;opacity:.95}
+.od{display:block;max-width:600px;margin:7px auto 0;font-size:12.5px;line-height:1.5;opacity:.85;text-wrap:balance}
+.leg{position:fixed;inset:0;z-index:50;display:flex;align-items:center;justify-content:center;visibility:hidden;opacity:0;transition:opacity .3s,visibility .3s;background:rgba(40,18,66,.86);cursor:pointer;overflow:hidden}
+.leg.on{visibility:visible;opacity:1}
+.leg .lite{position:absolute;left:50%;top:44%;width:130vmin;height:130vmin;transform:translate(-50%,-50%);background:radial-gradient(closest-side,var(--l),transparent)}
+.lb{position:relative;text-align:center;color:#fff;width:min(94vw,560px)}
+.lb img{display:block;margin:0 auto 4px;max-width:100%;height:min(62vh,560px);object-fit:contain;filter:drop-shadow(0 10px 22px rgba(30,10,50,.5));animation:lin .6s backwards cubic-bezier(.2,.9,.3,1)}
+@keyframes lin{from{opacity:0;transform:translateY(34px) scale(.94)}}
+.lt{position:relative;padding:0 12px;text-shadow:0 2px 8px rgba(30,10,50,.8)}
+.lt small{display:block;color:#ffe08a;font-weight:800;font-size:15px}
+.lt b{display:block;font-size:36px;line-height:1.25}
+.lt span{display:block;font-weight:700;opacity:.95}
+.lt q{display:block;margin-top:8px;font-size:17px;quotes:"\201C" "\201D";text-wrap:balance}
+/* 모험 */
+#play{overflow:visible;background:none;box-shadow:none;border-radius:0}
+.stage{position:relative;width:100%;height:56vw;height:min(56.25vw,492px,calc(100svh - 128px));min-height:250px;border-radius:20px;overflow:hidden;background:#cfe6ff;box-shadow:0 2px 16px rgba(80,40,120,.2);touch-action:manipulation;user-select:none;-webkit-user-select:none}
+#cv{position:absolute;inset:0;width:100%;height:100%;display:block}
+#over{position:absolute;inset:0;pointer-events:none;overflow:hidden}
+.area{position:absolute;left:10px;top:9px;background:rgba(58,34,84,.62);color:#fff;border-radius:12px;padding:5px 13px 6px;line-height:1.3;max-width:56%}
+.area b{display:block;font-size:15px}
+.area span{font-size:12.5px;opacity:.92}
+.rd{position:absolute;right:10px;top:9px;display:flex;gap:7px}
+.rd button{border:0;height:38px;min-width:38px;padding:0 12px;border-radius:99px;background:rgba(58,34,84,.62);color:#fff;font-weight:800;font-size:14px}
+.rd button.off{opacity:.62}
+.rd .off b{text-decoration:line-through}
+#snd{padding:0;display:grid;place-items:center}
+#snd path+path{stroke:#fff;stroke-width:2;fill:none;stroke-linecap:round}
+#snd.off .w{display:none}
+#snd:not(.off) .m{display:none}
+#road{position:absolute;left:50%;bottom:9px;transform:translateX(-50%);display:flex;gap:7px;list-style:none;margin:0;padding:5px 11px;background:rgba(58,34,84,.45);border-radius:99px}
+#road li{width:11px;height:11px;border-radius:50%;background:rgba(255,255,255,.42)}
+#road .ok{background:#ffd76a}
+#road .on{background:#fff;width:26px;border-radius:99px}
+.bs{position:absolute;left:50%;top:56px;width:min(58%,380px);transform:translate(-50%,-10px);opacity:0;transition:.25s;text-align:center;pointer-events:none}
+.bs.on{opacity:1;transform:translate(-50%,0)}
+.bs b{--ol:#5a2348;display:block;color:#fff;font-size:15px;text-shadow:2px 0px 0 var(--ol),-2px 0px 0 var(--ol),0px 2px 0 var(--ol),0px -2px 0 var(--ol),1.5px 1.5px 0 var(--ol),-1.5px 1.5px 0 var(--ol),1.5px -1.5px 0 var(--ol),-1.5px -1.5px 0 var(--ol)}
+.bs span{display:block;height:13px;border-radius:99px;background:rgba(48,22,66,.7);padding:2px;overflow:hidden}
+.bs i{display:block;height:100%;border-radius:99px;background:linear-gradient(#ff9ab5,#f0457c);transform-origin:0 50%}
+.ban{position:absolute;left:4%;right:4%;top:23%;text-align:center;opacity:0;transform:scale(.8);transition:opacity .22s,transform .28s cubic-bezier(.2,.9,.3,1.3);pointer-events:none;color:#fff}
+.ban.on{opacity:1;transform:none}
+.ban b{--ol:#8a2f63;display:block;font-size:clamp(28px,6.4vw,46px);line-height:1.2;font-weight:900;text-shadow:2px 0px 0 var(--ol),-2px 0px 0 var(--ol),0px 2px 0 var(--ol),0px -2px 0 var(--ol),1.5px 1.5px 0 var(--ol),-1.5px 1.5px 0 var(--ol),1.5px -1.5px 0 var(--ol),-1.5px -1.5px 0 var(--ol),0 5px 10px rgba(60,20,80,.4)}
+.ban span{--ol:#5a2f7c;display:block;font-size:clamp(15px,3.4vw,21px);font-weight:800;text-shadow:2px 0px 0 var(--ol),-2px 0px 0 var(--ol),0px 2px 0 var(--ol),0px -2px 0 var(--ol),1.5px 1.5px 0 var(--ol),-1.5px 1.5px 0 var(--ol),1.5px -1.5px 0 var(--ol),-1.5px -1.5px 0 var(--ol)}
+.ban.e b{--ol:#a8641a;color:#fff6d8}
+.tag{--ol:#fff;position:absolute;transform:translateX(-50%);white-space:nowrap;font-weight:900;font-size:clamp(14px,2.9vw,19px);color:var(--c);text-shadow:2px 0px 0 var(--ol),-2px 0px 0 var(--ol),0px 2px 0 var(--ol),0px -2px 0 var(--ol),1.5px 1.5px 0 var(--ol),-1.5px 1.5px 0 var(--ol),1.5px -1.5px 0 var(--ol),-1.5px -1.5px 0 var(--ol);animation:tg 1.1s forwards}
+@keyframes tg{0%{opacity:0;margin-top:12px}15%,72%{opacity:1;margin-top:0}100%{opacity:0;margin-top:-10px}}
+.say{position:absolute;transform:translateX(-30%);background:#fff;color:#4a3560;border-radius:14px;padding:6px 12px;font-weight:700;font-size:clamp(12.5px,2.6vw,15.5px);line-height:1.35;width:max-content;max-width:min(62%,250px);box-shadow:0 2px 8px rgba(60,30,90,.25);animation:sy 2.4s forwards;text-wrap:balance}
+@keyframes sy{0%{opacity:0;transform:translateX(-30%) translateY(8px)}10%,85%{opacity:1;transform:translateX(-30%)}100%{opacity:0;transform:translateX(-30%)}}
+#veil{position:absolute;inset:0;background:#fff7fb;opacity:0;transition:opacity .35s;pointer-events:none}
+#veil.on{opacity:1}
+.skl{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:10px 0 0}
+.sk{--cd:0deg;display:flex;align-items:center;gap:10px;border:0;border-radius:18px;background:#fff;padding:8px 12px 8px 8px;text-align:left;box-shadow:0 2px 10px rgba(80,40,120,.14);line-height:1.25;min-width:0}
+.sk i{position:relative;flex:none;width:60px;height:60px;border-radius:15px;overflow:hidden;border:3px solid var(--g);background:#efe6f6}
+.sk i::after{content:"";position:absolute;inset:0;background:conic-gradient(rgba(40,18,66,.66) var(--cd),transparent 0)}
+.sk img{display:block;width:100%;height:100%;object-fit:cover}
+.sk span{min-width:0}
+.sk b{display:block;font-size:16px;overflow-wrap:anywhere}
+.sk small{color:var(--sub);font-size:13px;font-weight:700}
+.sk.rd{position:relative;display:flex;right:auto;top:auto;background:#fff6d9;box-shadow:0 0 0 2px #ffd76a,0 2px 10px rgba(80,40,120,.14)}
+.sk.no{animation:nn .25s}
+@keyframes nn{25%{transform:translateX(-4px)}75%{transform:translateX(4px)}}
+.ky{text-align:center;color:var(--sub);font-size:13px;margin:8px 0 0}
+/* 끝 */
+#end{text-align:center;padding:20px 16px 22px}
+#end h2{font-size:24px;color:var(--pink);margin:0 0 6px;text-wrap:balance}
+#end>p{max-width:560px;margin:0 auto;text-wrap:balance}
+#mine{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:640px;margin:14px auto 4px}
+#mine a{color:var(--ink);text-decoration:none;line-height:1.3;background:linear-gradient(#faf4fe,#f0e4f9);border-radius:18px;padding:6px 4px 10px;min-width:0}
+#mine img{display:block;width:100%;height:min(46vw,270px);object-fit:contain}
+#mine b{display:block;font-size:17px}
+#mine small{color:var(--sub);font-weight:700;font-size:12.5px;display:block}
+.an{display:none;margin-top:14px;font-weight:700}
+.droid .an{display:block}
+.droid .ap{display:none}
+.pcq{display:none}
+@media (hover:hover) and (pointer:fine) and (min-width:700px){.pcq{display:flex;align-items:center;justify-content:center;gap:14px;margin:14px auto 0;text-align:left;font-size:14px;color:var(--sub)}.pcq svg{width:108px;height:108px;border:1px solid var(--line);border-radius:10px;flex:none}.pcq span{max-width:180px}}
+.sh{display:grid;grid-template-columns:1fr 1fr;gap:9px;max-width:460px;margin:18px auto 0}
+.sh a,.sh button{display:block;text-align:center;border:0;border-radius:99px;padding:12px 8px;font-weight:800;font-size:15.5px;line-height:1.3;text-decoration:none;color:var(--ink);background:#f1e8f8}
+.sh .x{background:#1c1626;color:#fff}
+#pic{display:block;width:100%;max-width:460px;height:auto;margin:16px auto 0;border-radius:14px;box-shadow:0 2px 12px rgba(80,40,120,.2)}
+#again{margin-top:16px}
+.nt{display:block;max-width:560px;margin:14px auto 0;color:var(--sub);font-size:13px;text-wrap:pretty}
+.ab{padding:18px 20px}
+.ab h2{color:var(--pink);margin:0 0 8px;font-size:19px}
+.ab ul{margin:0;padding:0 0 0 1.15em}
+.ab li{margin:4px 0;text-wrap:pretty}
+.ab nav{margin-top:12px;gap:7px}
+.ab nav a{padding:7px 15px;font-weight:700}
+.on .ab{display:none}
+.g0{--g:#9aa0a6}.g1{--g:#4caf50}.g2{--g:#3d8bfd}.g3{--g:#a54ee0}.g4{--g:#f5a623}
+.e0 .ft{background:linear-gradient(#e8f9de,#aade9e)}.leg.e0{--l:#aade9e}.e1 .ft{background:linear-gradient(#ffecde,#ffb496)}.leg.e1{--l:#ffb496}.e2 .ft{background:linear-gradient(#fcf3dc,#e8cb8e)}.leg.e2{--l:#e8cb8e}.e3 .ft{background:linear-gradient(#f1f3fb,#bec8e0)}.leg.e3{--l:#bec8e0}.e4 .ft{background:linear-gradient(#e2f3ff,#9ccefa)}.leg.e4{--l:#9ccefa}
+@media (max-width:620px){.wrap{padding:0 8px}.stage{height:92vw;height:min(92vw,62svh)}.cards{gap:6px}.ft{border-width:2px}.nm{font-size:12px}.iv h1{font-size:25px}.go{font-size:18px;padding:14px 28px}.skl{gap:6px}.sk{flex-direction:column;gap:4px;padding:8px 4px;text-align:center}.sk b{font-size:13.5px}.sk small{font-size:12px}.cd.pk::after{width:21px;height:21px}#end{padding:18px 10px 20px}.lt b{font-size:31px}#mine b{font-size:15.5px}}
+@media (max-width:960px) and (max-height:480px){.on header{display:none}.stage{height:78vh;height:calc(100svh - 92px);min-height:200px}.sk{padding:5px 8px 5px 5px}.sk i{width:48px;height:48px}.ky{display:none}}
+@media (prefers-reduced-motion:reduce){.cd,.lb img{animation:none}.in{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="top">
+<a class="brand" href="../index.html">Mongle Tower</a>
+<nav><a href="../index.html">Home</a><a href="index.html" aria-current="page">Demo</a><a href="../heroes/index.html">25 Heroes</a><a href="../test/index.html">Hero Test</a></nav><nav><a href="../../ko/play/index.html" lang="ko">한국어</a><a href="../../en/play/index.html" lang="en" aria-current="true">English</a><a href="../../ja/play/index.html" lang="ja">日本語</a></nav>
+</div></header>
+<div class="wrap">
+<section id="intro" class="box"><div class="iv">
+<img class="lg" src="../../play/ui/logo-en.webp" width="460" height="274" alt="Mongle Tower">
+<h1>Play it right here</h1>
+<p>Summon 10 heroes, pick your favorite three and set off on an adventure.</p>
+<button class="go" id="begin" type="button">Summon 10 heroes</button>
+<p class="ng" hidden>This browser cannot draw the battle screen. Please open the page in another browser.</p>
+<small>No sign-up · 1-2 minutes · has sound</small>
+</div></section>
+<section id="sum" class="box"><h2 id="sumh"></h2>
+<div class="cards" id="cards"></div>
+<div class="team" id="team" hidden></div>
+<div class="cbt"><button class="go" id="all" type="button">Flip all</button><button class="gh" id="re" type="button" hidden>Summon again</button><button class="go" id="go2" type="button" hidden></button></div>
+<span id="cnt"></span><span class="od">Summon rates: Common 45% · Uncommon 30% · Rare 15% · Epic 8% · Legendary 2% (Legendary guaranteed on the 80th). Exactly the same as in the game.</span></section>
+<section id="play" class="box"><div class="stage" id="stage"><canvas id="cv"></canvas><div id="over"></div>
+<div class="area" id="area"></div><div class="rd"><button id="auto" type="button" aria-pressed="true"><b>Auto</b></button><button id="snd" type="button" aria-pressed="true" aria-label="Sound on or off"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 8v6h4l5 4V4L7 8z" fill="#fff"/><path class="w" d="M15 8q2 3 0 6M17.5 5.5q4 5.500 0 11"/><path class="m" d="M15 8.500l5 5M20 8.500l-5 5"/></svg></button></div>
+<div class="bs" id="boss"><b></b><span><i></i></span></div><div class="ban" id="ban"></div><ol id="road" aria-hidden="true"><li></li><li></li><li></li><li></li></ol><div id="veil"></div></div>
+<div class="skl" id="skl"></div><p class="ky">Tap a skill button yourself, or just sit back and watch.</p></section>
+<section id="end" class="box"><h2>How was the trip with your three?</h2>
+<p>The game has 20 regions like these and 280 kinds of monsters, and the top is floor 10,000! New players get to pick a Legendary hero on their 4th day of logging in.</p>
+<div id="mine"></div>
+<a class="go ap" href="https://apps.apple.com/app/id6844950974">Get it free on the App Store</a>
+<div class="pcq"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 35 35" shape-rendering="crispEdges"><path fill="#fff" d="M0 0h35v35H0z"/><path fill="#3a2a4a" d="M3 3h7v1h-7zM11 3h2v1h-2zM14 3h4v1h-4zM20 3h3v1h-3zM25 3h7v1h-7zM3 4h1v1h-1zM9 4h1v1h-1zM11 4h2v1h-2zM14 4h1v1h-1zM17 4h1v1h-1zM21 4h1v1h-1zM25 4h1v1h-1zM31 4h1v1h-1zM3 5h1v1h-1zM5 5h3v1h-3zM9 5h1v1h-1zM13 5h5v1h-5zM19 5h1v1h-1zM21 5h3v1h-3zM25 5h1v1h-1zM27 5h3v1h-3zM31 5h1v1h-1zM3 6h1v1h-1zM5 6h3v1h-3zM9 6h1v1h-1zM11 6h1v1h-1zM16 6h1v1h-1zM18 6h3v1h-3zM22 6h1v1h-1zM25 6h1v1h-1zM27 6h3v1h-3zM31 6h1v1h-1zM3 7h1v1h-1zM5 7h3v1h-3zM9 7h1v1h-1zM12 7h1v1h-1zM18 7h1v1h-1zM20 7h1v1h-1zM22 7h1v1h-1zM25 7h1v1h-1zM27 7h3v1h-3zM31 7h1v1h-1zM3 8h1v1h-1zM9 8h1v1h-1zM14 8h1v1h-1zM17 8h1v1h-1zM22 8h2v1h-2zM25 8h1v1h-1zM31 8h1v1h-1zM3 9h7v1h-7zM11 9h1v1h-1zM13 9h1v1h-1zM15 9h1v1h-1zM17 9h1v1h-1zM19 9h1v1h-1zM21 9h1v1h-1zM23 9h1v1h-1zM25 9h7v1h-7zM11 10h2v1h-2zM14 10h1v1h-1zM19 10h4v1h-4zM3 11h1v1h-1zM5 11h2v1h-2zM8 11h3v1h-3zM12 11h1v1h-1zM14 11h1v1h-1zM20 11h2v1h-2zM25 11h1v1h-1zM28 11h1v1h-1zM30 11h2v1h-2zM3 12h1v1h-1zM8 12h1v1h-1zM12 12h2v1h-2zM15 12h1v1h-1zM17 12h1v1h-1zM22 12h4v1h-4zM27 12h1v1h-1zM31 12h1v1h-1zM7 13h1v1h-1zM9 13h3v1h-3zM13 13h2v1h-2zM19 13h2v1h-2zM24 13h2v1h-2zM27 13h1v1h-1zM29 13h2v1h-2zM3 14h1v1h-1zM5 14h1v1h-1zM8 14h1v1h-1zM10 14h3v1h-3zM16 14h1v1h-1zM19 14h1v1h-1zM31 14h1v1h-1zM5 15h2v1h-2zM9 15h1v1h-1zM11 15h1v1h-1zM13 15h2v1h-2zM19 15h2v1h-2zM26 15h1v1h-1zM28 15h2v1h-2zM3 16h1v1h-1zM6 16h1v1h-1zM11 16h1v1h-1zM13 16h6v1h-6zM20 16h3v1h-3zM25 16h1v1h-1zM29 16h3v1h-3zM4 17h1v1h-1zM8 17h3v1h-3zM15 17h1v1h-1zM17 17h1v1h-1zM19 17h1v1h-1zM22 17h1v1h-1zM25 17h1v1h-1zM29 17h3v1h-3zM4 18h1v1h-1zM8 18h1v1h-1zM11 18h1v1h-1zM16 18h1v1h-1zM18 18h2v1h-2zM21 18h3v1h-3zM27 18h1v1h-1zM30 18h1v1h-1zM3 19h3v1h-3zM7 19h9v1h-9zM19 19h1v1h-1zM22 19h3v1h-3zM27 19h2v1h-2zM30 19h1v1h-1zM5 20h1v1h-1zM7 20h1v1h-1zM11 20h1v1h-1zM15 20h2v1h-2zM18 20h3v1h-3zM24 20h1v1h-1zM26 20h1v1h-1zM28 20h3v1h-3zM3 21h1v1h-1zM5 21h1v1h-1zM8 21h2v1h-2zM11 21h3v1h-3zM15 21h1v1h-1zM18 21h1v1h-1zM20 21h1v1h-1zM23 21h2v1h-2zM27 21h1v1h-1zM29 21h1v1h-1zM11 22h1v1h-1zM13 22h3v1h-3zM19 22h3v1h-3zM26 22h1v1h-1zM29 22h1v1h-1zM4 23h1v1h-1zM6 23h2v1h-2zM9 23h2v1h-2zM12 23h1v1h-1zM16 23h1v1h-1zM20 23h10v1h-10zM11 24h3v1h-3zM16 24h2v1h-2zM20 24h2v1h-2zM23 24h1v1h-1zM27 24h5v1h-5zM3 25h7v1h-7zM11 25h1v1h-1zM14 25h3v1h-3zM20 25h1v1h-1zM22 25h2v1h-2zM25 25h1v1h-1zM27 25h2v1h-2zM30 25h1v1h-1zM3 26h1v1h-1zM9 26h1v1h-1zM11 26h1v1h-1zM13 26h1v1h-1zM19 26h1v1h-1zM21 26h1v1h-1zM23 26h1v1h-1zM27 26h2v1h-2zM30 26h1v1h-1zM3 27h1v1h-1zM5 27h3v1h-3zM9 27h1v1h-1zM12 27h4v1h-4zM17 27h1v1h-1zM19 27h2v1h-2zM23 27h5v1h-5zM29 27h1v1h-1zM3 28h1v1h-1zM5 28h3v1h-3zM9 28h1v1h-1zM11 28h1v1h-1zM16 28h3v1h-3zM20 28h1v1h-1zM23 28h2v1h-2zM27 28h2v1h-2zM31 28h1v1h-1zM3 29h1v1h-1zM5 29h3v1h-3zM9 29h1v1h-1zM11 29h2v1h-2zM14 29h1v1h-1zM16 29h2v1h-2zM19 29h1v1h-1zM21 29h1v1h-1zM23 29h2v1h-2zM26 29h1v1h-1zM29 29h1v1h-1zM31 29h1v1h-1zM3 30h1v1h-1zM9 30h1v1h-1zM12 30h5v1h-5zM19 30h1v1h-1zM21 30h1v1h-1zM23 30h2v1h-2zM26 30h3v1h-3zM30 30h1v1h-1zM3 31h7v1h-7zM11 31h1v1h-1zM15 31h1v1h-1zM17 31h1v1h-1zM19 31h1v1h-1zM22 31h2v1h-2zM26 31h1v1h-1zM30 31h1v1h-1z"/></svg><span>Scan with your iPhone camera to open the App Store</span></div>
+<div class="an"><p>The Android version is on its way. We&#x27;ll post on X the moment it&#x27;s out.</p><a class="go" href="https://x.com/MongleStudio">Follow us on X</a></div>
+<div class="sh"><button id="sh" type="button">Send to a friend</button><a class="x" id="shx" href="https://x.com/intent/post" target="_blank" rel="noopener">Post on X</a><a id="sht" href="#" target="_blank" rel="noopener">Post on Threads</a><button id="cp" type="button">Copy link</button></div>
+<img id="pic" alt="" hidden width="1200" height="630"><a class="gh" id="save" href="#" style="display:inline-block;text-decoration:none;margin-top:10px">Save our team picture</a><br>
+<button class="gh" id="again" type="button">Start over</button>
+<small class="nt">This demo is a short version of the journey. Evolving after every boss happens only here, and the heroes you summon do not carry over to the game.</small></section>
+<section class="box ab"><h2>How the game plays</h2><ul><li>Just leave it on: your three heroes fight by themselves, and rewards pile up while you rest.</li><li>25 heroes. Evolving changes their outfit and expression, so each one has four looks.</li><li>Cross 20 regions to the top of floor 10,000, with different monsters along the way.</li><li>Ads only when you want to watch one. None ever pop up on their own.</li></ul>
+<nav><a href="../heroes/index.html">Meet all 25 heroes</a><a href="../test/index.html">Which hero are you? Quiz</a><a href="../guide/index.html">Beginner&#x27;s guide</a></nav></section>
+<div class="leg" id="leg"></div>
+</div>
+<footer>Mongle Tower · <a href="https://x.com/MongleStudio">X</a> · <a href="https://www.instagram.com/monglestudio.official/">Instagram</a> · <a href="https://www.tiktok.com/@monglestudio">TikTok</a></footer>
+<script>if(/Android/i.test(navigator.userAgent))document.documentElement.classList.add("droid");window.MTX={"l":"en","base":"../../play/","root":"../../","url":"https://mongletower.github.io/en/play/","t":{"boss":"Boss!","clear":"Boss defeated!","evo":"Evolution!","evos":["A brand-new outfit","Even stronger now","The final look!"],"fl":"F{0}","flip":"Tap the cards to flip them","card":"Face-down card","cnt":"{0} summoned so far · {1} Legendary","legend":"Legendary Hero","pick":"Pick three to travel with","team":"Team","out":"Remove {0}","go":"Set off with these three!","more":"Pick {0} more","load":"Loading...","err":"Couldn't load. Please tap again","done":"Adventure complete!","done2":"You crossed all four regions","share":"I summoned {0} heroes in the Mongle Tower demo and set off with {1}!","sep":" · ","tag":"#MongleTower #idlerpg","copy":"Copy link","copied":"Copied!","pic":"The team I met after {0} summons"},"area":["Petal Meadow","Sugar-Sweet Candy Kingdom","Whispering Starlight Garden","Fire Dragon's Nest"],"boss":["King Slime","Gingerbread Knight","Moon Cat Queen","Fire Dragon"],"h":[{"s":"luke","n":"Luke","ti":"Sprout Swordsman","g":0,"gr":"Common","el":0,"w":"sword","sk":"Sprout Slash","say":["I'll grow fast, like a sprout!","One more floor today!"],"fr":9},{"s":"mina","n":"Mina","ti":"Ember Mage","g":0,"gr":"Common","el":1,"w":"wand","sk":"Ember Firecracker","say":["One spark is all I need!","Ow, hot… I mean, I'm fine!"],"fr":2},{"s":"toto","n":"Toto","ti":"Dust Rogue","g":0,"gr":"Common","el":2,"w":"dagger","sk":"Sand Gust","say":["Anything shiny around here~?","Nobody's footsteps are quieter than mine!"],"fr":7},{"s":"silvie","n":"Silvie","ti":"Iron Archer","g":0,"gr":"Common","el":3,"w":"bow","sk":"Steel Arrow","say":["Wind direction checked.","Cleaning my goggles, hold on!"],"fr":3},{"s":"lulu","n":"Lulu","ti":"Droplet Healer","g":0,"gr":"Common","el":4,"w":"orb","sk":"Droplet Heal","say":["Tell me right away if you get hurt!","Pop pop~ Droplets ready!"],"fr":0},{"s":"elin","n":"Elin","ti":"Forest Archer","g":1,"gr":"Uncommon","el":0,"w":"bow","sk":"Vine Arrow","say":["I miss the smell of the forest…","Arrows ride the wind."],"fr":3},{"s":"kaya","n":"Kaya","ti":"Flame Rogue","g":1,"gr":"Uncommon","el":1,"w":"dagger","sk":"Flame Combo","say":["Too slow! I'm going ahead!","I didn't steal it, I borrowed it~"],"fr":7},{"s":"bau","n":"Bau","ti":"Earth Swordsman","g":1,"gr":"Uncommon","el":2,"w":"sword","sk":"Earth Splitter","say":["I'll hold the front, count on me!","I'm hungry… when do we eat?"],"fr":9},{"s":"bella","n":"Bella","ti":"Silver Bell Healer","g":1,"gr":"Uncommon","el":3,"w":"book","sk":"Bell of Blessing","say":["Ding~ Do your best, everyone!","When you hear the bell, you're safe."],"fr":1},{"s":"marin","n":"Marin","ti":"Wave Mage","g":1,"gr":"Uncommon","el":4,"w":"staff","sk":"Droplet Burst","say":["Let's push forward like a wave!","I miss the sea…"],"fr":2},{"s":"ivy","n":"Ivy","ti":"Vine Mage","g":2,"gr":"Rare","el":0,"w":"staff","sk":"Thorn Vine","say":["Vines, open the way!","I hope the next floor has flowers."],"fr":2},{"s":"ignis","n":"Ignis","ti":"Lava Swordsman","g":2,"gr":"Rare","el":1,"w":"great","sk":"Lava Eruption","say":["Let's go all fired up!","My blade never cools."],"fr":8},{"s":"dodam","n":"Dodam","ti":"Rock Healer","g":2,"gr":"Rare","el":2,"w":"orb","sk":"Rock Guard","say":["Slow and steady.","Every pebble has a name."],"fr":0},{"s":"arte","n":"Arte","ti":"Silver Archer","g":2,"gr":"Rare","el":3,"w":"bow","sk":"Starlight Arrow","say":["One shot is enough.","I shoot best under the moonlight."],"fr":3},{"s":"naya","n":"Naya","ti":"Deep Sea Rogue","g":2,"gr":"Rare","el":4,"w":"dagger","sk":"Water Shadow Raid","say":["I like how quiet it is in the shadows.","…That just now? That was me."],"fr":7},{"s":"sylphia","n":"Sylphia","ti":"World Tree Priestess","g":3,"gr":"Epic","el":0,"w":"book","sk":"World Tree's Blessing","say":["The World Tree is watching over us.","Catch your breath, then onward."],"fr":1},{"s":"kaen","n":"Kaen","ti":"Flame Sword Oni","g":3,"gr":"Epic","el":1,"w":"great","sk":"Oni Flame Slash","say":["Where are the strong ones?!","Want a taste of an oni's flame?"],"fr":8},{"s":"roka","n":"Roka","ti":"Mountain Sniper","g":3,"gr":"Epic","el":2,"w":"xbow","sk":"Mountain-Splitting Snipe","say":["Target acquired. Quiet, please.","I'll finish before this song ends."],"fr":4},{"s":"serena","n":"Serena","ti":"Blade Dancer","g":3,"gr":"Epic","el":3,"w":"star","sk":"Blade Storm","say":["Even blade tips dance.","On the beat, one, two!"],"fr":6},{"s":"sirin","n":"Sirin","ti":"Frost Mage","g":3,"gr":"Epic","el":4,"w":"wand","sk":"Frost Spear","say":["Isn't it… a little cold?","Aren't the ice flowers pretty?"],"fr":2},{"s":"ciel","n":"Ciel","ti":"Divine Archer of the Wind","g":4,"gr":"Legendary","el":0,"w":"bow","sk":"Arrow of the Heavens","say":["From the sky, even the tower looks small.","The wind is on our side."],"fr":3},{"s":"ifria","n":"Ifria","ti":"Crimson Flame Archmage","g":4,"gr":"Legendary","el":1,"w":"wand","sk":"Meteor","say":["Twinkle twinkle, the flame fairy is here~!","I feel great when my wings get warm!"],"fr":2},{"s":"terra","n":"Terra","ti":"High Priestess of the Earth","g":4,"gr":"Legendary","el":2,"w":"book","sk":"Holy Barrier","say":["The earth remembers everything.","It's okay, I'll hold you up."],"fr":1},{"s":"argen","n":"Argen","ti":"Sword Saint","g":4,"gr":"Legendary","el":3,"w":"sword","sk":"Thousand Blade Dance","say":["A sword is a mirror of the heart.","One step at a time, unwavering."],"fr":9},{"s":"nox","n":"Nox","ti":"Abyss Assassin","g":4,"gr":"Legendary","el":4,"w":"dagger","sk":"Shadow Clone","say":["…When night falls, it's my turn.","Not getting caught is the easiest thing."],"fr":7}]}</script>
+<script src="../../play/play.js?v=59acd8e7" defer></script>
+</body>
+</html>

@@ -1548,6 +1548,27 @@
     <xhtml:link rel="alternate" hreflang="ja" href="https://mongletower.github.io/ja/event/index.html"/>
   </url>
   <url>
+    <loc>https://mongletower.github.io/ko/play/index.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mongletower.github.io/ko/play/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mongletower.github.io/en/play/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mongletower.github.io/ja/play/index.html"/>
+  </url>
+  <url>
+    <loc>https://mongletower.github.io/en/play/index.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mongletower.github.io/ko/play/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mongletower.github.io/en/play/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mongletower.github.io/ja/play/index.html"/>
+  </url>
+  <url>
+    <loc>https://mongletower.github.io/ja/play/index.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://mongletower.github.io/ko/play/index.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mongletower.github.io/en/play/index.html"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://mongletower.github.io/ja/play/index.html"/>
+  </url>
+  <url>
     <loc>https://mongletower.github.io/ko/test/</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://mongletower.github.io/ko/test/"/>
