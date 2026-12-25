@@ -166,7 +166,7 @@ body:not(.on) #intro,.s-sum #sum,.s-play #play,.s-end #end{display:block}
 #mine img{display:block;width:100%;height:min(46vw,270px);object-fit:contain}
 #mine b{display:block;font-size:17px}
 #mine small{color:var(--sub);font-weight:700;font-size:12.5px;display:block}
-.an{display:none;margin-top:14px;font-weight:700}
+.an{display:none;margin-top:14px;font-weight:700;text-wrap:balance}
 .droid .an{display:block}
 .droid .ap{display:none}
 .pcq{display:none}
@@ -210,7 +210,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI"
 <div class="cards" id="cards"></div>
 <div class="team" id="team" hidden></div>
 <div class="cbt"><button class="go" id="all" type="button">すべてめくる</button><button class="gh" id="re" type="button" hidden>もう一度召喚</button><button class="go" id="go2" type="button" hidden></button></div>
-<span id="cnt"></span><span class="od">召喚確率：一般 45%・高級 30%・レア 15%・英雄 8%・伝説 2%（80回目は必ず伝説）。ゲームとまったく同じです。</span></section>
+<span id="cnt"></span><span class="od">召喚確率：一般 45%・高級 30%・レア 15%・英雄 8%・伝説 2%（80回目は必ず伝説）。ゲームとまったく同じです。</span></section>
 <section id="play" class="box"><div class="stage" id="stage"><canvas id="cv"></canvas><div id="over"></div>
 <div class="area" id="area"></div><div class="rd"><button id="auto" type="button" aria-pressed="true"><b>オート</b></button><button id="snd" type="button" aria-pressed="true" aria-label="音のオン・オフ"><svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true"><path d="M3 8v6h4l5 4V4L7 8z" fill="#fff"/><path class="w" d="M15 8q2 3 0 6M17.5 5.5q4 5.500 0 11"/><path class="m" d="M15 8.500l5 5M20 8.500l-5 5"/></svg></button></div>
 <div class="bs" id="boss"><b></b><span><i></i></span></div><div class="ban" id="ban"></div><ol id="road" aria-hidden="true"><li></li><li></li><li></li><li></li></ol><div id="veil"></div></div>
