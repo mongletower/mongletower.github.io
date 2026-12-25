@@ -195,7 +195,9 @@ const ATK = { sword: ['atk_sword', .8, 'slash'], great: ['atk_greatsword', .95, 
 // ── 모험 (규칙은 체험판용으로 짧게 · 지지 않음)
 let reg = null, PT = [], mob = null, dead = [], st = 'off', stT = 0, sc = 0, ch = 0, wv = 0, stage = 0, shake = 0, auto = true, kills = 0;
 const PX = i => W < 950 ? 88 + i * 92 : Math.max(170, W * .17) + i * 122, HK = () => 12 * Math.pow(37, ch * 1.6), go = s => { st = s; stT = 0; };
-class Hero { constructor(h, i) { this.h = h; this.i = i; this.w = h.w; this.cd = .4 + i * .25; this.sk = 3.2 + i * 1.6; this.pw = 1 + h.g * .12; this.rig = null; this.sup = h.w === 'orb' || h.w === 'book'; } get x() { return PX(this.i); } }
+/** 스킬이 하는 일: 0 모두 회복 · 1 세 번 베기 · 2 화살 · 3 표창 · 4 큰 마법 */
+const KD = h => h.w === 'orb' || h.w === 'book' ? 0 : { slash: 1, arrow: 2, star: 3 }[ATK[h.w][2]] || 4;
+class Hero { constructor(h, i) { this.h = h; this.i = i; this.w = h.w; this.cd = .4 + i * .25; this.sk = 3.2 + i * 1.6; this.pw = 1 + h.g * .12; this.rig = null; this.sup = KD(h) === 0; } get x() { return PX(this.i); } }
 const mobY = m => m.d.fly ? GY - 70 + Math.sin(GT * 2.6 + m.seed) * 10 : GY;
 function spawn(boss) {
   const R = reg.R, d = boss ? R.mobs[3] : R.mobs[(wv + ch) % 3], t = reg.spr; let h = d.h, w = h * d.r[2] / d.r[3]; const L = PX(2) + (W < 950 ? 118 : 200), Q = W - (W < 950 ? 10 : 24); if (w > Q - L) { const k = Math.max(.4, (Q - L) / w); h *= k; w *= k; }
@@ -275,7 +277,7 @@ function summon() {
   for (let i = 0; i < 10; i++) { const h = one(), nw = !own.has(h.s); own.add(h.s); const c = el('button', `cd g${h.g} e${h.el}`); c.type = 'button'; c.style.animationDelay = i * .06 + 's'; c.setAttribute('aria-label', T.card); c.innerHTML = `<span class="in"><img class="bk" src="${BASE}ui/back-${X.l}-${h.g + 1}.webp" width="224" height="280" alt=""><span class="ft"><img src="${card(h)}" width="287" height="420" alt=""><span class="nm"></span>${nw ? '<em>NEW</em>' : ''}</span></span><u></u>`; c.querySelector('.nm').textContent = h.n; const o = { h, c, f: false }; c.onclick = () => o.f ? choose(o) : flip(o); pull.push(o); g.append(c); }
   $('#cnt').textContent = T.cnt.replace('{0}', total).replace('{1}', leg); setTimeout(() => busy = false, 500); mark(); prep();
 }
-async function flip(o, quick) { if (o.f || busy) return; o.f = true; o.c.classList.add('f'); o.c.setAttribute('aria-label', o.h.n + ' ' + o.h.gr); Snd.play('card_flip', .45); if (o.h.g < 4) Snd.play('grade_' + Math.min(4, o.h.g + 1), .3, .05); else await legend(o.h); if (pull.every(x => x.f)) ready(); }
+async function flip(o, quick) { if (o.f || busy) return; o.f = true; o.c.classList.add('f'); o.c.setAttribute('aria-label', o.h.n + ' ' + o.h.gr + ', ' + o.h.sk); Snd.play('card_flip', .45); if (o.h.g < 4) Snd.play('grade_' + Math.min(4, o.h.g + 1), .3, .05); else await legend(o.h); if (pull.every(x => x.f)) ready(); }
 async function flipAll() { if (busy) return; for (const o of pull.filter(x => !x.f).sort((a, b) => a.h.g - b.h.g || 0)) { flip(o); await new Promise(z => setTimeout(z, o.h.g === 4 ? 350 : 110)); while (LG) await new Promise(z => setTimeout(z, 80)); } }
 let LG = null;
 function legend(h) {
@@ -287,7 +289,7 @@ function ready() { if (!hand) { const u = [...new Set([...team, ...pull.map(o =>
 function choose(o) { if (busy || pull.some(x => !x.f)) return; hand = true; const i = team.indexOf(o.h); if (i >= 0) team.splice(i, 1); else { if (team.length > 2) { let m = 0; team.forEach((h, k) => { if (h.g < team[m].g) m = k; }); team.splice(m, 1); } team.push(o.h); } Snd.play('ui_button', .3); mark(); }
 function mark() {
   const seen = new Set(); pull.forEach(o => { const on = team.includes(o.h) && !seen.has(o.h); if (on) seen.add(o.h); o.c.classList.toggle('pk', on && o.f); }); const w = $('#team'); w.hidden = !team.length && $('#go2').hidden; w.innerHTML = ''; w.append(el('b', '', T.team));
-  for (let i = 0; i < 3; i++) { const h = team[i], b = el('button', 'tm' + (h ? ' g' + h.g : '')); b.type = 'button'; if (h) { b.innerHTML = `<img src="${fc(h)}" width="112" height="112" alt=""><span></span>`; b.lastChild.textContent = h.n; b.setAttribute('aria-label', T.out.replace('{0}', h.n)); b.onclick = () => { if (busy) return; hand = true; team.splice(team.indexOf(h), 1); Snd.play('ui_button', .3); mark(); }; } else { b.disabled = true; b.innerHTML = '<i></i><span>&nbsp;</span>'; } w.append(b); }
+  for (let i = 0; i < 3; i++) { const h = team[i], b = el('button', 'tm' + (h ? ' g' + h.g : '')); b.type = 'button'; if (h) { b.innerHTML = `<img src="${fc(h)}" width="112" height="112" alt=""><span></span><small><img src="${BASE}i/${h.s}.webp" width="128" height="128" alt=""><b></b></small><em></em>`; b.querySelector('span').textContent = h.n; b.querySelector('small b').textContent = h.sk; b.querySelector('em').textContent = T.kd[KD(h)]; b.setAttribute('aria-label', T.out.replace('{0}', h.n) + ', ' + h.sk + ', ' + T.kd[KD(h)]); b.onclick = () => { if (busy) return; hand = true; team.splice(team.indexOf(h), 1); Snd.play('ui_button', .3); mark(); }; } else { b.disabled = true; b.innerHTML = '<i></i><span>&nbsp;</span>'; } w.append(b); }
   $('#go2').disabled = team.length !== 3; $('#go2').textContent = team.length === 3 ? T.go : T.more.replace('{0}', 3 - team.length); prep();
 }
 function prep() { if (!gl) return; tex('ui/fx.webp').p.catch(() => 0); tex(`r/${K.reg[0].no}-far.webp`).p.catch(() => 0); tex(`r/${K.reg[0].no}-spr.webp`).p.catch(() => 0); if (team.length === 3) team.forEach(h => look(h.s, 1).p.catch(() => 0)); }
