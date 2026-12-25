@@ -83,6 +83,14 @@ html[lang=ko] .intro,html[lang=ja] .intro h1,html[lang^=zh] .intro h1{word-break
 .evt span span{display:block;font-size:14px;line-height:1.4;word-break:keep-all;text-wrap:balance}
 .evt i{margin-left:auto;flex:none;width:11px;height:11px;border:solid var(--pink);border-width:3px 3px 0 0;transform:rotate(45deg)}
 @media (max-width:520px){.evt img{width:104px;height:66px}.evt a{gap:11px;padding-right:14px}.evt b{font-size:16px}.evt span span{font-size:13px}}
+.gft{max-width:880px;margin:0 auto 14px;padding:0 8px}
+.gft a{display:flex;align-items:center;gap:14px;background:linear-gradient(100deg,#ffe3ef,#fff1d6);border-radius:18px;padding:10px 18px 10px 10px;box-shadow:0 2px 12px rgba(80,40,120,.14);text-decoration:none;color:var(--ink)}
+.gft img{width:150px;height:82px;object-fit:cover;object-position:50% 60%;border-radius:12px;flex:none}
+.gft b{display:block;color:#c22f74;font-size:19px;line-height:1.3;text-wrap:balance}
+.gft span span{display:block;font-size:14px;line-height:1.4;text-wrap:balance}
+html[lang=ko] .gft,html[lang=ja] .gft{word-break:keep-all}
+.gft i{margin-left:auto;flex:none;width:11px;height:11px;border:solid #c22f74;border-width:3px 3px 0 0;transform:rotate(45deg)}
+@media (max-width:520px){.gft img{width:104px;height:72px}.gft a{gap:11px;padding-right:14px}.gft b{font-size:16.5px}.gft span span{font-size:13px}}
 .ply{max-width:880px;margin:14px auto 0;padding:0 8px}
 .ply a{position:relative;display:flex;align-items:flex-end;min-height:236px;border-radius:20px;overflow:hidden;text-decoration:none;color:#fff;box-shadow:0 2px 14px rgba(80,40,120,.2);background:#7a4a9a}
 .ply img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 60%}
@@ -141,6 +149,9 @@ html[lang=ko] .intro,html[lang=ja] .intro h1,html[lang^=zh] .intro h1{word-break
 <small>iPhone · Free to play (in-app purchases)</small>
 <small>Not available in every country yet.</small>
 </section>
+<section class="gft">
+<a href="gift/index.html"><img src="../gift/gift.jpg" width="1200" height="630" alt=""><span><b>New Year Gift: 2,100 Gems, free</b><span>Until January 20 · Claim the gift</span></span><i></i></a>
+<script>if(Date.now()>=Date.UTC(2027,0,21,8))document.currentScript.parentNode.style.display="none"</script></section>
 <section class="ply">
 <a href="play/index.html"><img src="../play/ui/scene.webp" width="1280" height="549" alt=""><span class="t"><span><b>Play it right now, no install</b><span>Summon 10 heroes and set off with your favorite three. 1-minute demo</span></span><em>Play the demo</em></span></a>
 </section>
