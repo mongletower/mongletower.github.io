@@ -4,8 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Info Peluang · Mongle Tower</title>
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" hreflang="ko" href="../ko/odds.html">
 <link rel="alternate" hreflang="en" href="../en/odds.html">
 <link rel="alternate" hreflang="ja" href="../ja/odds.html">
@@ -18,6 +16,8 @@
 <link rel="alternate" hreflang="pt-BR" href="../pt/odds.html">
 <link rel="alternate" hreflang="de" href="../de/odds.html">
 <link rel="alternate" hreflang="fr" href="../fr/odds.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 :root{--bg:#fbf7ff;--card:#fff;--ink:#3a2a4a;--sub:#7d6c8e;--pink:#e0559a;--line:#eadff3}
 *{box-sizing:border-box}
@@ -36,7 +36,6 @@ main{max-width:880px;margin:16px auto;padding:22px 24px;background:var(--card);b
 h1{font-size:24px;line-height:1.35;margin:0 0 8px;color:var(--pink)}
 h2{font-size:18px;margin:14px 0 4px}
 p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
-html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 p.li{padding-left:1.1em;text-indent:-1.1em}
 .gap{height:10px}
 .c{color:var(--c);color:color-mix(in srgb,var(--c) 70%,#2a1240)}
@@ -45,6 +44,7 @@ p.li{padding-left:1.1em;text-indent:-1.1em}
 a{color:#7a3fbf}
 footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-size:13px}
 @media (max-width:520px){main{margin:10px 8px;padding:16px}h1{font-size:21px}}
+html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 </style>
 </head>
 <body>
@@ -61,7 +61,7 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <h2>Panggil Perlengkapan</h2>
 <p><span class="c" style="--c:#ffc94d">Abadi 0.05%</span>  <span class="c" style="--c:#22d3b0">Transenden 0.25%</span>  <span class="c" style="--c:#ff4058">Mitos 0.9%</span>  <span class="c" style="--c:#ffb51e">Legendaris 2.5%</span>  <span class="c" style="--c:#a463ff">Epik 8%</span>  <span class="c" style="--c:#4f95ff">Langka 17%</span>  <span class="c" style="--c:#62c94a">Unggul 31.3%</span>  <span class="c" style="--c:#a9a3b8">Biasa 40%</span></p>
-<p>Jika tidak ada Legendaris ke atas, tarikan ke-80 pasti Legendaris</p>
+<p>Jika tidak ada Legendaris ke atas, tarikan ke-80 (Senjata · Zirah) dan ke-100 (Aksesori) pasti Legendaris</p>
 <div class="gap"></div>
 <h2>Panggil Karakter</h2>
 <p><span class="c" style="--c:#ffb51e">Legendaris 2%</span>  <span class="c" style="--c:#a463ff">Epik 8%</span>  <span class="c" style="--c:#4f95ff">Langka 15%</span>  <span class="c" style="--c:#62c94a">Unggul 30%</span>  <span class="c" style="--c:#a9a3b8">Biasa 45%</span></p>
@@ -82,20 +82,72 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p><span class="c" style="--c:#ffc94d">Abadi 0.05%</span>  <span class="c" style="--c:#22d3b0">Transenden 0.25%</span>  <span class="c" style="--c:#ff4058">Mitos 0.9%</span>  <span class="c" style="--c:#ffb51e">Legendaris 2.5%</span>  <span class="c" style="--c:#a463ff">Epik 8%</span>  <span class="c" style="--c:#4f95ff">Langka 17%</span>  <span class="c" style="--c:#62c94a">Unggul 31.3%</span>  <span class="c" style="--c:#a9a3b8">Biasa 40%</span></p>
 <div class="gap"></div>
 <h2>Gabung Perlengkapan</h2>
-<p>Kumpulkan perlengkapan tingkat sama untuk membuat 1 item satu tingkat lebih tinggi (jenis acak).</p>
-<p>Jika gagal, setengah perlengkapan (dibulatkan ke bawah) dikembalikan dan peluang berhasil berikutnya untuk tingkat itu naik.</p>
+<p>Kumpulkan perlengkapan dengan tingkat dan bagian yang sama untuk membuat 1 perlengkapan setingkat lebih tinggi.</p>
+<p>Jenis yang keluar adalah salah satu dari yang dimasukkan. Jika 3 dari 5 jenisnya sama, peluang keluar jenis itu 60%.</p>
+<p>Jika gagal, setengah perlengkapan (dibulatkan ke bawah) kembali, mulai dari jenis yang paling banyak dimasukkan, dan peluang berhasil berikutnya naik. Senjata · Zirah · Aksesori naik terpisah.</p>
 <div class="gap"></div>
-<p><span class="c" style="--c:#a9a3b8">Biasa</span> x3 &gt; <span class="c" style="--c:#62c94a">Unggul</span>  Berhasil 100% (+10% tiap gagal, sekarang 100%)</p>
-<p><span class="c" style="--c:#62c94a">Unggul</span> x3 &gt; <span class="c" style="--c:#4f95ff">Langka</span>  Berhasil 70% (+10% tiap gagal, sekarang 70%)</p>
-<p><span class="c" style="--c:#4f95ff">Langka</span> x4 &gt; <span class="c" style="--c:#a463ff">Epik</span>  Berhasil 50% (+10% tiap gagal, sekarang 50%) · Esensi 8 · Kristal 0</p>
-<p><span class="c" style="--c:#a463ff">Epik</span> x5 &gt; <span class="c" style="--c:#ffb51e">Legendaris</span>  Berhasil 30% (+10% tiap gagal, sekarang 30%) · Esensi 23 · Kristal 38</p>
-<p><span class="c" style="--c:#ffb51e">Legendaris</span> x5 &gt; <span class="c" style="--c:#ff4058">Mitos</span>  Berhasil 30% (+10% tiap gagal, sekarang 30%) · Esensi 38 · Kristal 150</p>
-<p><span class="c" style="--c:#ff4058">Mitos</span> x5 &gt; <span class="c" style="--c:#22d3b0">Transenden</span>  Berhasil 25% (+10% tiap gagal, sekarang 25%) · Esensi 113 · Kristal 450</p>
-<p><span class="c" style="--c:#22d3b0">Transenden</span> x5 &gt; <span class="c" style="--c:#ffc94d">Abadi</span>  Berhasil 20% (+10% tiap gagal, sekarang 20%) · Esensi 300 · Kristal 1.13K</p>
+<p><span class="c" style="--c:#a9a3b8">Biasa</span> x3 &gt; <span class="c" style="--c:#62c94a">Unggul</span>  Berhasil 100%</p>
+<p><span class="c" style="--c:#62c94a">Unggul</span> x3 &gt; <span class="c" style="--c:#4f95ff">Langka</span>  Berhasil 70% (+30% tiap kali gagal)</p>
+<p><span class="c" style="--c:#4f95ff">Langka</span> x4 &gt; <span class="c" style="--c:#a463ff">Epik</span>  Berhasil 50% (+30% tiap kali gagal) · Esensi 8 · Kristal 0</p>
+<p><span class="c" style="--c:#a463ff">Epik</span> x5 &gt; <span class="c" style="--c:#ffb51e">Legendaris</span>  Berhasil 30% (+30% tiap kali gagal) · Esensi 23 · Kristal 38</p>
+<p><span class="c" style="--c:#ffb51e">Legendaris</span> x5 &gt; <span class="c" style="--c:#ff4058">Mitos</span>  Berhasil 30% (+30% tiap kali gagal) · Esensi 38 · Kristal 150</p>
+<p><span class="c" style="--c:#ff4058">Mitos</span> x5 &gt; <span class="c" style="--c:#22d3b0">Transenden</span>  Berhasil 25% (+30% tiap kali gagal) · Esensi 113 · Kristal 450</p>
+<p><span class="c" style="--c:#22d3b0">Transenden</span> x5 &gt; <span class="c" style="--c:#ffc94d">Abadi</span>  Berhasil 20% (+30% tiap kali gagal) · Esensi 300 · Kristal 1.13K</p>
 <div class="gap"></div>
-<p>Bagian perlengkapan yang dibuat: Senjata 40% · Zirah 30% · Aksesori 30%, tiap jenis dalam bagian sama peluangnya</p>
+<p>Gabung Semua melewati perlengkapan yang dikunci dan yang sudah memakai Kubus, mulai dari jenis yang paling banyak, sampai tingkat Abadi. Esensi dan Kristal untuk evolusi tetap disisakan.</p>
 <div class="gap"></div>
-<h2>Peluang Panggil Karakter</h2>
+<h2>Kubus</h2>
+<p>Menambahkan baris opsi ke perlengkapan Epik ke atas. Rendah: 1 baris · Menengah: 2 baris · mulai Tinggi: 3 baris.</p>
+<p>Tiap putaran, baris yang tidak dikunci diganti baru. Semua baris menambah Kekuatan sesuai angkanya.</p>
+<div class="gap"></div>
+<h2>Peluang naik tingkat (tiap putaran)</h2>
+<p><span class="c" style="--c:#9aa0a6">Rendah</span> &gt; <span class="c" style="--c:#3d8bfd">Menengah</span>  8% · pasti naik dalam 30 putaran</p>
+<p><span class="c" style="--c:#3d8bfd">Menengah</span> &gt; <span class="c" style="--c:#a54ee0">Tinggi</span>  3% · pasti naik dalam 90 putaran</p>
+<p><span class="c" style="--c:#a54ee0">Tinggi</span> &gt; <span class="c" style="--c:#f5a623">Tertinggi</span>  0.8% · pasti naik dalam 300 putaran</p>
+<div class="gap"></div>
+<p><b>Jumlah Kubus</b>  Tanpa kunci: 1 · Kunci 1 baris: 2 · Kunci 2 baris: 4</p>
+<div class="gap"></div>
+<h2>Seberapa kuat satu baris</h2>
+<p><span class="c" style="--c:#9aa0a6">Rendah</span>  +1,000~2,000 100.0%</p>
+<p><span class="c" style="--c:#3d8bfd">Menengah</span>  +1,000~2,000 63.0% · +2,000~3,000 37.0%</p>
+<p><span class="c" style="--c:#a54ee0">Tinggi</span>  +1,000~2,000 48.1% · +2,000~3,000 28.2% · +3,000~4,000 23.7%</p>
+<p><span class="c" style="--c:#f5a623">Tertinggi</span>  +1,000~2,000 39.7% · +2,000~3,000 23.3% · +3,000~4,000 19.6% · +4,000~5,000 17.5%</p>
+<div class="gap"></div>
+<h2>Jenis baris (untuk tiap baris)</h2>
+<p>ATK  10%  (Menaikkan ATK)</p>
+<p>HP  10%  (Menaikkan HP)</p>
+<p>ATK dan HP  10%  (Menaikkan ATK dan HP sekaligus)</p>
+<p>DMG ke Bos  9%  (Efek 1.5x saat melawan Bos)</p>
+<p>DMG ke monster berciri  9%  (Efek 1.5x pada monster yang punya ciri)</p>
+<p>DMG Skill  9%  (Skill jadi lebih kuat)</p>
+<p>DMG Kritis  9%  (Serangan kritis jadi lebih kuat)</p>
+<p>DMG serangan dasar  8%  (Serangan dasar jadi lebih kuat)</p>
+<p>DMG saat unggul elemen  8%  (Lebih kuat saat unggul elemen)</p>
+<p>Penyembuhan dan perisai  6%  (Penyembuhan dan perisai jadi lebih besar)</p>
+<p>Pengurangan DMG Diterima  8%  (Mengurangi DMG yang diterima)</p>
+<p>DMG di Arena  4%  (Efek 2.5x di Arena)</p>
+<div class="gap"></div>
+<p><b>Baris Buff Party</b>  Mulai Tinggi, tiap baris berpeluang 4% menjadi Buff Party sebagai ganti baris di atas (6 jenis dengan peluang sama · Kekuatan +500~2,500). Buff yang sama hanya berlaku sekali, dan di Arena hanya menambah Kekuatan</p>
+<p>Mata Elang  0.67%  (ketiganya: Peluang Kritis +10%)</p>
+<p>Sepatu Angin  0.67%  (ketiganya: Kec. Serang +10%)</p>
+<p>Jantung Raksasa  0.67%  (ketiganya: HP maks +20%)</p>
+<p>Kulit Baja  0.67%  (ketiganya: DMG diterima -10%)</p>
+<p>Kebijaksanaan Bintang  0.67%  (ketiganya: DMG Skill +15%)</p>
+<p>Jam Pasir Kilat  0.67%  (ketiganya: Cooldown -10%)</p>
+<div class="gap"></div>
+<h2>Goblin Emas</h2>
+<p>Muncul sekali tiap 5–15 menit selama kamu berburu dengan game terbuka (rata-rata 10 menit · lebih cepat jika dipercepat) · maks. 10 per hari</p>
+<p>Tidak muncul di lantai bos·lantai diperkuat, Menara Tanpa Batas, Kuil, maupun Hadiah Offline</p>
+<p>HP sama dengan monster di lantai itu, tidak menyerang dan tidak kabur</p>
+<div class="gap"></div>
+<p>Hadiah saat ditangkap</p>
+<p class="li">· Emas 100% (senilai 5 bos)</p>
+<p class="li">· Tiap bahan diundi terpisah: Batu Penguat 60% · Batu Elemen 50% · Batu Tempa 40% · Esensi 40% · Buah Pertumbuhan 30% · Pecahan Kuno 30% · Kristal 30%</p>
+<p>  (jumlahnya setara berburu 20 menit di lantai itu)</p>
+<p class="li">· 50 Permata 5%</p>
+<p class="li">· 1 Perlengkapan 3% (<span class="c" style="--c:#ffb51e">Legendaris 5%</span>  <span class="c" style="--c:#a463ff">Epik 25%</span>  <span class="c" style="--c:#4f95ff">Langka 70%</span>)</p>
+<div class="gap"></div>
+<h2>Peluang Panggil Tank</h2>
 <p><b>Peluang per tingkat</b>  (peluang dasar / rata-rata nyata termasuk jaminan)</p>
 <p>  <span class="c" style="--c:#a9a3b8">Biasa</span>   45%   /   44.77%</p>
 <p>  <span class="c" style="--c:#62c94a">Unggul</span>   30%   /   29.85%</p>
@@ -103,40 +155,95 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p>  <span class="c" style="--c:#a463ff">Epik</span>   8%   /   7.96%</p>
 <p>  <span class="c" style="--c:#ffb51e">Legendaris</span>   2%   /   2.5%</p>
 <div class="gap"></div>
-<p><b>Jaminan</b>  Jika tidak ada Legendaris atau lebih tinggi dalam 79 kali, tarikan ke-80 dijamin Legendaris. Hitungan kembali ke 0 saat Legendaris atau lebih tinggi muncul</p>
+<p><b>Jaminan</b>  Jika tidak ada Legendaris ke atas dalam 79 kali, tarikan ke-80 pasti Legendaris. Hitungan kembali ke 0 saat Legendaris ke atas muncul.</p>
+<p>Hitungan jaminan digabung untuk panggilan Tank · DPS · Support.</p>
 <p><b>Poin</b>  1 poin per panggil, 300 poin untuk Tiket Pilih Karakter Legendaris</p>
 <p><b>Sama rata dalam tingkat yang sama</b> · Karakter yang dimiliki dapat Terobosan +1</p>
 <div class="gap"></div>
 <p><b>Peluang per item</b> (dasar)</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Luke   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Mina   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Toto   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Silvie   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Lulu   9%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Elin   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Kaya   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Bau   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Bella   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Marin   6%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Ivy   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Ignis   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Dodam   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Arte   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Naya   3%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Sylphia   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Kaen   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Roka   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Serena   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Sirin   1.6%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Ciel   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Ifria   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Terra   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Argen   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Nox   0.4%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Luke (Penjaga)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Bau (Penjaga)   15%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Bori (Paladin)   15%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Ignis (Berserker)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Duri (Prajurit Kapak)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Hoya (Petarung)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Kaen (Berserker)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Moru (Prajurit Kapak)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Floren (Paladin)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Eunbi (Petarung)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Argen (Penjaga)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Frida (Berserker)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Granit (Prajurit Kapak)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Aldric (Paladin)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Mir (Petarung)   0.4%</p>
 <div class="gap"></div>
 <p><span class="s">Peluang ditampilkan dengan pembulatan. Hasil panggilan ditentukan di server.</span></p>
 <div class="gap"></div>
-<h2>Peluang Panggil Perlengkapan</h2>
+<h2>Peluang Panggil DPS</h2>
+<p><b>Peluang per tingkat</b>  (peluang dasar / rata-rata nyata termasuk jaminan)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>Jaminan</b>  Jika tidak ada Legendaris ke atas dalam 79 kali, tarikan ke-80 pasti Legendaris. Hitungan kembali ke 0 saat Legendaris ke atas muncul.</p>
+<p>Hitungan jaminan digabung untuk panggilan Tank · DPS · Support.</p>
+<p><b>Poin</b>  1 poin per panggil, 300 poin untuk Tiket Pilih Karakter Legendaris</p>
+<p><b>Sama rata dalam tingkat yang sama</b> · Karakter yang dimiliki dapat Terobosan +1</p>
+<div class="gap"></div>
+<p><b>Peluang per item</b> (dasar)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Toto (Pemburu)   22.5%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Mina (Penyihir)   22.5%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Kaya (Assassin)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Elin (Penembak Jitu)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Marin (Penyihir)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Naya (Assassin)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Arte (Penembak Jitu)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Ivy (Shaman)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Roka (Pemburu)   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Sirin (Shaman)   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Nox (Assassin)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Haesol (Pemburu)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Ciel (Penembak Jitu)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Ifria (Penyihir)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Sahara (Shaman)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">Peluang ditampilkan dengan pembulatan. Hasil panggilan ditentukan di server.</span></p>
+<div class="gap"></div>
+<h2>Peluang Panggil Support</h2>
+<p><b>Peluang per tingkat</b>  (peluang dasar / rata-rata nyata termasuk jaminan)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>Jaminan</b>  Jika tidak ada Legendaris ke atas dalam 79 kali, tarikan ke-80 pasti Legendaris. Hitungan kembali ke 0 saat Legendaris ke atas muncul.</p>
+<p>Hitungan jaminan digabung untuk panggilan Tank · DPS · Support.</p>
+<p><b>Poin</b>  1 poin per panggil, 300 poin untuk Tiket Pilih Karakter Legendaris</p>
+<p><b>Sama rata dalam tingkat yang sama</b> · Karakter yang dimiliki dapat Terobosan +1</p>
+<div class="gap"></div>
+<p><b>Peluang per item</b> (dasar)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Lulu (Penyembuh)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Bella (Pendeta)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Melo (Pemusik)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Bogle (Alkemis)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Dodam (Penyembuh)   7.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Daisy (Peri)   7.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Sylphia (Pendeta)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Canta (Pemusik)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Sage (Alkemis)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Chorong (Peri)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Terra (Pendeta)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Finia (Penyembuh)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Siren (Pemusik)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Elixia (Alkemis)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Titania (Peri)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">Peluang ditampilkan dengan pembulatan. Hasil panggilan ditentukan di server.</span></p>
+<div class="gap"></div>
+<h2>Peluang Panggil Senjata Tank</h2>
 <p><b>Peluang per tingkat</b>  (peluang dasar / rata-rata nyata termasuk jaminan)</p>
 <p>  <span class="c" style="--c:#a9a3b8">Biasa</span>   40%   /   39.92%</p>
 <p>  <span class="c" style="--c:#62c94a">Unggul</span>   31.3%   /   31.24%</p>
@@ -147,139 +254,460 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p>  <span class="c" style="--c:#22d3b0">Transenden</span>   0.25%   /   0.25%</p>
 <p>  <span class="c" style="--c:#ffc94d">Abadi</span>   0.05%   /   0.05%</p>
 <div class="gap"></div>
-<p><b>Jaminan</b>  Jika tidak ada Legendaris atau lebih tinggi dalam 79 kali, tarikan ke-80 dijamin Legendaris. Hitungan kembali ke 0 saat Legendaris atau lebih tinggi muncul</p>
+<p><b>Jaminan</b>  Jika tidak ada Legendaris ke atas dalam 79 kali, tarikan ke-80 pasti Legendaris. Hitungan kembali ke 0 saat Legendaris ke atas muncul.</p>
+<p>Hitungan jaminan terpisah untuk Senjata · Zirah · Aksesori, tetapi digabung untuk Tank · DPS · Support.</p>
 <p><b>Poin</b>  1 poin per panggil, 1000 poin untuk Tiket Pilih Perlengkapan Abadi</p>
-<p><b>Bagian</b>  Senjata 40% · Zirah 30% · Aksesori 30%  · jenis sama rata dalam bagian</p>
+<h2>Dalam tingkat yang sama, semua peluangnya sama</h2>
 <div class="gap"></div>
 <p><b>Peluang per item</b> (dasar)</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Pedang Biasa   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Pedang Besar Biasa   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Belati Biasa   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Shuriken Biasa   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Busur Biasa   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Busur Silang Biasa   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Tongkat Biasa   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Tongkat Sihir Biasa   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Orb Biasa   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Kitab Suci Biasa   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Jubah Biasa   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Zirah Kain Biasa   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Zirah Rantai Biasa   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Cincin Biasa   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Kalung Biasa   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Gelang Biasa   4%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Pedang Unggul   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Pedang Besar Unggul   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Belati Unggul   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Shuriken Unggul   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Busur Unggul   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Busur Silang Unggul   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Tongkat Unggul   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Tongkat Sihir Unggul   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Orb Unggul   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Kitab Suci Unggul   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Jubah Unggul   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Zirah Kain Unggul   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Zirah Rantai Unggul   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Cincin Unggul   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Kalung Unggul   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Gelang Unggul   3.13%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Pedang Langka   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Pedang Besar Langka   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Belati Langka   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Shuriken Langka   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Busur Langka   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Busur Silang Langka   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Tongkat Langka   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Tongkat Sihir Langka   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Orb Langka   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Kitab Suci Langka   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Jubah Langka   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Zirah Kain Langka   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Zirah Rantai Langka   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Cincin Langka   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Kalung Langka   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Gelang Langka   1.7%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Pedang Epik   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Pedang Besar Epik   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Belati Epik   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Shuriken Epik   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Busur Epik   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Busur Silang Epik   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Tongkat Epik   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Tongkat Sihir Epik   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Orb Epik   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Kitab Suci Epik   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Jubah Epik   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Zirah Kain Epik   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Zirah Rantai Epik   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Cincin Epik   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Kalung Epik   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Epik</span>  Gelang Epik   0.8%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Pedang Legendaris   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Pedang Besar Legendaris   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Belati Legendaris   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Shuriken Legendaris   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Busur Legendaris   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Busur Silang Legendaris   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Tongkat Legendaris   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Tongkat Sihir Legendaris   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Orb Legendaris   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Kitab Suci Legendaris   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Jubah Legendaris   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Zirah Kain Legendaris   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Zirah Rantai Legendaris   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Cincin Legendaris   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Kalung Legendaris   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Gelang Legendaris   0.25%</p>
-<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Pedang Mitos   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Pedang Besar Mitos   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Belati Mitos   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Shuriken Mitos   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Busur Mitos   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Busur Silang Mitos   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Tongkat Mitos   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Tongkat Sihir Mitos   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Orb Mitos   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Kitab Suci Mitos   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Jubah Mitos   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Zirah Kain Mitos   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Zirah Rantai Mitos   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Cincin Mitos   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Kalung Mitos   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Gelang Mitos   0.09%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Pedang Transenden   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Pedang Besar Transenden   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Belati Transenden   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Shuriken Transenden   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Busur Transenden   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Busur Silang Transenden   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Tongkat Transenden   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Tongkat Sihir Transenden   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Orb Transenden   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Kitab Suci Transenden   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Jubah Transenden   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Zirah Kain Transenden   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Zirah Rantai Transenden   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Cincin Transenden   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Kalung Transenden   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Gelang Transenden   0.025%</p>
-<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Pedang Abadi   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Pedang Besar Abadi   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Belati Abadi   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Shuriken Abadi   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Busur Abadi   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Busur Silang Abadi   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Tongkat Abadi   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Tongkat Sihir Abadi   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Orb Abadi   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Kitab Suci Abadi   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Jubah Abadi   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Zirah Kain Abadi   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Zirah Rantai Abadi   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Cincin Abadi   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Kalung Abadi   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Gelang Abadi   0.005%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Pedang   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Pedang Besar   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Kapak   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Tameng   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Gauntlet   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Pedang   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Pedang Besar   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Kapak   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Tameng   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Gauntlet   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Pedang   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Pedang Besar   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Kapak   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Tameng   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Gauntlet   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Pedang   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Pedang Besar   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Kapak   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Tameng   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Gauntlet   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Pedang   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Pedang Besar   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Kapak   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Tameng   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Gauntlet   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Pedang   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Pedang Besar   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Kapak   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Tameng   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Gauntlet   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Pedang   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Pedang Besar   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Kapak   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Tameng   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Gauntlet   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Pedang   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Pedang Besar   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Kapak   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Tameng   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Gauntlet   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Peluang ditampilkan dengan pembulatan. Hasil panggilan ditentukan di server.</span></p>
+<div class="gap"></div>
+<h2>Peluang Panggil Zirah Tank</h2>
+<p><b>Peluang per tingkat</b>  (peluang dasar / rata-rata nyata termasuk jaminan)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Jaminan</b>  Jika tidak ada Legendaris ke atas dalam 79 kali, tarikan ke-80 pasti Legendaris. Hitungan kembali ke 0 saat Legendaris ke atas muncul.</p>
+<p>Hitungan jaminan terpisah untuk Senjata · Zirah · Aksesori, tetapi digabung untuk Tank · DPS · Support.</p>
+<p><b>Poin</b>  1 poin per panggil, 1000 poin untuk Tiket Pilih Perlengkapan Abadi</p>
+<h2>Dalam tingkat yang sama, semua peluangnya sama</h2>
+<div class="gap"></div>
+<p><b>Peluang per item</b> (dasar)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Zirah Pelat   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Zirah Bulu   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Zirah Berat Kurcaci   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Zirah Paladin   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Baju Bela Diri   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Zirah Pelat   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Zirah Bulu   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Zirah Berat Kurcaci   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Zirah Paladin   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Baju Bela Diri   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Zirah Pelat   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Zirah Bulu   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Zirah Berat Kurcaci   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Zirah Paladin   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Baju Bela Diri   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Zirah Pelat   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Zirah Bulu   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Zirah Berat Kurcaci   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Zirah Paladin   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Baju Bela Diri   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Zirah Pelat   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Zirah Bulu   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Zirah Berat Kurcaci   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Zirah Paladin   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Baju Bela Diri   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Zirah Pelat   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Zirah Bulu   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Zirah Berat Kurcaci   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Zirah Paladin   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Baju Bela Diri   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Zirah Pelat   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Zirah Bulu   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Zirah Berat Kurcaci   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Zirah Paladin   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Baju Bela Diri   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Zirah Pelat   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Zirah Bulu   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Zirah Berat Kurcaci   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Zirah Paladin   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Baju Bela Diri   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Peluang ditampilkan dengan pembulatan. Hasil panggilan ditentukan di server.</span></p>
+<div class="gap"></div>
+<h2>Peluang Panggil Aksesori Tank</h2>
+<p><b>Peluang per tingkat</b>  (peluang dasar / rata-rata nyata termasuk jaminan)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Jaminan</b>  Jika tidak ada Legendaris ke atas dalam 99 kali, tarikan ke-100 pasti Legendaris. Hitungan kembali ke 0 saat Legendaris ke atas muncul.</p>
+<p>Hitungan jaminan terpisah untuk Senjata · Zirah · Aksesori, tetapi digabung untuk Tank · DPS · Support.</p>
+<p><b>Poin</b>  1 poin per panggil, 1000 poin untuk Tiket Pilih Perlengkapan Abadi</p>
+<h2>Dalam tingkat yang sama, semua peluangnya sama</h2>
+<div class="gap"></div>
+<p><b>Peluang per item</b> (dasar)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Gelang   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Sabuk   20%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Gelang   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Sabuk   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Gelang   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Sabuk   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Gelang   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Sabuk   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Gelang   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Sabuk   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Gelang   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Sabuk   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Gelang   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Sabuk   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Gelang   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Sabuk   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">Peluang ditampilkan dengan pembulatan. Hasil panggilan ditentukan di server.</span></p>
+<div class="gap"></div>
+<h2>Peluang Panggil Senjata DPS</h2>
+<p><b>Peluang per tingkat</b>  (peluang dasar / rata-rata nyata termasuk jaminan)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Jaminan</b>  Jika tidak ada Legendaris ke atas dalam 79 kali, tarikan ke-80 pasti Legendaris. Hitungan kembali ke 0 saat Legendaris ke atas muncul.</p>
+<p>Hitungan jaminan terpisah untuk Senjata · Zirah · Aksesori, tetapi digabung untuk Tank · DPS · Support.</p>
+<p><b>Poin</b>  1 poin per panggil, 1000 poin untuk Tiket Pilih Perlengkapan Abadi</p>
+<h2>Dalam tingkat yang sama, semua peluangnya sama</h2>
+<div class="gap"></div>
+<p><b>Peluang per item</b> (dasar)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Belati   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Busur Silang   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Busur   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Tongkat   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Tongkat Sihir   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Belati   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Busur Silang   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Busur   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Tongkat   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Tongkat Sihir   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Belati   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Busur Silang   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Busur   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Tongkat   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Tongkat Sihir   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Belati   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Busur Silang   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Busur   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Tongkat   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Tongkat Sihir   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Belati   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Busur Silang   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Busur   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Tongkat   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Tongkat Sihir   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Belati   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Busur Silang   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Busur   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Tongkat   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Tongkat Sihir   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Belati   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Busur Silang   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Busur   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Tongkat   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Tongkat Sihir   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Belati   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Busur Silang   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Busur   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Tongkat   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Tongkat Sihir   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Peluang ditampilkan dengan pembulatan. Hasil panggilan ditentukan di server.</span></p>
+<div class="gap"></div>
+<h2>Peluang Panggil Zirah DPS</h2>
+<p><b>Peluang per tingkat</b>  (peluang dasar / rata-rata nyata termasuk jaminan)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Jaminan</b>  Jika tidak ada Legendaris ke atas dalam 79 kali, tarikan ke-80 pasti Legendaris. Hitungan kembali ke 0 saat Legendaris ke atas muncul.</p>
+<p>Hitungan jaminan terpisah untuk Senjata · Zirah · Aksesori, tetapi digabung untuk Tank · DPS · Support.</p>
+<p><b>Poin</b>  1 poin per panggil, 1000 poin untuk Tiket Pilih Perlengkapan Abadi</p>
+<h2>Dalam tingkat yang sama, semua peluangnya sama</h2>
+<div class="gap"></div>
+<p><b>Peluang per item</b> (dasar)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Baju Bayangan   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Mantel Berburu   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Baju Angin   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Jubah Bintang   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Jubah Shaman   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Baju Bayangan   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Mantel Berburu   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Baju Angin   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Jubah Bintang   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Jubah Shaman   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Baju Bayangan   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Mantel Berburu   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Baju Angin   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Jubah Bintang   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Jubah Shaman   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Baju Bayangan   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Mantel Berburu   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Baju Angin   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Jubah Bintang   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Jubah Shaman   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Baju Bayangan   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Mantel Berburu   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Baju Angin   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Jubah Bintang   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Jubah Shaman   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Baju Bayangan   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Mantel Berburu   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Baju Angin   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Jubah Bintang   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Jubah Shaman   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Baju Bayangan   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Mantel Berburu   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Baju Angin   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Jubah Bintang   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Jubah Shaman   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Baju Bayangan   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Mantel Berburu   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Baju Angin   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Jubah Bintang   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Jubah Shaman   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Peluang ditampilkan dengan pembulatan. Hasil panggilan ditentukan di server.</span></p>
+<div class="gap"></div>
+<h2>Peluang Panggil Aksesori DPS</h2>
+<p><b>Peluang per tingkat</b>  (peluang dasar / rata-rata nyata termasuk jaminan)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Jaminan</b>  Jika tidak ada Legendaris ke atas dalam 99 kali, tarikan ke-100 pasti Legendaris. Hitungan kembali ke 0 saat Legendaris ke atas muncul.</p>
+<p>Hitungan jaminan terpisah untuk Senjata · Zirah · Aksesori, tetapi digabung untuk Tank · DPS · Support.</p>
+<p><b>Poin</b>  1 poin per panggil, 1000 poin untuk Tiket Pilih Perlengkapan Abadi</p>
+<h2>Dalam tingkat yang sama, semua peluangnya sama</h2>
+<div class="gap"></div>
+<p><b>Peluang per item</b> (dasar)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Cincin   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Kalung   20%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Cincin   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Kalung   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Cincin   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Kalung   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Cincin   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Kalung   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Cincin   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Kalung   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Cincin   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Kalung   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Cincin   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Kalung   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Cincin   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Kalung   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">Peluang ditampilkan dengan pembulatan. Hasil panggilan ditentukan di server.</span></p>
+<div class="gap"></div>
+<h2>Peluang Panggil Senjata Support</h2>
+<p><b>Peluang per tingkat</b>  (peluang dasar / rata-rata nyata termasuk jaminan)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Jaminan</b>  Jika tidak ada Legendaris ke atas dalam 79 kali, tarikan ke-80 pasti Legendaris. Hitungan kembali ke 0 saat Legendaris ke atas muncul.</p>
+<p>Hitungan jaminan terpisah untuk Senjata · Zirah · Aksesori, tetapi digabung untuk Tank · DPS · Support.</p>
+<p><b>Poin</b>  1 poin per panggil, 1000 poin untuk Tiket Pilih Perlengkapan Abadi</p>
+<h2>Dalam tingkat yang sama, semua peluangnya sama</h2>
+<div class="gap"></div>
+<p><b>Peluang per item</b> (dasar)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Kitab Suci   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Orb   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Harpa   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Ramuan   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Bunga   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Kitab Suci   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Orb   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Harpa   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Ramuan   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Bunga   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Kitab Suci   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Orb   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Harpa   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Ramuan   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Bunga   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Kitab Suci   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Orb   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Harpa   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Ramuan   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Bunga   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Kitab Suci   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Orb   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Harpa   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Ramuan   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Bunga   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Kitab Suci   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Orb   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Harpa   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Ramuan   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Bunga   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Kitab Suci   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Orb   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Harpa   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Ramuan   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Bunga   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Kitab Suci   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Orb   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Harpa   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Ramuan   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Bunga   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Peluang ditampilkan dengan pembulatan. Hasil panggilan ditentukan di server.</span></p>
+<div class="gap"></div>
+<h2>Peluang Panggil Zirah Support</h2>
+<p><b>Peluang per tingkat</b>  (peluang dasar / rata-rata nyata termasuk jaminan)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Jaminan</b>  Jika tidak ada Legendaris ke atas dalam 79 kali, tarikan ke-80 pasti Legendaris. Hitungan kembali ke 0 saat Legendaris ke atas muncul.</p>
+<p>Hitungan jaminan terpisah untuk Senjata · Zirah · Aksesori, tetapi digabung untuk Tank · DPS · Support.</p>
+<p><b>Poin</b>  1 poin per panggil, 1000 poin untuk Tiket Pilih Perlengkapan Abadi</p>
+<h2>Dalam tingkat yang sama, semua peluangnya sama</h2>
+<div class="gap"></div>
+<p><b>Peluang per item</b> (dasar)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Jubah Pendeta   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Jubah Penyembuh   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Jas Berekor   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Jas Lab   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Baju Kelopak   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Jubah Pendeta   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Jubah Penyembuh   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Jas Berekor   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Jas Lab   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Baju Kelopak   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Jubah Pendeta   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Jubah Penyembuh   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Jas Berekor   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Jas Lab   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Baju Kelopak   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Jubah Pendeta   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Jubah Penyembuh   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Jas Berekor   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Jas Lab   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Baju Kelopak   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Jubah Pendeta   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Jubah Penyembuh   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Jas Berekor   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Jas Lab   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Baju Kelopak   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Jubah Pendeta   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Jubah Penyembuh   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Jas Berekor   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Jas Lab   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Baju Kelopak   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Jubah Pendeta   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Jubah Penyembuh   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Jas Berekor   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Jas Lab   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Baju Kelopak   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Jubah Pendeta   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Jubah Penyembuh   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Jas Berekor   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Jas Lab   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Baju Kelopak   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Peluang ditampilkan dengan pembulatan. Hasil panggilan ditentukan di server.</span></p>
+<div class="gap"></div>
+<h2>Peluang Panggil Aksesori Support</h2>
+<p><b>Peluang per tingkat</b>  (peluang dasar / rata-rata nyata termasuk jaminan)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Jaminan</b>  Jika tidak ada Legendaris ke atas dalam 99 kali, tarikan ke-100 pasti Legendaris. Hitungan kembali ke 0 saat Legendaris ke atas muncul.</p>
+<p>Hitungan jaminan terpisah untuk Senjata · Zirah · Aksesori, tetapi digabung untuk Tank · DPS · Support.</p>
+<p><b>Poin</b>  1 poin per panggil, 1000 poin untuk Tiket Pilih Perlengkapan Abadi</p>
+<h2>Dalam tingkat yang sama, semua peluangnya sama</h2>
+<div class="gap"></div>
+<p><b>Peluang per item</b> (dasar)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Anting   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Biasa</span>  Bros   20%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Anting   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">Unggul</span>  Bros   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Anting   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Langka</span>  Bros   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Anting   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epik</span>  Bros   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Anting   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendaris</span>  Bros   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Anting   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">Mitos</span>  Bros   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Anting   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transenden</span>  Bros   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Anting   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">Abadi</span>  Bros   0.025%</p>
 <div class="gap"></div>
 <p><span class="s">Peluang ditampilkan dengan pembulatan. Hasil panggilan ditentukan di server.</span></p>
 <div class="gap"></div>
@@ -505,6 +933,6 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <p><span class="s">Peluang ditampilkan dengan pembulatan. Hasil panggilan ditentukan di server.</span></p>
 </main>
-<footer>Mongle Tower · Diperbarui 2026-12-14</footer>
+<footer>Mongle Tower · Diperbarui 2026-12-29</footer>
 </body>
 </html>

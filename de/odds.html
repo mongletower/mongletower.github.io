@@ -4,8 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Wahrscheinlichkeiten · Mongle Tower</title>
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" hreflang="ko" href="../ko/odds.html">
 <link rel="alternate" hreflang="en" href="../en/odds.html">
 <link rel="alternate" hreflang="ja" href="../ja/odds.html">
@@ -18,6 +16,8 @@
 <link rel="alternate" hreflang="pt-BR" href="../pt/odds.html">
 <link rel="alternate" hreflang="de" href="../de/odds.html">
 <link rel="alternate" hreflang="fr" href="../fr/odds.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 :root{--bg:#fbf7ff;--card:#fff;--ink:#3a2a4a;--sub:#7d6c8e;--pink:#e0559a;--line:#eadff3}
 *{box-sizing:border-box}
@@ -36,7 +36,6 @@ main{max-width:880px;margin:16px auto;padding:22px 24px;background:var(--card);b
 h1{font-size:24px;line-height:1.35;margin:0 0 8px;color:var(--pink)}
 h2{font-size:18px;margin:14px 0 4px}
 p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
-html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 p.li{padding-left:1.1em;text-indent:-1.1em}
 .gap{height:10px}
 .c{color:var(--c);color:color-mix(in srgb,var(--c) 70%,#2a1240)}
@@ -45,6 +44,7 @@ p.li{padding-left:1.1em;text-indent:-1.1em}
 a{color:#7a3fbf}
 footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-size:13px}
 @media (max-width:520px){main{margin:10px 8px;padding:16px}h1{font-size:21px}}
+html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 </style>
 </head>
 <body>
@@ -61,7 +61,7 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <h2>Ausrüstungsbeschwörung</h2>
 <p><span class="c" style="--c:#ffc94d">Unsterblich 0.05%</span>  <span class="c" style="--c:#22d3b0">Transzendent 0.25%</span>  <span class="c" style="--c:#ff4058">Mythisch 0.9%</span>  <span class="c" style="--c:#ffb51e">Legendär 2.5%</span>  <span class="c" style="--c:#a463ff">Episch 8%</span>  <span class="c" style="--c:#4f95ff">Selten 17%</span>  <span class="c" style="--c:#62c94a">Ungewöhnlich 31.3%</span>  <span class="c" style="--c:#a9a3b8">Gewöhnlich 40%</span></p>
-<p>Kommt nichts ab Legendär, ist der 80. Zug Legendär</p>
+<p>Kommt nichts ab Legendär, ist bei Waffen · Rüstung der 80., bei Accessoires der 100. Zug Legendär</p>
 <div class="gap"></div>
 <h2>Charakterbeschwörung</h2>
 <p><span class="c" style="--c:#ffb51e">Legendär 2%</span>  <span class="c" style="--c:#a463ff">Episch 8%</span>  <span class="c" style="--c:#4f95ff">Selten 15%</span>  <span class="c" style="--c:#62c94a">Ungewöhnlich 30%</span>  <span class="c" style="--c:#a9a3b8">Gewöhnlich 45%</span></p>
@@ -82,20 +82,72 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p><span class="c" style="--c:#ffc94d">Unsterblich 0.05%</span>  <span class="c" style="--c:#22d3b0">Transzendent 0.25%</span>  <span class="c" style="--c:#ff4058">Mythisch 0.9%</span>  <span class="c" style="--c:#ffb51e">Legendär 2.5%</span>  <span class="c" style="--c:#a463ff">Episch 8%</span>  <span class="c" style="--c:#4f95ff">Selten 17%</span>  <span class="c" style="--c:#62c94a">Ungewöhnlich 31.3%</span>  <span class="c" style="--c:#a9a3b8">Gewöhnlich 40%</span></p>
 <div class="gap"></div>
 <h2>Ausrüstung verschmelzen</h2>
-<p>Verschmelze Ausrüstung gleichen Rangs zu 1 Teil einen Rang höher (Art zufällig).</p>
-<p>Bei Fehlschlag bekommst du die Hälfte (abgerundet) zurück und die nächste Erfolgschance dieses Rangs steigt.</p>
+<p>Sammle Ausrüstung mit gleichem Rang und Platz und mach daraus 1 Stück vom nächsthöheren Rang.</p>
+<p>Die Art ist eine der eingelegten: Sind 3 von 5 gleich, kommt diese Art zu 60 %.</p>
+<p>Bei Fehlschlag bekommst du die Hälfte (abgerundet) zurück, zuerst von der häufigsten Art, und die nächste Chance steigt. Waffen · Rüstung · Accessoires zählen getrennt.</p>
 <div class="gap"></div>
-<p><span class="c" style="--c:#a9a3b8">Gewöhnlich</span> ×3 &gt; <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Erfolg 100% (+10% pro Fehlschlag, jetzt 100%)</p>
-<p><span class="c" style="--c:#62c94a">Ungewöhnlich</span> ×3 &gt; <span class="c" style="--c:#4f95ff">Selten</span>  Erfolg 70% (+10% pro Fehlschlag, jetzt 70%)</p>
-<p><span class="c" style="--c:#4f95ff">Selten</span> ×4 &gt; <span class="c" style="--c:#a463ff">Episch</span>  Erfolg 50% (+10% pro Fehlschlag, jetzt 50%) · Essenz 8 · Kristall 0</p>
-<p><span class="c" style="--c:#a463ff">Episch</span> ×5 &gt; <span class="c" style="--c:#ffb51e">Legendär</span>  Erfolg 30% (+10% pro Fehlschlag, jetzt 30%) · Essenz 23 · Kristall 38</p>
-<p><span class="c" style="--c:#ffb51e">Legendär</span> ×5 &gt; <span class="c" style="--c:#ff4058">Mythisch</span>  Erfolg 30% (+10% pro Fehlschlag, jetzt 30%) · Essenz 38 · Kristall 150</p>
-<p><span class="c" style="--c:#ff4058">Mythisch</span> ×5 &gt; <span class="c" style="--c:#22d3b0">Transzendent</span>  Erfolg 25% (+10% pro Fehlschlag, jetzt 25%) · Essenz 113 · Kristall 450</p>
-<p><span class="c" style="--c:#22d3b0">Transzendent</span> ×5 &gt; <span class="c" style="--c:#ffc94d">Unsterblich</span>  Erfolg 20% (+10% pro Fehlschlag, jetzt 20%) · Essenz 300 · Kristall 1.13K</p>
+<p><span class="c" style="--c:#a9a3b8">Gewöhnlich</span> ×3 &gt; <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Erfolg 100%</p>
+<p><span class="c" style="--c:#62c94a">Ungewöhnlich</span> ×3 &gt; <span class="c" style="--c:#4f95ff">Selten</span>  Erfolg 70% (+30 % je Fehlschlag)</p>
+<p><span class="c" style="--c:#4f95ff">Selten</span> ×4 &gt; <span class="c" style="--c:#a463ff">Episch</span>  Erfolg 50% (+30 % je Fehlschlag) · Essenz 8 · Kristall 0</p>
+<p><span class="c" style="--c:#a463ff">Episch</span> ×5 &gt; <span class="c" style="--c:#ffb51e">Legendär</span>  Erfolg 30% (+30 % je Fehlschlag) · Essenz 23 · Kristall 38</p>
+<p><span class="c" style="--c:#ffb51e">Legendär</span> ×5 &gt; <span class="c" style="--c:#ff4058">Mythisch</span>  Erfolg 30% (+30 % je Fehlschlag) · Essenz 38 · Kristall 150</p>
+<p><span class="c" style="--c:#ff4058">Mythisch</span> ×5 &gt; <span class="c" style="--c:#22d3b0">Transzendent</span>  Erfolg 25% (+30 % je Fehlschlag) · Essenz 113 · Kristall 450</p>
+<p><span class="c" style="--c:#22d3b0">Transzendent</span> ×5 &gt; <span class="c" style="--c:#ffc94d">Unsterblich</span>  Erfolg 20% (+30 % je Fehlschlag) · Essenz 300 · Kristall 1.13K</p>
 <div class="gap"></div>
-<p>Platz der neuen Ausrüstung: Waffe 40% · Rüstung 30% · Accessoire 30%, jede Art innerhalb des Platzes gleich wahrscheinlich</p>
+<p>„Alle verschmelzen“ lässt gesperrte Ausrüstung und Ausrüstung mit Würfel aus, beginnt mit den häufigsten Arten und geht bis Unsterblich. Essenz und Kristalle für die Entwicklung bleiben übrig.</p>
 <div class="gap"></div>
-<h2>Charaktere-Beschwörungschancen</h2>
+<h2>Würfel</h2>
+<p>Gibt Ausrüstung ab Episch zusätzliche Zeilen. Niedrig: 1 Zeile · Mittel: 2 Zeilen · ab Hoch: 3 Zeilen.</p>
+<p>Jeder Wurf erneuert die nicht gesperrten Zeilen. Jede Zeile gibt die angegebene Kampfkraft.</p>
+<div class="gap"></div>
+<h2>Chance auf Rangaufstieg (pro Wurf)</h2>
+<p><span class="c" style="--c:#9aa0a6">Niedrig</span> &gt; <span class="c" style="--c:#3d8bfd">Mittel</span>  8 % · nach spätestens 30 Würfen garantiert</p>
+<p><span class="c" style="--c:#3d8bfd">Mittel</span> &gt; <span class="c" style="--c:#a54ee0">Hoch</span>  3 % · nach spätestens 90 Würfen garantiert</p>
+<p><span class="c" style="--c:#a54ee0">Hoch</span> &gt; <span class="c" style="--c:#f5a623">Höchst</span>  0.8 % · nach spätestens 300 Würfen garantiert</p>
+<div class="gap"></div>
+<p><b>Anzahl Würfel</b>  ohne Sperre: 1 · 1 Zeile gesperrt: 2 · 2 Zeilen gesperrt: 4</p>
+<div class="gap"></div>
+<h2>Wie stark eine Zeile ausfällt</h2>
+<p><span class="c" style="--c:#9aa0a6">Niedrig</span>  +1,000~2,000 100.0%</p>
+<p><span class="c" style="--c:#3d8bfd">Mittel</span>  +1,000~2,000 63.0% · +2,000~3,000 37.0%</p>
+<p><span class="c" style="--c:#a54ee0">Hoch</span>  +1,000~2,000 48.1% · +2,000~3,000 28.2% · +3,000~4,000 23.7%</p>
+<p><span class="c" style="--c:#f5a623">Höchst</span>  +1,000~2,000 39.7% · +2,000~3,000 23.3% · +3,000~4,000 19.6% · +4,000~5,000 17.5%</p>
+<div class="gap"></div>
+<h2>Arten von Zeilen (pro Zeile)</h2>
+<p>ANG  10%  (Erhöht die ANG)</p>
+<p>LP  10%  (Erhöht die LP)</p>
+<p>ANG und LP  10%  (Erhöht ANG und LP)</p>
+<p>Bossschaden  9%  (Effekt ×1.5 gegen Bosse)</p>
+<p>Schaden an Monstern mit Merkmal  9%  (Effekt ×1.5 gegen Monster mit Merkmal)</p>
+<p>Fähigkeitsschaden  9%  (Stärkere Fähigkeiten)</p>
+<p>Krit-Schaden  9%  (Stärkere Krits)</p>
+<p>Basisangriff-Schaden  8%  (Stärkere Basisangriffe)</p>
+<p>Schaden bei Elementvorteil  8%  (Stärker bei Elementvorteil)</p>
+<p>Heilung und Schilde  6%  (Mehr Heilung, stärkere Schilde)</p>
+<p>Erlittener Schaden −  8%  (Senkt erlittenen Schaden)</p>
+<p>Schaden in der Arena  4%  (Effekt ×2.5 in der Arena)</p>
+<div class="gap"></div>
+<p><b>Gruppenbuff-Zeilen</b>  Ab Hoch kommt pro Zeile mit 4 % eine davon statt der obigen (sechs Arten, gleiche Chance · Kampfkraft +500–2,500). Gleiche Buffs wirken nur einmal; in der Arena steigt nur die Kampfkraft</p>
+<p>Falkenauge  0.67 %  (für alle drei: Krit-Chance +10 %)</p>
+<p>Windschuhe  0.67 %  (für alle drei: Angriffstempo +10 %)</p>
+<p>Herz des Riesen  0.67 %  (für alle drei: Max. LP +20 %)</p>
+<p>Stahlhaut  0.67 %  (für alle drei: Erlittener Schaden −10 %)</p>
+<p>Weisheit der Sterne  0.67 %  (für alle drei: Fähigkeitsschaden +15 %)</p>
+<p>Schnelle Sanduhr  0.67 %  (für alle drei: Abklingzeit −10 %)</p>
+<div class="gap"></div>
+<h2>Gold-Kobold</h2>
+<p>Erscheint alle 5–15 Min., solange du bei offenem Spiel jagst (im Schnitt 10 Min. · mit Tempo-Boost schneller) · bis zu 10 pro Tag</p>
+<p>Nicht auf Boss- oder verstärkten Etagen, im Endlosen Turm, in Tempeln oder bei Offline-Belohnungen</p>
+<p>Gleiche LP wie die Monster der Etage, greift nicht an und läuft nicht weg</p>
+<div class="gap"></div>
+<p>Belohnungen beim Fangen</p>
+<p class="li">· Gold 100% (so viel wie 5 Bosse)</p>
+<p class="li">· Jedes Material wird einzeln ausgelost: Verstärkungsstein 60% · Elementstein 50% · Veredelungsstein 40% · Essenz 40% · Wachstumsfrucht 30% · Uralte Scherbe 30% · Kristall 30%</p>
+<p>  (Menge = was du in 20 Min. Jagd auf der Etage bekommst)</p>
+<p class="li">· 50 Edelsteine 5%</p>
+<p class="li">· 1× Ausrüstung 3% (<span class="c" style="--c:#ffb51e">Legendär 5%</span>  <span class="c" style="--c:#a463ff">Episch 25%</span>  <span class="c" style="--c:#4f95ff">Selten 70%</span>)</p>
+<div class="gap"></div>
+<h2>Tank beschwören-Chancen</h2>
 <p><b>Chancen nach Rang</b>  (Basis / tatsächlicher Schnitt inkl. Garantie)</p>
 <p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>   45%   /   44.77%</p>
 <p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>   30%   /   29.85%</p>
@@ -103,40 +155,95 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p>  <span class="c" style="--c:#a463ff">Episch</span>   8%   /   7.96%</p>
 <p>  <span class="c" style="--c:#ffb51e">Legendär</span>   2%   /   2.5%</p>
 <div class="gap"></div>
-<p><b>Garantie</b>  Kommt in 79 Beschwörungen nichts ab Legendär, ist die 80. garantiert Legendär. Bei Legendär oder höher beginnt die Zählung wieder bei 0</p>
+<p><b>Garantie</b>  Kommt in 79 Beschwörungen nichts ab Legendär, ist die 80. garantiert Legendär. Bei Legendär oder höher beginnt die Zählung wieder bei 0.</p>
+<p>Der Garantiezähler gilt gemeinsam für die Beschwörungen Tank · DPS · Support.</p>
 <p><b>Meilen</b>  1 pro Zug, 300 Meilen für Auswahlticket legendärer Charakter</p>
 <p><b>Gleich innerhalb desselben Rangs</b> · Vorhandene Charaktere erhalten Durchbruch +1</p>
 <div class="gap"></div>
 <p><b>Einzelchancen</b> (Basis)</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Luke   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Mina   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Toto   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Silvie   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Lulu   9%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Elin   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Kaya   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Bau   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Bella   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Marin   6%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Ivy   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Ignis   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Dodam   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Arte   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Naya   3%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Sylphia   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Kaen   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Roka   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Serena   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Sirin   1.6%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Ciel   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Ifria   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Terra   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Argen   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Nox   0.4%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Luke (Wächter)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Bau (Wächter)   15%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Bori (Paladin)   15%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Ignis (Berserker)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Duri (Axtkrieger)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Hoya (Faustkämpfer)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Kaen (Berserker)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Moru (Axtkrieger)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Floren (Paladin)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Eunbi (Faustkämpfer)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Argen (Wächter)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Frida (Berserker)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Granit (Axtkrieger)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Aldric (Paladin)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Mir (Faustkämpfer)   0.4%</p>
 <div class="gap"></div>
 <p><span class="s">Die Chancen werden gerundet angezeigt. Ergebnisse werden auf dem Server entschieden.</span></p>
 <div class="gap"></div>
-<h2>Ausrüstung-Beschwörungschancen</h2>
+<h2>DPS beschwören-Chancen</h2>
+<p><b>Chancen nach Rang</b>  (Basis / tatsächlicher Schnitt inkl. Garantie)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>Garantie</b>  Kommt in 79 Beschwörungen nichts ab Legendär, ist die 80. garantiert Legendär. Bei Legendär oder höher beginnt die Zählung wieder bei 0.</p>
+<p>Der Garantiezähler gilt gemeinsam für die Beschwörungen Tank · DPS · Support.</p>
+<p><b>Meilen</b>  1 pro Zug, 300 Meilen für Auswahlticket legendärer Charakter</p>
+<p><b>Gleich innerhalb desselben Rangs</b> · Vorhandene Charaktere erhalten Durchbruch +1</p>
+<div class="gap"></div>
+<p><b>Einzelchancen</b> (Basis)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Toto (Jäger)   22.5%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Mina (Magier)   22.5%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Kaya (Assassine)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Elin (Scharfschütze)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Marin (Magier)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Naya (Assassine)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Arte (Scharfschütze)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Ivy (Schamane)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Roka (Jäger)   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Sirin (Schamane)   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Nox (Assassine)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Haesol (Jäger)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Ciel (Scharfschütze)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Ifria (Magier)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Sahara (Schamane)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">Die Chancen werden gerundet angezeigt. Ergebnisse werden auf dem Server entschieden.</span></p>
+<div class="gap"></div>
+<h2>Support beschwören-Chancen</h2>
+<p><b>Chancen nach Rang</b>  (Basis / tatsächlicher Schnitt inkl. Garantie)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>Garantie</b>  Kommt in 79 Beschwörungen nichts ab Legendär, ist die 80. garantiert Legendär. Bei Legendär oder höher beginnt die Zählung wieder bei 0.</p>
+<p>Der Garantiezähler gilt gemeinsam für die Beschwörungen Tank · DPS · Support.</p>
+<p><b>Meilen</b>  1 pro Zug, 300 Meilen für Auswahlticket legendärer Charakter</p>
+<p><b>Gleich innerhalb desselben Rangs</b> · Vorhandene Charaktere erhalten Durchbruch +1</p>
+<div class="gap"></div>
+<p><b>Einzelchancen</b> (Basis)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Lulu (Heiler)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Bella (Priester)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Melo (Barde)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Bogle (Alchemist)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Dodam (Heiler)   7.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Daisy (Fee)   7.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Sylphia (Priester)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Canta (Barde)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Sage (Alchemist)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Chorong (Fee)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Terra (Priester)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Finia (Heiler)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Siren (Barde)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Elixia (Alchemist)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Titania (Fee)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">Die Chancen werden gerundet angezeigt. Ergebnisse werden auf dem Server entschieden.</span></p>
+<div class="gap"></div>
+<h2>Tank-Waffe beschwören-Chancen</h2>
 <p><b>Chancen nach Rang</b>  (Basis / tatsächlicher Schnitt inkl. Garantie)</p>
 <p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>   40%   /   39.92%</p>
 <p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>   31.3%   /   31.24%</p>
@@ -147,143 +254,464 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p>  <span class="c" style="--c:#22d3b0">Transzendent</span>   0.25%   /   0.25%</p>
 <p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>   0.05%   /   0.05%</p>
 <div class="gap"></div>
-<p><b>Garantie</b>  Kommt in 79 Beschwörungen nichts ab Legendär, ist die 80. garantiert Legendär. Bei Legendär oder höher beginnt die Zählung wieder bei 0</p>
+<p><b>Garantie</b>  Kommt in 79 Beschwörungen nichts ab Legendär, ist die 80. garantiert Legendär. Bei Legendär oder höher beginnt die Zählung wieder bei 0.</p>
+<p>Der Garantiezähler läuft für Waffen · Rüstung · Accessoires getrennt, für Tank · DPS · Support gemeinsam.</p>
 <p><b>Meilen</b>  1 pro Zug, 1000 Meilen für Auswahlticket unsterbliche Ausrüstung</p>
-<p><b>Platz</b>  Waffe 40% · Rüstung 30% · Accessoire 30%  · Arten innerhalb des Platzes gleich</p>
+<h2>Innerhalb eines Rangs haben alle die gleiche Chance</h2>
 <div class="gap"></div>
 <p><b>Einzelchancen</b> (Basis)</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Schwert (Gewöhnlich)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Zweihänder (Gewöhnlich)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Dolch (Gewöhnlich)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Shuriken (Gewöhnlich)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Bogen (Gewöhnlich)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Armbrust (Gewöhnlich)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Stab (Gewöhnlich)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Zauberstab (Gewöhnlich)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Kugel (Gewöhnlich)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Heiliges Buch (Gewöhnlich)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Robe (Gewöhnlich)   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Stoffrüstung (Gewöhnlich)   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Kettenhemd (Gewöhnlich)   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Ring (Gewöhnlich)   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Halskette (Gewöhnlich)   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Armband (Gewöhnlich)   4%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Schwert (Ungewöhnlich)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Zweihänder (Ungewöhnlich)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Dolch (Ungewöhnlich)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Shuriken (Ungewöhnlich)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Bogen (Ungewöhnlich)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Armbrust (Ungewöhnlich)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Stab (Ungewöhnlich)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Zauberstab (Ungewöhnlich)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Kugel (Ungewöhnlich)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Heiliges Buch (Ungewöhnlich)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Robe (Ungewöhnlich)   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Stoffrüstung (Ungewöhnlich)   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Kettenhemd (Ungewöhnlich)   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Ring (Ungewöhnlich)   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Halskette (Ungewöhnlich)   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Armband (Ungewöhnlich)   3.13%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Schwert (Selten)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Zweihänder (Selten)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Dolch (Selten)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Shuriken (Selten)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Bogen (Selten)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Armbrust (Selten)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Stab (Selten)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Zauberstab (Selten)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Kugel (Selten)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Heiliges Buch (Selten)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Robe (Selten)   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Stoffrüstung (Selten)   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Kettenhemd (Selten)   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Ring (Selten)   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Halskette (Selten)   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Armband (Selten)   1.7%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Schwert (Episch)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Zweihänder (Episch)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Dolch (Episch)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Shuriken (Episch)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Bogen (Episch)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Armbrust (Episch)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Stab (Episch)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Zauberstab (Episch)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Kugel (Episch)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Heiliges Buch (Episch)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Robe (Episch)   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Stoffrüstung (Episch)   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Kettenhemd (Episch)   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Ring (Episch)   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Halskette (Episch)   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Episch</span>  Armband (Episch)   0.8%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Schwert (Legendär)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Zweihänder (Legendär)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Dolch (Legendär)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Shuriken (Legendär)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Bogen (Legendär)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Armbrust (Legendär)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Stab (Legendär)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Zauberstab (Legendär)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Kugel (Legendär)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Heiliges Buch (Legendär)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Robe (Legendär)   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Stoffrüstung (Legendär)   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Kettenhemd (Legendär)   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Ring (Legendär)   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Halskette (Legendär)   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Armband (Legendär)   0.25%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Schwert (Mythisch)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Zweihänder (Mythisch)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Dolch (Mythisch)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Shuriken (Mythisch)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Bogen (Mythisch)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Armbrust (Mythisch)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Stab (Mythisch)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Zauberstab (Mythisch)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Kugel (Mythisch)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Heiliges Buch (Mythisch)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Robe (Mythisch)   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Stoffrüstung (Mythisch)   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Kettenhemd (Mythisch)   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Ring (Mythisch)   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Halskette (Mythisch)   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Armband (Mythisch)   0.09%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Schwert (Transzendent)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Zweihänder (Transzendent)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Dolch (Transzendent)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Shuriken (Transzendent)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Bogen (Transzendent)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Armbrust (Transzendent)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Stab (Transzendent)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Zauberstab (Transzendent)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Kugel (Transzendent)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Heiliges Buch (Transzendent)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Robe (Transzendent)   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Stoffrüstung (Transzendent)   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Kettenhemd (Transzendent)   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Ring (Transzendent)   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Halskette (Transzendent)   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Armband (Transzendent)   0.025%</p>
-<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Schwert (Unsterblich)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Zweihänder (Unsterblich)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Dolch (Unsterblich)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Shuriken (Unsterblich)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Bogen (Unsterblich)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Armbrust (Unsterblich)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Stab (Unsterblich)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Zauberstab (Unsterblich)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Kugel (Unsterblich)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Heiliges Buch (Unsterblich)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Robe (Unsterblich)   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Stoffrüstung (Unsterblich)   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Kettenhemd (Unsterblich)   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Ring (Unsterblich)   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Halskette (Unsterblich)   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Armband (Unsterblich)   0.005%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Schwert   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Zweihänder   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Axt   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Schild   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Kampfhandschuhe   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Schwert   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Zweihänder   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Axt   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Schild   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Kampfhandschuhe   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Schwert   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Zweihänder   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Axt   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Schild   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Kampfhandschuhe   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Schwert   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Zweihänder   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Axt   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Schild   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Kampfhandschuhe   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Schwert   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Zweihänder   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Axt   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Schild   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Kampfhandschuhe   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Schwert   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Zweihänder   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Axt   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Schild   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Kampfhandschuhe   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Schwert   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Zweihänder   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Axt   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Schild   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Kampfhandschuhe   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Schwert   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Zweihänder   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Axt   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Schild   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Kampfhandschuhe   0.01%</p>
 <div class="gap"></div>
 <p><span class="s">Die Chancen werden gerundet angezeigt. Ergebnisse werden auf dem Server entschieden.</span></p>
 <div class="gap"></div>
-<h2>Relikte-Beschwörungschancen</h2>
+<h2>Tank-Rüstung beschwören-Chancen</h2>
+<p><b>Chancen nach Rang</b>  (Basis / tatsächlicher Schnitt inkl. Garantie)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Garantie</b>  Kommt in 79 Beschwörungen nichts ab Legendär, ist die 80. garantiert Legendär. Bei Legendär oder höher beginnt die Zählung wieder bei 0.</p>
+<p>Der Garantiezähler läuft für Waffen · Rüstung · Accessoires getrennt, für Tank · DPS · Support gemeinsam.</p>
+<p><b>Meilen</b>  1 pro Zug, 1000 Meilen für Auswahlticket unsterbliche Ausrüstung</p>
+<h2>Innerhalb eines Rangs haben alle die gleiche Chance</h2>
+<div class="gap"></div>
+<p><b>Einzelchancen</b> (Basis)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Plattenrüstung   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Fellrüstung   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Zwergenpanzer   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Paladinrüstung   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Kampfkimono   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Plattenrüstung   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Fellrüstung   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Zwergenpanzer   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Paladinrüstung   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Kampfkimono   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Plattenrüstung   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Fellrüstung   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Zwergenpanzer   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Paladinrüstung   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Kampfkimono   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Plattenrüstung   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Fellrüstung   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Zwergenpanzer   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Paladinrüstung   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Kampfkimono   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Plattenrüstung   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Fellrüstung   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Zwergenpanzer   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Paladinrüstung   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Kampfkimono   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Plattenrüstung   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Fellrüstung   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Zwergenpanzer   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Paladinrüstung   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Kampfkimono   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Plattenrüstung   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Fellrüstung   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Zwergenpanzer   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Paladinrüstung   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Kampfkimono   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Plattenrüstung   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Fellrüstung   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Zwergenpanzer   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Paladinrüstung   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Kampfkimono   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Die Chancen werden gerundet angezeigt. Ergebnisse werden auf dem Server entschieden.</span></p>
+<div class="gap"></div>
+<h2>Tank-Accessoire beschwören-Chancen</h2>
+<p><b>Chancen nach Rang</b>  (Basis / tatsächlicher Schnitt inkl. Garantie)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Garantie</b>  Kommt in 99 Beschwörungen nichts ab Legendär, ist die 100. garantiert Legendär. Bei Legendär oder höher beginnt die Zählung wieder bei 0.</p>
+<p>Der Garantiezähler läuft für Waffen · Rüstung · Accessoires getrennt, für Tank · DPS · Support gemeinsam.</p>
+<p><b>Meilen</b>  1 pro Zug, 1000 Meilen für Auswahlticket unsterbliche Ausrüstung</p>
+<h2>Innerhalb eines Rangs haben alle die gleiche Chance</h2>
+<div class="gap"></div>
+<p><b>Einzelchancen</b> (Basis)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Armband   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Gürtel   20%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Armband   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Gürtel   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Armband   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Gürtel   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Armband   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Gürtel   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Armband   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Gürtel   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Armband   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Gürtel   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Armband   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Gürtel   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Armband   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Gürtel   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">Die Chancen werden gerundet angezeigt. Ergebnisse werden auf dem Server entschieden.</span></p>
+<div class="gap"></div>
+<h2>DPS-Waffe beschwören-Chancen</h2>
+<p><b>Chancen nach Rang</b>  (Basis / tatsächlicher Schnitt inkl. Garantie)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Garantie</b>  Kommt in 79 Beschwörungen nichts ab Legendär, ist die 80. garantiert Legendär. Bei Legendär oder höher beginnt die Zählung wieder bei 0.</p>
+<p>Der Garantiezähler läuft für Waffen · Rüstung · Accessoires getrennt, für Tank · DPS · Support gemeinsam.</p>
+<p><b>Meilen</b>  1 pro Zug, 1000 Meilen für Auswahlticket unsterbliche Ausrüstung</p>
+<h2>Innerhalb eines Rangs haben alle die gleiche Chance</h2>
+<div class="gap"></div>
+<p><b>Einzelchancen</b> (Basis)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Dolch   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Armbrust   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Bogen   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Stab   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Zauberstab   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Dolch   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Armbrust   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Bogen   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Stab   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Zauberstab   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Dolch   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Armbrust   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Bogen   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Stab   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Zauberstab   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Dolch   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Armbrust   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Bogen   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Stab   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Zauberstab   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Dolch   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Armbrust   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Bogen   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Stab   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Zauberstab   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Dolch   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Armbrust   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Bogen   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Stab   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Zauberstab   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Dolch   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Armbrust   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Bogen   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Stab   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Zauberstab   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Dolch   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Armbrust   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Bogen   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Stab   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Zauberstab   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Die Chancen werden gerundet angezeigt. Ergebnisse werden auf dem Server entschieden.</span></p>
+<div class="gap"></div>
+<h2>DPS-Rüstung beschwören-Chancen</h2>
+<p><b>Chancen nach Rang</b>  (Basis / tatsächlicher Schnitt inkl. Garantie)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Garantie</b>  Kommt in 79 Beschwörungen nichts ab Legendär, ist die 80. garantiert Legendär. Bei Legendär oder höher beginnt die Zählung wieder bei 0.</p>
+<p>Der Garantiezähler läuft für Waffen · Rüstung · Accessoires getrennt, für Tank · DPS · Support gemeinsam.</p>
+<p><b>Meilen</b>  1 pro Zug, 1000 Meilen für Auswahlticket unsterbliche Ausrüstung</p>
+<h2>Innerhalb eines Rangs haben alle die gleiche Chance</h2>
+<div class="gap"></div>
+<p><b>Einzelchancen</b> (Basis)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Schattengewand   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Jagdmantel   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Windgewand   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Sternenrobe   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Schamanenrobe   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Schattengewand   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Jagdmantel   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Windgewand   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Sternenrobe   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Schamanenrobe   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Schattengewand   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Jagdmantel   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Windgewand   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Sternenrobe   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Schamanenrobe   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Schattengewand   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Jagdmantel   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Windgewand   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Sternenrobe   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Schamanenrobe   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Schattengewand   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Jagdmantel   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Windgewand   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Sternenrobe   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Schamanenrobe   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Schattengewand   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Jagdmantel   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Windgewand   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Sternenrobe   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Schamanenrobe   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Schattengewand   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Jagdmantel   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Windgewand   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Sternenrobe   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Schamanenrobe   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Schattengewand   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Jagdmantel   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Windgewand   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Sternenrobe   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Schamanenrobe   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Die Chancen werden gerundet angezeigt. Ergebnisse werden auf dem Server entschieden.</span></p>
+<div class="gap"></div>
+<h2>DPS-Accessoire beschwören-Chancen</h2>
+<p><b>Chancen nach Rang</b>  (Basis / tatsächlicher Schnitt inkl. Garantie)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Garantie</b>  Kommt in 99 Beschwörungen nichts ab Legendär, ist die 100. garantiert Legendär. Bei Legendär oder höher beginnt die Zählung wieder bei 0.</p>
+<p>Der Garantiezähler läuft für Waffen · Rüstung · Accessoires getrennt, für Tank · DPS · Support gemeinsam.</p>
+<p><b>Meilen</b>  1 pro Zug, 1000 Meilen für Auswahlticket unsterbliche Ausrüstung</p>
+<h2>Innerhalb eines Rangs haben alle die gleiche Chance</h2>
+<div class="gap"></div>
+<p><b>Einzelchancen</b> (Basis)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Ring   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Halskette   20%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Ring   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Halskette   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Ring   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Halskette   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Ring   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Halskette   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Ring   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Halskette   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Ring   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Halskette   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Ring   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Halskette   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Ring   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Halskette   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">Die Chancen werden gerundet angezeigt. Ergebnisse werden auf dem Server entschieden.</span></p>
+<div class="gap"></div>
+<h2>Support-Waffe beschwören-Chancen</h2>
+<p><b>Chancen nach Rang</b>  (Basis / tatsächlicher Schnitt inkl. Garantie)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Garantie</b>  Kommt in 79 Beschwörungen nichts ab Legendär, ist die 80. garantiert Legendär. Bei Legendär oder höher beginnt die Zählung wieder bei 0.</p>
+<p>Der Garantiezähler läuft für Waffen · Rüstung · Accessoires getrennt, für Tank · DPS · Support gemeinsam.</p>
+<p><b>Meilen</b>  1 pro Zug, 1000 Meilen für Auswahlticket unsterbliche Ausrüstung</p>
+<h2>Innerhalb eines Rangs haben alle die gleiche Chance</h2>
+<div class="gap"></div>
+<p><b>Einzelchancen</b> (Basis)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Heiliges Buch   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Kugel   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Harfe   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Trank   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Blume   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Heiliges Buch   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Kugel   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Harfe   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Trank   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Blume   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Heiliges Buch   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Kugel   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Harfe   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Trank   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Blume   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Heiliges Buch   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Kugel   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Harfe   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Trank   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Blume   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Heiliges Buch   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Kugel   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Harfe   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Trank   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Blume   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Heiliges Buch   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Kugel   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Harfe   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Trank   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Blume   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Heiliges Buch   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Kugel   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Harfe   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Trank   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Blume   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Heiliges Buch   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Kugel   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Harfe   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Trank   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Blume   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Die Chancen werden gerundet angezeigt. Ergebnisse werden auf dem Server entschieden.</span></p>
+<div class="gap"></div>
+<h2>Support-Rüstung beschwören-Chancen</h2>
+<p><b>Chancen nach Rang</b>  (Basis / tatsächlicher Schnitt inkl. Garantie)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Garantie</b>  Kommt in 79 Beschwörungen nichts ab Legendär, ist die 80. garantiert Legendär. Bei Legendär oder höher beginnt die Zählung wieder bei 0.</p>
+<p>Der Garantiezähler läuft für Waffen · Rüstung · Accessoires getrennt, für Tank · DPS · Support gemeinsam.</p>
+<p><b>Meilen</b>  1 pro Zug, 1000 Meilen für Auswahlticket unsterbliche Ausrüstung</p>
+<h2>Innerhalb eines Rangs haben alle die gleiche Chance</h2>
+<div class="gap"></div>
+<p><b>Einzelchancen</b> (Basis)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Priestergewand   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Heilerrobe   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Frack   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Laborkittel   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Blütenkleid   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Priestergewand   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Heilerrobe   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Frack   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Laborkittel   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Blütenkleid   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Priestergewand   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Heilerrobe   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Frack   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Laborkittel   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Blütenkleid   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Priestergewand   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Heilerrobe   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Frack   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Laborkittel   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Blütenkleid   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Priestergewand   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Heilerrobe   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Frack   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Laborkittel   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Blütenkleid   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Priestergewand   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Heilerrobe   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Frack   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Laborkittel   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Blütenkleid   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Priestergewand   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Heilerrobe   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Frack   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Laborkittel   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Blütenkleid   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Priestergewand   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Heilerrobe   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Frack   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Laborkittel   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Blütenkleid   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Die Chancen werden gerundet angezeigt. Ergebnisse werden auf dem Server entschieden.</span></p>
+<div class="gap"></div>
+<h2>Support-Accessoire beschwören-Chancen</h2>
+<p><b>Chancen nach Rang</b>  (Basis / tatsächlicher Schnitt inkl. Garantie)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Garantie</b>  Kommt in 99 Beschwörungen nichts ab Legendär, ist die 100. garantiert Legendär. Bei Legendär oder höher beginnt die Zählung wieder bei 0.</p>
+<p>Der Garantiezähler läuft für Waffen · Rüstung · Accessoires getrennt, für Tank · DPS · Support gemeinsam.</p>
+<p><b>Meilen</b>  1 pro Zug, 1000 Meilen für Auswahlticket unsterbliche Ausrüstung</p>
+<h2>Innerhalb eines Rangs haben alle die gleiche Chance</h2>
+<div class="gap"></div>
+<p><b>Einzelchancen</b> (Basis)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Ohrring   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>  Brosche   20%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Ohrring   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">Ungewöhnlich</span>  Brosche   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Ohrring   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Selten</span>  Brosche   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Ohrring   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Episch</span>  Brosche   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Ohrring   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendär</span>  Brosche   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Ohrring   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythisch</span>  Brosche   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Ohrring   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transzendent</span>  Brosche   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Ohrring   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">Unsterblich</span>  Brosche   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">Die Chancen werden gerundet angezeigt. Ergebnisse werden auf dem Server entschieden.</span></p>
+<div class="gap"></div>
+<h2>Relikte beschwören-Chancen</h2>
 <p><b>Chancen nach Rang</b>  (Basis / übrig / aktuell / pro Stück jetzt)</p>
 <p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>   50%  /  24  /  50%  /  2.08%</p>
 <p>  <span class="c" style="--c:#4f95ff">Selten</span>   30%  /  20  /  30%  /  1.5%</p>
@@ -394,7 +822,7 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <p><span class="s">Die Chancen werden gerundet angezeigt. Ergebnisse werden auf dem Server entschieden.</span></p>
 <div class="gap"></div>
-<h2>Begleiter-Beschwörungschancen</h2>
+<h2>Begleiter beschwören-Chancen</h2>
 <p><b>Chancen nach Rang</b>  (Basis / übrig / aktuell / pro Stück jetzt)</p>
 <p>  <span class="c" style="--c:#a9a3b8">Gewöhnlich</span>   50%  /  30  /  50%  /  1.67%</p>
 <p>  <span class="c" style="--c:#4f95ff">Selten</span>   30%  /  24  /  30%  /  1.25%</p>
@@ -505,6 +933,6 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <p><span class="s">Die Chancen werden gerundet angezeigt. Ergebnisse werden auf dem Server entschieden.</span></p>
 </main>
-<footer>Mongle Tower · Aktualisiert 2026-12-14</footer>
+<footer>Mongle Tower · Aktualisiert 2026-12-29</footer>
 </body>
 </html>

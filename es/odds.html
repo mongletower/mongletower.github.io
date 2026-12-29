@@ -4,8 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Probabilidades · Mongle Tower</title>
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" hreflang="ko" href="../ko/odds.html">
 <link rel="alternate" hreflang="en" href="../en/odds.html">
 <link rel="alternate" hreflang="ja" href="../ja/odds.html">
@@ -18,6 +16,8 @@
 <link rel="alternate" hreflang="pt-BR" href="../pt/odds.html">
 <link rel="alternate" hreflang="de" href="../de/odds.html">
 <link rel="alternate" hreflang="fr" href="../fr/odds.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 :root{--bg:#fbf7ff;--card:#fff;--ink:#3a2a4a;--sub:#7d6c8e;--pink:#e0559a;--line:#eadff3}
 *{box-sizing:border-box}
@@ -36,7 +36,6 @@ main{max-width:880px;margin:16px auto;padding:22px 24px;background:var(--card);b
 h1{font-size:24px;line-height:1.35;margin:0 0 8px;color:var(--pink)}
 h2{font-size:18px;margin:14px 0 4px}
 p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
-html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 p.li{padding-left:1.1em;text-indent:-1.1em}
 .gap{height:10px}
 .c{color:var(--c);color:color-mix(in srgb,var(--c) 70%,#2a1240)}
@@ -45,6 +44,7 @@ p.li{padding-left:1.1em;text-indent:-1.1em}
 a{color:#7a3fbf}
 footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-size:13px}
 @media (max-width:520px){main{margin:10px 8px;padding:16px}h1{font-size:21px}}
+html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 </style>
 </head>
 <body>
@@ -61,7 +61,7 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <h2>Invocación de equipo</h2>
 <p><span class="c" style="--c:#ffc94d">Inmortal 0.05%</span>  <span class="c" style="--c:#22d3b0">Trascendente 0.25%</span>  <span class="c" style="--c:#ff4058">Mítico 0.9%</span>  <span class="c" style="--c:#ffb51e">Legendario 2.5%</span>  <span class="c" style="--c:#a463ff">Épico 8%</span>  <span class="c" style="--c:#4f95ff">Raro 17%</span>  <span class="c" style="--c:#62c94a">Poco común 31.3%</span>  <span class="c" style="--c:#a9a3b8">Común 40%</span></p>
-<p>Si no sale Legendario o superior, la tirada 80 es Legendaria</p>
+<p>Si no sale Legendario o superior, está garantizado en la tirada 80 (arma · armadura) o 100 (accesorio)</p>
 <div class="gap"></div>
 <h2>Invocación de personajes</h2>
 <p><span class="c" style="--c:#ffb51e">Legendario 2%</span>  <span class="c" style="--c:#a463ff">Épico 8%</span>  <span class="c" style="--c:#4f95ff">Raro 15%</span>  <span class="c" style="--c:#62c94a">Poco común 30%</span>  <span class="c" style="--c:#a9a3b8">Común 45%</span></p>
@@ -82,20 +82,72 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p><span class="c" style="--c:#ffc94d">Inmortal 0.05%</span>  <span class="c" style="--c:#22d3b0">Trascendente 0.25%</span>  <span class="c" style="--c:#ff4058">Mítico 0.9%</span>  <span class="c" style="--c:#ffb51e">Legendario 2.5%</span>  <span class="c" style="--c:#a463ff">Épico 8%</span>  <span class="c" style="--c:#4f95ff">Raro 17%</span>  <span class="c" style="--c:#62c94a">Poco común 31.3%</span>  <span class="c" style="--c:#a9a3b8">Común 40%</span></p>
 <div class="gap"></div>
 <h2>Fusión de equipo</h2>
-<p>Junta equipo del mismo grado para crear 1 pieza de un grado más (tipo aleatorio).</p>
-<p>Si falla, recuperas la mitad del equipo (redondeando hacia abajo) y sube la siguiente probabilidad de éxito de ese grado.</p>
+<p>Junta equipo del mismo grado y parte para crear 1 del grado siguiente.</p>
+<p>El tipo que sale es uno de los que pusiste. Si 3 de 5 son del mismo tipo, ese tipo tiene un 60% de probabilidad.</p>
+<p>Si falla, recuperas la mitad (redondeando hacia abajo), empezando por el tipo que más pusiste, y sube la próxima probabilidad de éxito. Arma · armadura · accesorio se cuentan por separado.</p>
 <div class="gap"></div>
-<p><span class="c" style="--c:#a9a3b8">Común</span> x3 &gt; <span class="c" style="--c:#62c94a">Poco común</span>  Éxito 100% (+10% por fallo, ahora 100%)</p>
-<p><span class="c" style="--c:#62c94a">Poco común</span> x3 &gt; <span class="c" style="--c:#4f95ff">Raro</span>  Éxito 70% (+10% por fallo, ahora 70%)</p>
-<p><span class="c" style="--c:#4f95ff">Raro</span> x4 &gt; <span class="c" style="--c:#a463ff">Épico</span>  Éxito 50% (+10% por fallo, ahora 50%) · Esencia 8 · Cristal 0</p>
-<p><span class="c" style="--c:#a463ff">Épico</span> x5 &gt; <span class="c" style="--c:#ffb51e">Legendario</span>  Éxito 30% (+10% por fallo, ahora 30%) · Esencia 23 · Cristal 38</p>
-<p><span class="c" style="--c:#ffb51e">Legendario</span> x5 &gt; <span class="c" style="--c:#ff4058">Mítico</span>  Éxito 30% (+10% por fallo, ahora 30%) · Esencia 38 · Cristal 150</p>
-<p><span class="c" style="--c:#ff4058">Mítico</span> x5 &gt; <span class="c" style="--c:#22d3b0">Trascendente</span>  Éxito 25% (+10% por fallo, ahora 25%) · Esencia 113 · Cristal 450</p>
-<p><span class="c" style="--c:#22d3b0">Trascendente</span> x5 &gt; <span class="c" style="--c:#ffc94d">Inmortal</span>  Éxito 20% (+10% por fallo, ahora 20%) · Esencia 300 · Cristal 1.13K</p>
+<p><span class="c" style="--c:#a9a3b8">Común</span> x3 &gt; <span class="c" style="--c:#62c94a">Poco común</span>  Éxito 100%</p>
+<p><span class="c" style="--c:#62c94a">Poco común</span> x3 &gt; <span class="c" style="--c:#4f95ff">Raro</span>  Éxito 70% (+30% por cada fallo)</p>
+<p><span class="c" style="--c:#4f95ff">Raro</span> x4 &gt; <span class="c" style="--c:#a463ff">Épico</span>  Éxito 50% (+30% por cada fallo) · Esencia 8 · Cristal 0</p>
+<p><span class="c" style="--c:#a463ff">Épico</span> x5 &gt; <span class="c" style="--c:#ffb51e">Legendario</span>  Éxito 30% (+30% por cada fallo) · Esencia 23 · Cristal 38</p>
+<p><span class="c" style="--c:#ffb51e">Legendario</span> x5 &gt; <span class="c" style="--c:#ff4058">Mítico</span>  Éxito 30% (+30% por cada fallo) · Esencia 38 · Cristal 150</p>
+<p><span class="c" style="--c:#ff4058">Mítico</span> x5 &gt; <span class="c" style="--c:#22d3b0">Trascendente</span>  Éxito 25% (+30% por cada fallo) · Esencia 113 · Cristal 450</p>
+<p><span class="c" style="--c:#22d3b0">Trascendente</span> x5 &gt; <span class="c" style="--c:#ffc94d">Inmortal</span>  Éxito 20% (+30% por cada fallo) · Esencia 300 · Cristal 1.13K</p>
 <div class="gap"></div>
-<p>Parte del equipo creado: Arma 40% · Armadura 30% · Accesorio 30%, cada tipo igual de probable dentro de su parte</p>
+<p>Fusionar todo omite el equipo bloqueado o con Cubo, empieza por los tipos más repetidos y fusiona hasta Inmortal. Guarda la Esencia y los Cristales para evolucionar.</p>
 <div class="gap"></div>
-<h2>Probabilidades de Invocar Personajes</h2>
+<h2>Cubo</h2>
+<p>Añade líneas de opción a equipo Épico o superior. Inferior: 1 línea · Medio: 2 líneas · desde Superior: 3 líneas.</p>
+<p>Cada giro cambia las líneas sin bloquear. Cada línea suma al Poder el número indicado.</p>
+<div class="gap"></div>
+<h2>Probabilidad de subir de grado (por giro)</h2>
+<p><span class="c" style="--c:#9aa0a6">Inferior</span> &gt; <span class="c" style="--c:#3d8bfd">Medio</span>  8% · garantizado en 30 giros</p>
+<p><span class="c" style="--c:#3d8bfd">Medio</span> &gt; <span class="c" style="--c:#a54ee0">Superior</span>  3% · garantizado en 90 giros</p>
+<p><span class="c" style="--c:#a54ee0">Superior</span> &gt; <span class="c" style="--c:#f5a623">Supremo</span>  0.8% · garantizado en 300 giros</p>
+<div class="gap"></div>
+<p><b>Cubos por giro</b>  Sin bloquear 1 · 1 línea bloqueada 2 · 2 líneas bloqueadas 4</p>
+<div class="gap"></div>
+<h2>Fuerza de cada línea</h2>
+<p><span class="c" style="--c:#9aa0a6">Inferior</span>  +1,000~2,000 100.0%</p>
+<p><span class="c" style="--c:#3d8bfd">Medio</span>  +1,000~2,000 63.0% · +2,000~3,000 37.0%</p>
+<p><span class="c" style="--c:#a54ee0">Superior</span>  +1,000~2,000 48.1% · +2,000~3,000 28.2% · +3,000~4,000 23.7%</p>
+<p><span class="c" style="--c:#f5a623">Supremo</span>  +1,000~2,000 39.7% · +2,000~3,000 23.3% · +3,000~4,000 19.6% · +4,000~5,000 17.5%</p>
+<div class="gap"></div>
+<h2>Tipos de línea (por línea)</h2>
+<p>ATQ  10%  (Aumenta el ATQ)</p>
+<p>PV  10%  (Aumenta los PV)</p>
+<p>ATQ y PV  10%  (Aumenta el ATQ y los PV)</p>
+<p>Daño a jefes  9%  (Efecto x1.5 contra jefes)</p>
+<p>Daño a monstruos con rasgo  9%  (Efecto x1.5 contra monstruos con rasgo)</p>
+<p>Daño de habilidad  9%  (Habilidades más fuertes)</p>
+<p>Daño crítico  9%  (Críticos más fuertes)</p>
+<p>Daño de ataque básico  8%  (Ataques básicos más fuertes)</p>
+<p>Daño con ventaja elemental  8%  (Más fuerte con ventaja elemental)</p>
+<p>Curación y escudos  6%  (Aumenta la curación y los escudos)</p>
+<p>Reducción de daño recibido  8%  (Recibes menos daño)</p>
+<p>Daño en la Arena  4%  (Efecto x2.5 en la Arena)</p>
+<div class="gap"></div>
+<p><b>Líneas de mejora grupal</b>  Desde Superior, cada línea tiene un 4% de probabilidad de ser una mejora grupal en lugar de una de las anteriores (seis tipos con la misma probabilidad · Poder +500~2,500). La misma mejora solo se aplica una vez y en la Arena solo suma Poder</p>
+<p>Ojo de halcón  0.67%  (los tres: Prob. crítico +10%)</p>
+<p>Botas de viento  0.67%  (los tres: Vel. ATQ +10%)</p>
+<p>Corazón de gigante  0.67%  (los tres: PV máx. +20%)</p>
+<p>Piel de acero  0.67%  (los tres: Daño recibido -10%)</p>
+<p>Sabiduría estelar  0.67%  (los tres: Daño de habilidad +15%)</p>
+<p>Reloj de arena veloz  0.67%  (los tres: Enfriamiento -10%)</p>
+<div class="gap"></div>
+<h2>Duende dorado</h2>
+<p>Aparece una vez cada 5–15 min mientras cazas con el juego abierto (media 10 min · antes con más velocidad) · hasta 10 al día</p>
+<p>No aparece en pisos de jefe o mejorados, en la Torre infinita, los Templos ni en Recompensas sin conexión</p>
+<p>Tiene los mismos PV que los monstruos de ese piso y no ataca ni huye</p>
+<div class="gap"></div>
+<p>Al atraparlo obtienes</p>
+<p class="li">· Oro 100% (lo de 5 jefes)</p>
+<p class="li">· Cada material se sortea por separado: Piedra de mejora 60% · Piedra elemental 50% · Piedra de refinado 40% · Esencia 40% · Fruto de crecimiento 30% · Fragmento antiguo 30% · Cristal 30%</p>
+<p>  (cantidad = lo que ganarías cazando 20 min en ese piso)</p>
+<p class="li">· 50 gemas 5%</p>
+<p class="li">· 1 equipo 3% (<span class="c" style="--c:#ffb51e">Legendario 5%</span>  <span class="c" style="--c:#a463ff">Épico 25%</span>  <span class="c" style="--c:#4f95ff">Raro 70%</span>)</p>
+<div class="gap"></div>
+<h2>Prob. de Invocar Tanque</h2>
 <p><b>Probabilidad por grado</b>  (base / media real con garantía)</p>
 <p>  <span class="c" style="--c:#a9a3b8">Común</span>   45%   /   44.77%</p>
 <p>  <span class="c" style="--c:#62c94a">Poco común</span>   30%   /   29.85%</p>
@@ -103,40 +155,95 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p>  <span class="c" style="--c:#a463ff">Épico</span>   8%   /   7.96%</p>
 <p>  <span class="c" style="--c:#ffb51e">Legendario</span>   2%   /   2.5%</p>
 <div class="gap"></div>
-<p><b>Garantía</b>  Si no sale Legendario o superior en 79 tiradas, la tirada 80 es Legendario garantizado. Al salir Legendario o superior, el conteo vuelve a 0</p>
+<p><b>Garantía</b>  Si no sale Legendario o superior en 79 tiradas, la tirada 80 es Legendario garantizado. Al salir Legendario o superior, el conteo vuelve a 0.</p>
+<p>La garantía se cuenta en conjunto para Tanque · DPS · Apoyo.</p>
 <p><b>Puntos</b>  1 por tirada, 300 puntos para Selector de personaje Legendario</p>
 <p><b>Igual dentro del mismo grado</b> · Los personajes que ya tienes obtienen Ruptura +1</p>
 <div class="gap"></div>
 <p><b>Probabilidad individual</b> (base)</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Luke   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Mina   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Toto   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Silvie   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Lulu   9%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Elin   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Kaya   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Bau   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Bella   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Marin   6%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Ivy   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Ignis   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Dodam   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Arte   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Naya   3%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Sylphia   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Kaen   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Roka   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Serena   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Sirin   1.6%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Ciel   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Ifria   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Terra   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Argen   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Nox   0.4%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Luke (Guardián)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Bau (Guardián)   15%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Bori (Paladín)   15%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Ignis (Berserker)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Duri (Hachero)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Hoya (Luchador)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Kaen (Berserker)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Moru (Hachero)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Floren (Paladín)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Eunbi (Luchador)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Argen (Guardián)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Frida (Berserker)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Granit (Hachero)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Aldric (Paladín)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Mir (Luchador)   0.4%</p>
 <div class="gap"></div>
 <p><span class="s">Las probabilidades se muestran redondeadas. Los resultados se deciden en el servidor.</span></p>
 <div class="gap"></div>
-<h2>Probabilidades de Invocar Equipo</h2>
+<h2>Prob. de Invocar DPS</h2>
+<p><b>Probabilidad por grado</b>  (base / media real con garantía)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>Garantía</b>  Si no sale Legendario o superior en 79 tiradas, la tirada 80 es Legendario garantizado. Al salir Legendario o superior, el conteo vuelve a 0.</p>
+<p>La garantía se cuenta en conjunto para Tanque · DPS · Apoyo.</p>
+<p><b>Puntos</b>  1 por tirada, 300 puntos para Selector de personaje Legendario</p>
+<p><b>Igual dentro del mismo grado</b> · Los personajes que ya tienes obtienen Ruptura +1</p>
+<div class="gap"></div>
+<p><b>Probabilidad individual</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Toto (Cazador)   22.5%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Mina (Mago)   22.5%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Kaya (Asesino)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Elin (Tirador)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Marin (Mago)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Naya (Asesino)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Arte (Tirador)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Ivy (Chamán)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Roka (Cazador)   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Sirin (Chamán)   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Nox (Asesino)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Haesol (Cazador)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Ciel (Tirador)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Ifria (Mago)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Sahara (Chamán)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">Las probabilidades se muestran redondeadas. Los resultados se deciden en el servidor.</span></p>
+<div class="gap"></div>
+<h2>Prob. de Invocar Apoyo</h2>
+<p><b>Probabilidad por grado</b>  (base / media real con garantía)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>Garantía</b>  Si no sale Legendario o superior en 79 tiradas, la tirada 80 es Legendario garantizado. Al salir Legendario o superior, el conteo vuelve a 0.</p>
+<p>La garantía se cuenta en conjunto para Tanque · DPS · Apoyo.</p>
+<p><b>Puntos</b>  1 por tirada, 300 puntos para Selector de personaje Legendario</p>
+<p><b>Igual dentro del mismo grado</b> · Los personajes que ya tienes obtienen Ruptura +1</p>
+<div class="gap"></div>
+<p><b>Probabilidad individual</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Lulu (Sanador)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Bella (Clérigo)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Melo (Bardo)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Bogle (Alquimista)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Dodam (Sanador)   7.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Daisy (Hada)   7.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Sylphia (Clérigo)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Canta (Bardo)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Sage (Alquimista)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Chorong (Hada)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Terra (Clérigo)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Finia (Sanador)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Siren (Bardo)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Elixia (Alquimista)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Titania (Hada)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">Las probabilidades se muestran redondeadas. Los resultados se deciden en el servidor.</span></p>
+<div class="gap"></div>
+<h2>Prob. de Invocar Arma · Tanque</h2>
 <p><b>Probabilidad por grado</b>  (base / media real con garantía)</p>
 <p>  <span class="c" style="--c:#a9a3b8">Común</span>   40%   /   39.92%</p>
 <p>  <span class="c" style="--c:#62c94a">Poco común</span>   31.3%   /   31.24%</p>
@@ -147,143 +254,464 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p>  <span class="c" style="--c:#22d3b0">Trascendente</span>   0.25%   /   0.25%</p>
 <p>  <span class="c" style="--c:#ffc94d">Inmortal</span>   0.05%   /   0.05%</p>
 <div class="gap"></div>
-<p><b>Garantía</b>  Si no sale Legendario o superior en 79 tiradas, la tirada 80 es Legendario garantizado. Al salir Legendario o superior, el conteo vuelve a 0</p>
+<p><b>Garantía</b>  Si no sale Legendario o superior en 79 tiradas, la tirada 80 es Legendario garantizado. Al salir Legendario o superior, el conteo vuelve a 0.</p>
+<p>La garantía se cuenta por separado para arma · armadura · accesorio, y en conjunto para Tanque · DPS · Apoyo.</p>
 <p><b>Puntos</b>  1 por tirada, 1000 puntos para Selector de equipo Inmortal</p>
-<p><b>Parte</b>  Arma 40% · Armadura 30% · Accesorio 30%  · los tipos son iguales dentro de la parte</p>
+<h2>Misma probabilidad dentro del mismo grado</h2>
 <div class="gap"></div>
 <p><b>Probabilidad individual</b> (base)</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Espada (Común)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Mandoble (Común)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Daga (Común)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Shuriken (Común)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Arco (Común)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Ballesta (Común)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Báculo (Común)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Varita (Común)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Orbe (Común)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Libro sagrado (Común)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Túnica (Común)   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Armadura de tela (Común)   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Cota de malla (Común)   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Anillo (Común)   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Collar (Común)   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Brazalete (Común)   4%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Espada (Poco común)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Mandoble (Poco común)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Daga (Poco común)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Shuriken (Poco común)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Arco (Poco común)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Ballesta (Poco común)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Báculo (Poco común)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Varita (Poco común)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Orbe (Poco común)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Libro sagrado (Poco común)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Túnica (Poco común)   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Armadura de tela (Poco común)   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Cota de malla (Poco común)   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Anillo (Poco común)   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Collar (Poco común)   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Brazalete (Poco común)   3.13%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Espada (Raro)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Mandoble (Raro)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Daga (Raro)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Shuriken (Raro)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Arco (Raro)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Ballesta (Raro)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Báculo (Raro)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Varita (Raro)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Orbe (Raro)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Libro sagrado (Raro)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Túnica (Raro)   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Armadura de tela (Raro)   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Cota de malla (Raro)   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Anillo (Raro)   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Collar (Raro)   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Brazalete (Raro)   1.7%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Espada (Épico)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Mandoble (Épico)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Daga (Épico)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Shuriken (Épico)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Arco (Épico)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Ballesta (Épico)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Báculo (Épico)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Varita (Épico)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Orbe (Épico)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Libro sagrado (Épico)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Túnica (Épico)   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Armadura de tela (Épico)   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Cota de malla (Épico)   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Anillo (Épico)   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Collar (Épico)   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Épico</span>  Brazalete (Épico)   0.8%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Espada (Legendario)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Mandoble (Legendario)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Daga (Legendario)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Shuriken (Legendario)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Arco (Legendario)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Ballesta (Legendario)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Báculo (Legendario)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Varita (Legendario)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Orbe (Legendario)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Libro sagrado (Legendario)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Túnica (Legendario)   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Armadura de tela (Legendario)   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Cota de malla (Legendario)   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Anillo (Legendario)   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Collar (Legendario)   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Brazalete (Legendario)   0.25%</p>
-<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Espada (Mítico)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Mandoble (Mítico)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Daga (Mítico)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Shuriken (Mítico)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Arco (Mítico)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Ballesta (Mítico)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Báculo (Mítico)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Varita (Mítico)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Orbe (Mítico)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Libro sagrado (Mítico)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Túnica (Mítico)   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Armadura de tela (Mítico)   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Cota de malla (Mítico)   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Anillo (Mítico)   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Collar (Mítico)   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Brazalete (Mítico)   0.09%</p>
-<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Espada (Trascendente)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Mandoble (Trascendente)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Daga (Trascendente)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Shuriken (Trascendente)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Arco (Trascendente)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Ballesta (Trascendente)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Báculo (Trascendente)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Varita (Trascendente)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Orbe (Trascendente)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Libro sagrado (Trascendente)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Túnica (Trascendente)   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Armadura de tela (Trascendente)   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Cota de malla (Trascendente)   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Anillo (Trascendente)   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Collar (Trascendente)   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Brazalete (Trascendente)   0.025%</p>
-<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Espada (Inmortal)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Mandoble (Inmortal)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Daga (Inmortal)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Shuriken (Inmortal)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Arco (Inmortal)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Ballesta (Inmortal)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Báculo (Inmortal)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Varita (Inmortal)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Orbe (Inmortal)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Libro sagrado (Inmortal)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Túnica (Inmortal)   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Armadura de tela (Inmortal)   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Cota de malla (Inmortal)   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Anillo (Inmortal)   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Collar (Inmortal)   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Brazalete (Inmortal)   0.005%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Espada   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Mandoble   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Hacha   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Escudo   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Guanteletes   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Espada   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Mandoble   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Hacha   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Escudo   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Guanteletes   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Espada   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Mandoble   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Hacha   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Escudo   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Guanteletes   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Espada   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Mandoble   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Hacha   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Escudo   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Guanteletes   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Espada   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Mandoble   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Hacha   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Escudo   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Guanteletes   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Espada   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Mandoble   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Hacha   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Escudo   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Guanteletes   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Espada   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Mandoble   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Hacha   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Escudo   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Guanteletes   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Espada   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Mandoble   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Hacha   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Escudo   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Guanteletes   0.01%</p>
 <div class="gap"></div>
 <p><span class="s">Las probabilidades se muestran redondeadas. Los resultados se deciden en el servidor.</span></p>
 <div class="gap"></div>
-<h2>Probabilidades de Invocar Reliquias</h2>
+<h2>Prob. de Invocar Armadura · Tanque</h2>
+<p><b>Probabilidad por grado</b>  (base / media real con garantía)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Garantía</b>  Si no sale Legendario o superior en 79 tiradas, la tirada 80 es Legendario garantizado. Al salir Legendario o superior, el conteo vuelve a 0.</p>
+<p>La garantía se cuenta por separado para arma · armadura · accesorio, y en conjunto para Tanque · DPS · Apoyo.</p>
+<p><b>Puntos</b>  1 por tirada, 1000 puntos para Selector de equipo Inmortal</p>
+<h2>Misma probabilidad dentro del mismo grado</h2>
+<div class="gap"></div>
+<p><b>Probabilidad individual</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Armadura de placas   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Armadura de piel   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Armadura enana   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Armadura de paladín   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Traje marcial   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Armadura de placas   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Armadura de piel   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Armadura enana   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Armadura de paladín   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Traje marcial   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Armadura de placas   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Armadura de piel   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Armadura enana   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Armadura de paladín   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Traje marcial   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Armadura de placas   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Armadura de piel   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Armadura enana   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Armadura de paladín   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Traje marcial   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Armadura de placas   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Armadura de piel   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Armadura enana   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Armadura de paladín   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Traje marcial   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Armadura de placas   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Armadura de piel   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Armadura enana   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Armadura de paladín   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Traje marcial   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Armadura de placas   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Armadura de piel   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Armadura enana   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Armadura de paladín   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Traje marcial   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Armadura de placas   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Armadura de piel   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Armadura enana   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Armadura de paladín   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Traje marcial   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Las probabilidades se muestran redondeadas. Los resultados se deciden en el servidor.</span></p>
+<div class="gap"></div>
+<h2>Prob. de Invocar Accesorio · Tanque</h2>
+<p><b>Probabilidad por grado</b>  (base / media real con garantía)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Garantía</b>  Si no sale Legendario o superior en 99 tiradas, la tirada 100 es Legendario garantizado. Al salir Legendario o superior, el conteo vuelve a 0.</p>
+<p>La garantía se cuenta por separado para arma · armadura · accesorio, y en conjunto para Tanque · DPS · Apoyo.</p>
+<p><b>Puntos</b>  1 por tirada, 1000 puntos para Selector de equipo Inmortal</p>
+<h2>Misma probabilidad dentro del mismo grado</h2>
+<div class="gap"></div>
+<p><b>Probabilidad individual</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Brazalete   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Cinturón   20%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Brazalete   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Cinturón   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Brazalete   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Cinturón   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Brazalete   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Cinturón   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Brazalete   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Cinturón   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Brazalete   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Cinturón   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Brazalete   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Cinturón   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Brazalete   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Cinturón   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">Las probabilidades se muestran redondeadas. Los resultados se deciden en el servidor.</span></p>
+<div class="gap"></div>
+<h2>Prob. de Invocar Arma · DPS</h2>
+<p><b>Probabilidad por grado</b>  (base / media real con garantía)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Garantía</b>  Si no sale Legendario o superior en 79 tiradas, la tirada 80 es Legendario garantizado. Al salir Legendario o superior, el conteo vuelve a 0.</p>
+<p>La garantía se cuenta por separado para arma · armadura · accesorio, y en conjunto para Tanque · DPS · Apoyo.</p>
+<p><b>Puntos</b>  1 por tirada, 1000 puntos para Selector de equipo Inmortal</p>
+<h2>Misma probabilidad dentro del mismo grado</h2>
+<div class="gap"></div>
+<p><b>Probabilidad individual</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Daga   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Ballesta   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Arco   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Báculo   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Varita   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Daga   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Ballesta   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Arco   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Báculo   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Varita   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Daga   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Ballesta   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Arco   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Báculo   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Varita   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Daga   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Ballesta   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Arco   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Báculo   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Varita   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Daga   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Ballesta   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Arco   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Báculo   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Varita   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Daga   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Ballesta   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Arco   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Báculo   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Varita   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Daga   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Ballesta   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Arco   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Báculo   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Varita   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Daga   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Ballesta   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Arco   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Báculo   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Varita   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Las probabilidades se muestran redondeadas. Los resultados se deciden en el servidor.</span></p>
+<div class="gap"></div>
+<h2>Prob. de Invocar Armadura · DPS</h2>
+<p><b>Probabilidad por grado</b>  (base / media real con garantía)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Garantía</b>  Si no sale Legendario o superior en 79 tiradas, la tirada 80 es Legendario garantizado. Al salir Legendario o superior, el conteo vuelve a 0.</p>
+<p>La garantía se cuenta por separado para arma · armadura · accesorio, y en conjunto para Tanque · DPS · Apoyo.</p>
+<p><b>Puntos</b>  1 por tirada, 1000 puntos para Selector de equipo Inmortal</p>
+<h2>Misma probabilidad dentro del mismo grado</h2>
+<div class="gap"></div>
+<p><b>Probabilidad individual</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Traje sombrío   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Abrigo de caza   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Traje de viento   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Túnica estelar   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Manto chamánico   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Traje sombrío   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Abrigo de caza   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Traje de viento   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Túnica estelar   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Manto chamánico   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Traje sombrío   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Abrigo de caza   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Traje de viento   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Túnica estelar   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Manto chamánico   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Traje sombrío   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Abrigo de caza   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Traje de viento   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Túnica estelar   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Manto chamánico   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Traje sombrío   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Abrigo de caza   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Traje de viento   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Túnica estelar   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Manto chamánico   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Traje sombrío   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Abrigo de caza   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Traje de viento   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Túnica estelar   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Manto chamánico   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Traje sombrío   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Abrigo de caza   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Traje de viento   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Túnica estelar   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Manto chamánico   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Traje sombrío   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Abrigo de caza   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Traje de viento   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Túnica estelar   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Manto chamánico   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Las probabilidades se muestran redondeadas. Los resultados se deciden en el servidor.</span></p>
+<div class="gap"></div>
+<h2>Prob. de Invocar Accesorio · DPS</h2>
+<p><b>Probabilidad por grado</b>  (base / media real con garantía)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Garantía</b>  Si no sale Legendario o superior en 99 tiradas, la tirada 100 es Legendario garantizado. Al salir Legendario o superior, el conteo vuelve a 0.</p>
+<p>La garantía se cuenta por separado para arma · armadura · accesorio, y en conjunto para Tanque · DPS · Apoyo.</p>
+<p><b>Puntos</b>  1 por tirada, 1000 puntos para Selector de equipo Inmortal</p>
+<h2>Misma probabilidad dentro del mismo grado</h2>
+<div class="gap"></div>
+<p><b>Probabilidad individual</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Anillo   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Collar   20%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Anillo   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Collar   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Anillo   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Collar   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Anillo   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Collar   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Anillo   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Collar   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Anillo   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Collar   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Anillo   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Collar   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Anillo   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Collar   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">Las probabilidades se muestran redondeadas. Los resultados se deciden en el servidor.</span></p>
+<div class="gap"></div>
+<h2>Prob. de Invocar Arma · Apoyo</h2>
+<p><b>Probabilidad por grado</b>  (base / media real con garantía)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Garantía</b>  Si no sale Legendario o superior en 79 tiradas, la tirada 80 es Legendario garantizado. Al salir Legendario o superior, el conteo vuelve a 0.</p>
+<p>La garantía se cuenta por separado para arma · armadura · accesorio, y en conjunto para Tanque · DPS · Apoyo.</p>
+<p><b>Puntos</b>  1 por tirada, 1000 puntos para Selector de equipo Inmortal</p>
+<h2>Misma probabilidad dentro del mismo grado</h2>
+<div class="gap"></div>
+<p><b>Probabilidad individual</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Libro sagrado   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Orbe   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Arpa   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Poción   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Flor   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Libro sagrado   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Orbe   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Arpa   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Poción   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Flor   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Libro sagrado   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Orbe   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Arpa   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Poción   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Flor   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Libro sagrado   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Orbe   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Arpa   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Poción   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Flor   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Libro sagrado   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Orbe   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Arpa   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Poción   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Flor   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Libro sagrado   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Orbe   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Arpa   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Poción   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Flor   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Libro sagrado   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Orbe   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Arpa   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Poción   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Flor   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Libro sagrado   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Orbe   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Arpa   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Poción   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Flor   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Las probabilidades se muestran redondeadas. Los resultados se deciden en el servidor.</span></p>
+<div class="gap"></div>
+<h2>Prob. de Invocar Armadura · Apoyo</h2>
+<p><b>Probabilidad por grado</b>  (base / media real con garantía)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Garantía</b>  Si no sale Legendario o superior en 79 tiradas, la tirada 80 es Legendario garantizado. Al salir Legendario o superior, el conteo vuelve a 0.</p>
+<p>La garantía se cuenta por separado para arma · armadura · accesorio, y en conjunto para Tanque · DPS · Apoyo.</p>
+<p><b>Puntos</b>  1 por tirada, 1000 puntos para Selector de equipo Inmortal</p>
+<h2>Misma probabilidad dentro del mismo grado</h2>
+<div class="gap"></div>
+<p><b>Probabilidad individual</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Hábito clerical   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Bata de sanador   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Frac de gala   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Bata de laboratorio   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Traje de pétalos   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Hábito clerical   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Bata de sanador   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Frac de gala   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Bata de laboratorio   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Traje de pétalos   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Hábito clerical   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Bata de sanador   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Frac de gala   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Bata de laboratorio   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Traje de pétalos   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Hábito clerical   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Bata de sanador   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Frac de gala   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Bata de laboratorio   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Traje de pétalos   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Hábito clerical   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Bata de sanador   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Frac de gala   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Bata de laboratorio   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Traje de pétalos   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Hábito clerical   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Bata de sanador   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Frac de gala   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Bata de laboratorio   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Traje de pétalos   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Hábito clerical   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Bata de sanador   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Frac de gala   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Bata de laboratorio   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Traje de pétalos   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Hábito clerical   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Bata de sanador   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Frac de gala   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Bata de laboratorio   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Traje de pétalos   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Las probabilidades se muestran redondeadas. Los resultados se deciden en el servidor.</span></p>
+<div class="gap"></div>
+<h2>Prob. de Invocar Accesorio · Apoyo</h2>
+<p><b>Probabilidad por grado</b>  (base / media real con garantía)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Garantía</b>  Si no sale Legendario o superior en 99 tiradas, la tirada 100 es Legendario garantizado. Al salir Legendario o superior, el conteo vuelve a 0.</p>
+<p>La garantía se cuenta por separado para arma · armadura · accesorio, y en conjunto para Tanque · DPS · Apoyo.</p>
+<p><b>Puntos</b>  1 por tirada, 1000 puntos para Selector de equipo Inmortal</p>
+<h2>Misma probabilidad dentro del mismo grado</h2>
+<div class="gap"></div>
+<p><b>Probabilidad individual</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Aretes   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Común</span>  Broche   20%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Aretes   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">Poco común</span>  Broche   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Aretes   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Raro</span>  Broche   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Aretes   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Épico</span>  Broche   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Aretes   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendario</span>  Broche   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Aretes   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">Mítico</span>  Broche   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Aretes   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">Trascendente</span>  Broche   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Aretes   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">Inmortal</span>  Broche   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">Las probabilidades se muestran redondeadas. Los resultados se deciden en el servidor.</span></p>
+<div class="gap"></div>
+<h2>Prob. de Invocar Reliquias</h2>
 <p><b>Probabilidad por grado</b>  (base / restantes / actual / por unidad ahora)</p>
 <p>  <span class="c" style="--c:#a9a3b8">Común</span>   50%  /  24  /  50%  /  2.08%</p>
 <p>  <span class="c" style="--c:#4f95ff">Raro</span>   30%  /  20  /  30%  /  1.5%</p>
@@ -394,7 +822,7 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <p><span class="s">Las probabilidades se muestran redondeadas. Los resultados se deciden en el servidor.</span></p>
 <div class="gap"></div>
-<h2>Probabilidades de Invocar Mascotas</h2>
+<h2>Prob. de Invocar Mascotas</h2>
 <p><b>Probabilidad por grado</b>  (base / restantes / actual / por unidad ahora)</p>
 <p>  <span class="c" style="--c:#a9a3b8">Común</span>   50%  /  30  /  50%  /  1.67%</p>
 <p>  <span class="c" style="--c:#4f95ff">Raro</span>   30%  /  24  /  30%  /  1.25%</p>
@@ -505,6 +933,6 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <p><span class="s">Las probabilidades se muestran redondeadas. Los resultados se deciden en el servidor.</span></p>
 </main>
-<footer>Mongle Tower · Actualizado 2026-12-14</footer>
+<footer>Mongle Tower · Actualizado 2026-12-29</footer>
 </body>
 </html>

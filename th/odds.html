@@ -4,8 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ข้อมูลอัตราการออก · มองเกิลทาวเวอร์</title>
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" hreflang="ko" href="../ko/odds.html">
 <link rel="alternate" hreflang="en" href="../en/odds.html">
 <link rel="alternate" hreflang="ja" href="../ja/odds.html">
@@ -18,6 +16,8 @@
 <link rel="alternate" hreflang="pt-BR" href="../pt/odds.html">
 <link rel="alternate" hreflang="de" href="../de/odds.html">
 <link rel="alternate" hreflang="fr" href="../fr/odds.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 :root{--bg:#fbf7ff;--card:#fff;--ink:#3a2a4a;--sub:#7d6c8e;--pink:#e0559a;--line:#eadff3}
 *{box-sizing:border-box}
@@ -36,7 +36,6 @@ main{max-width:880px;margin:16px auto;padding:22px 24px;background:var(--card);b
 h1{font-size:24px;line-height:1.35;margin:0 0 8px;color:var(--pink)}
 h2{font-size:18px;margin:14px 0 4px}
 p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
-html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 p.li{padding-left:1.1em;text-indent:-1.1em}
 .gap{height:10px}
 .c{color:var(--c);color:color-mix(in srgb,var(--c) 70%,#2a1240)}
@@ -45,6 +44,7 @@ p.li{padding-left:1.1em;text-indent:-1.1em}
 a{color:#7a3fbf}
 footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-size:13px}
 @media (max-width:520px){main{margin:10px 8px;padding:16px}h1{font-size:21px}}
+html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 </style>
 </head>
 <body>
@@ -61,7 +61,7 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <h2>อัญเชิญอุปกรณ์</h2>
 <p><span class="c" style="--c:#ffc94d">อมตะ 0.05%</span>  <span class="c" style="--c:#22d3b0">เหนือเทพ 0.25%</span>  <span class="c" style="--c:#ff4058">เทพ 0.9%</span>  <span class="c" style="--c:#ffb51e">ตำนาน 2.5%</span>  <span class="c" style="--c:#a463ff">มหากาพย์ 8%</span>  <span class="c" style="--c:#4f95ff">หายาก 17%</span>  <span class="c" style="--c:#62c94a">ดี 31.3%</span>  <span class="c" style="--c:#a9a3b8">ธรรมดา 40%</span></p>
-<p>ถ้าไม่ได้ตำนานขึ้นไป ครั้งที่ 80 จะได้ตำนาน</p>
+<p>ถ้าไม่ได้ตำนานขึ้นไป อาวุธ · ชุดเกราะครั้งที่ 80 และเครื่องประดับครั้งที่ 100 จะได้ตำนาน</p>
 <div class="gap"></div>
 <h2>อัญเชิญตัวละคร</h2>
 <p><span class="c" style="--c:#ffb51e">ตำนาน 2%</span>  <span class="c" style="--c:#a463ff">มหากาพย์ 8%</span>  <span class="c" style="--c:#4f95ff">หายาก 15%</span>  <span class="c" style="--c:#62c94a">ดี 30%</span>  <span class="c" style="--c:#a9a3b8">ธรรมดา 45%</span></p>
@@ -82,20 +82,72 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p><span class="c" style="--c:#ffc94d">อมตะ 0.05%</span>  <span class="c" style="--c:#22d3b0">เหนือเทพ 0.25%</span>  <span class="c" style="--c:#ff4058">เทพ 0.9%</span>  <span class="c" style="--c:#ffb51e">ตำนาน 2.5%</span>  <span class="c" style="--c:#a463ff">มหากาพย์ 8%</span>  <span class="c" style="--c:#4f95ff">หายาก 17%</span>  <span class="c" style="--c:#62c94a">ดี 31.3%</span>  <span class="c" style="--c:#a9a3b8">ธรรมดา 40%</span></p>
 <div class="gap"></div>
 <h2>ผสมอุปกรณ์</h2>
-<p>รวมอุปกรณ์ระดับเดียวกันเพื่อสร้างอุปกรณ์ระดับสูงขึ้น 1 ชิ้น (สุ่มชนิด)</p>
-<p>ถ้าล้มเหลวจะได้อุปกรณ์คืนครึ่งหนึ่ง (ปัดลง) และโอกาสสำเร็จครั้งถัดไปของระดับนั้นจะเพิ่มขึ้น</p>
+<p>รวมอุปกรณ์ระดับและส่วนเดียวกัน เพื่อสร้างอุปกรณ์ที่สูงขึ้น 1 ระดับ 1 ชิ้น</p>
+<p>ชนิดที่ได้จะเป็นหนึ่งในชิ้นที่ใส่ ถ้า 3 ใน 5 ชิ้นเป็นชนิดเดียวกัน โอกาสได้ชนิดนั้นคือ 60%</p>
+<p>ถ้าล้มเหลวจะได้คืนครึ่งหนึ่ง (ปัดลง) เริ่มจากชนิดที่ใส่มากที่สุด และโอกาสสำเร็จครั้งต่อไปจะเพิ่มขึ้น อาวุธ · ชุดเกราะ · เครื่องประดับเพิ่มแยกกัน</p>
 <div class="gap"></div>
-<p><span class="c" style="--c:#a9a3b8">ธรรมดา</span> 3 ชิ้น &gt; <span class="c" style="--c:#62c94a">ดี</span>  สำเร็จ 100% (ล้มเหลวแต่ละครั้ง +10%, ตอนนี้ 100%)</p>
-<p><span class="c" style="--c:#62c94a">ดี</span> 3 ชิ้น &gt; <span class="c" style="--c:#4f95ff">หายาก</span>  สำเร็จ 70% (ล้มเหลวแต่ละครั้ง +10%, ตอนนี้ 70%)</p>
-<p><span class="c" style="--c:#4f95ff">หายาก</span> 4 ชิ้น &gt; <span class="c" style="--c:#a463ff">มหากาพย์</span>  สำเร็จ 50% (ล้มเหลวแต่ละครั้ง +10%, ตอนนี้ 50%) · แก่นพลัง 8 · คริสตัล 0</p>
-<p><span class="c" style="--c:#a463ff">มหากาพย์</span> 5 ชิ้น &gt; <span class="c" style="--c:#ffb51e">ตำนาน</span>  สำเร็จ 30% (ล้มเหลวแต่ละครั้ง +10%, ตอนนี้ 30%) · แก่นพลัง 23 · คริสตัล 38</p>
-<p><span class="c" style="--c:#ffb51e">ตำนาน</span> 5 ชิ้น &gt; <span class="c" style="--c:#ff4058">เทพ</span>  สำเร็จ 30% (ล้มเหลวแต่ละครั้ง +10%, ตอนนี้ 30%) · แก่นพลัง 38 · คริสตัล 150</p>
-<p><span class="c" style="--c:#ff4058">เทพ</span> 5 ชิ้น &gt; <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  สำเร็จ 25% (ล้มเหลวแต่ละครั้ง +10%, ตอนนี้ 25%) · แก่นพลัง 113 · คริสตัล 450</p>
-<p><span class="c" style="--c:#22d3b0">เหนือเทพ</span> 5 ชิ้น &gt; <span class="c" style="--c:#ffc94d">อมตะ</span>  สำเร็จ 20% (ล้มเหลวแต่ละครั้ง +10%, ตอนนี้ 20%) · แก่นพลัง 300 · คริสตัล 1.13K</p>
+<p><span class="c" style="--c:#a9a3b8">ธรรมดา</span> 3 ชิ้น &gt; <span class="c" style="--c:#62c94a">ดี</span>  สำเร็จ 100%</p>
+<p><span class="c" style="--c:#62c94a">ดี</span> 3 ชิ้น &gt; <span class="c" style="--c:#4f95ff">หายาก</span>  สำเร็จ 70% (ล้มเหลวครั้งละ +30%)</p>
+<p><span class="c" style="--c:#4f95ff">หายาก</span> 4 ชิ้น &gt; <span class="c" style="--c:#a463ff">มหากาพย์</span>  สำเร็จ 50% (ล้มเหลวครั้งละ +30%) · แก่นพลัง 8 · คริสตัล 0</p>
+<p><span class="c" style="--c:#a463ff">มหากาพย์</span> 5 ชิ้น &gt; <span class="c" style="--c:#ffb51e">ตำนาน</span>  สำเร็จ 30% (ล้มเหลวครั้งละ +30%) · แก่นพลัง 23 · คริสตัล 38</p>
+<p><span class="c" style="--c:#ffb51e">ตำนาน</span> 5 ชิ้น &gt; <span class="c" style="--c:#ff4058">เทพ</span>  สำเร็จ 30% (ล้มเหลวครั้งละ +30%) · แก่นพลัง 38 · คริสตัล 150</p>
+<p><span class="c" style="--c:#ff4058">เทพ</span> 5 ชิ้น &gt; <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  สำเร็จ 25% (ล้มเหลวครั้งละ +30%) · แก่นพลัง 113 · คริสตัล 450</p>
+<p><span class="c" style="--c:#22d3b0">เหนือเทพ</span> 5 ชิ้น &gt; <span class="c" style="--c:#ffc94d">อมตะ</span>  สำเร็จ 20% (ล้มเหลวครั้งละ +30%) · แก่นพลัง 300 · คริสตัล 1.13K</p>
 <div class="gap"></div>
-<p>ส่วนของอุปกรณ์ที่ได้: อาวุธ 40% · ชุดเกราะ 30% · เครื่องประดับ 30%, ชนิดในส่วนเดียวกันมีโอกาสเท่ากัน</p>
+<p>ผสมทั้งหมดจะเว้นอุปกรณ์ที่ล็อกและที่ใช้คิวบ์แล้ว เริ่มรวมจากชนิดที่มีมากที่สุด และผสมไปจนถึงอมตะ โดยเก็บแก่นพลังและคริสตัลสำหรับวิวัฒนาการไว้ให้</p>
 <div class="gap"></div>
-<h2>อัตราอัญเชิญตัวละคร</h2>
+<h2>คิวบ์</h2>
+<p>ติดบรรทัดออปชันให้อุปกรณ์ระดับมหากาพย์ขึ้นไป ขั้นต่ำ 1 บรรทัด · ขั้นกลาง 2 บรรทัด · ขั้นสูง ขึ้นไป 3 บรรทัด</p>
+<p>ทุกครั้งที่สุ่ม บรรทัดที่ไม่ได้ล็อกจะออกใหม่ ทุกบรรทัดเพิ่มพลังรบตามตัวเลขที่เขียนไว้</p>
+<div class="gap"></div>
+<h2>โอกาสเลื่อนขั้น (ทุกครั้งที่สุ่ม)</h2>
+<p><span class="c" style="--c:#9aa0a6">ขั้นต่ำ</span> &gt; <span class="c" style="--c:#3d8bfd">ขั้นกลาง</span>  8% · เลื่อนแน่นอนภายใน 30 ครั้ง</p>
+<p><span class="c" style="--c:#3d8bfd">ขั้นกลาง</span> &gt; <span class="c" style="--c:#a54ee0">ขั้นสูง</span>  3% · เลื่อนแน่นอนภายใน 90 ครั้ง</p>
+<p><span class="c" style="--c:#a54ee0">ขั้นสูง</span> &gt; <span class="c" style="--c:#f5a623">ขั้นสูงสุด</span>  0.8% · เลื่อนแน่นอนภายใน 300 ครั้ง</p>
+<div class="gap"></div>
+<p><b>จำนวนคิวบ์</b>  ไม่ล็อก 1 อัน · ล็อก 1 บรรทัด 2 อัน · ล็อก 2 บรรทัด 4 อัน</p>
+<div class="gap"></div>
+<h2>แต่ละบรรทัดออกมาแรงแค่ไหน</h2>
+<p><span class="c" style="--c:#9aa0a6">ขั้นต่ำ</span>  +1,000~2,000 100.0%</p>
+<p><span class="c" style="--c:#3d8bfd">ขั้นกลาง</span>  +1,000~2,000 63.0% · +2,000~3,000 37.0%</p>
+<p><span class="c" style="--c:#a54ee0">ขั้นสูง</span>  +1,000~2,000 48.1% · +2,000~3,000 28.2% · +3,000~4,000 23.7%</p>
+<p><span class="c" style="--c:#f5a623">ขั้นสูงสุด</span>  +1,000~2,000 39.7% · +2,000~3,000 23.3% · +3,000~4,000 19.6% · +4,000~5,000 17.5%</p>
+<div class="gap"></div>
+<h2>ชนิดของบรรทัด (ต่อบรรทัด)</h2>
+<p>พลังโจมตี  10%  (เพิ่มพลังโจมตี)</p>
+<p>HP  10%  (เพิ่ม HP)</p>
+<p>พลังโจมตีและ HP  10%  (เพิ่มทั้งพลังโจมตีและ HP)</p>
+<p>ดาเมจต่อบอส  9%  (เจอบอสแล้วได้ผล 1.5 เท่า)</p>
+<p>ดาเมจต่อมอนสเตอร์ลักษณะพิเศษ  9%  (เจอมอนสเตอร์ที่มีลักษณะพิเศษแล้วได้ผล 1.5 เท่า)</p>
+<p>ดาเมจสกิล  9%  (สกิลแรงขึ้น)</p>
+<p>ดาเมจคริติคอล  9%  (คริติคอลแรงขึ้น)</p>
+<p>ดาเมจโจมตีปกติ  8%  (โจมตีปกติแรงขึ้น)</p>
+<p>ดาเมจเมื่อได้เปรียบธาตุ  8%  (แกร่งขึ้นเมื่อได้เปรียบธาตุ)</p>
+<p>ปริมาณฮีลและโล่  6%  (เพิ่มปริมาณฮีลและโล่)</p>
+<p>ลดดาเมจที่ได้รับ  8%  (ลดดาเมจที่ได้รับเมื่อโดนตี)</p>
+<p>ดาเมจในสังเวียน  4%  (ในสังเวียนได้ผล 2.5 เท่า)</p>
+<div class="gap"></div>
+<p><b>บรรทัดบัฟปาร์ตี้</b>  ตั้งแต่ขั้นสูง แต่ละบรรทัดมีโอกาส 4% ที่จะออกแทนบรรทัดด้านบน (6 แบบโอกาสเท่ากัน · พลังรบ +500~2,500) บัฟเดียวกันมีผลแค่ครั้งเดียว และในสังเวียนจะเพิ่มแค่พลังรบ</p>
+<p>ตาเหยี่ยว  0.67%  (ทั้งสามคน อัตราคริติคอล +10%)</p>
+<p>รองเท้าสายลม  0.67%  (ทั้งสามคน ความเร็วโจมตี +10%)</p>
+<p>หัวใจยักษ์  0.67%  (ทั้งสามคน HP สูงสุด +20%)</p>
+<p>ผิวเหล็กกล้า  0.67%  (ทั้งสามคน ดาเมจที่ได้รับ -10%)</p>
+<p>ปัญญาแห่งดวงดาว  0.67%  (ทั้งสามคน ดาเมจสกิล +15%)</p>
+<p>นาฬิกาทรายเร่งเวลา  0.67%  (ทั้งสามคน คูลดาวน์ -10%)</p>
+<div class="gap"></div>
+<h2>ก็อบลินทองคำ</h2>
+<p>ระหว่างเปิดเกมล่ามอนสเตอร์ จะโผล่มาทุก 5–15 นาที (เฉลี่ย 10 นาที · เร่งความเร็วก็เร็วขึ้นตาม) · วันละไม่เกิน 10 ตัว</p>
+<p>ไม่โผล่ในชั้นบอส·ชั้นอัพเกรด หอคอยไร้ที่สิ้นสุด วิหาร และรางวัลออฟไลน์</p>
+<p>HP เท่ามอนสเตอร์ชั้นนั้น ไม่โจมตีและไม่หนี</p>
+<div class="gap"></div>
+<p>ของที่ได้เมื่อจับได้</p>
+<p class="li">· ทอง 100% (เท่าบอส 5 ตัว)</p>
+<p class="li">· วัตถุดิบสุ่มแยกทีละอย่าง: หินอัพเกรด 60% · หินธาตุ 50% · หินเจียระไน 40% · แก่นพลัง 40% · ผลแห่งการเติบโต 30% · เศษโบราณ 30% · คริสตัล 30%</p>
+<p>  (จำนวนเท่ากับที่ได้จากการล่าในชั้นนั้น 20 นาที)</p>
+<p class="li">· เพชร 50 5%</p>
+<p class="li">· อุปกรณ์ 1 ชิ้น 3% (<span class="c" style="--c:#ffb51e">ตำนาน 5%</span>  <span class="c" style="--c:#a463ff">มหากาพย์ 25%</span>  <span class="c" style="--c:#4f95ff">หายาก 70%</span>)</p>
+<div class="gap"></div>
+<h2>อัตราอัญเชิญแทงก์</h2>
 <p><b>อัตราตามระดับ</b>  (อัตราพื้นฐาน / ค่าเฉลี่ยจริงรวมการันตี)</p>
 <p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>   45%   /   44.77%</p>
 <p>  <span class="c" style="--c:#62c94a">ดี</span>   30%   /   29.85%</p>
@@ -103,40 +155,95 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>   8%   /   7.96%</p>
 <p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>   2%   /   2.5%</p>
 <div class="gap"></div>
-<p><b>การันตี</b>  หากไม่ได้ระดับตำนานขึ้นไปใน 79 ครั้ง ครั้งที่ 80 จะได้ตำนานแน่นอน เมื่อได้ตำนานขึ้นไปจะนับใหม่จาก 0</p>
+<p><b>การันตี</b>  หากไม่ได้ตำนานขึ้นไปใน 79 ครั้ง ครั้งที่ 80 จะได้ตำนานแน่นอน เมื่อได้ตำนานขึ้นไปจะนับใหม่จาก 0</p>
+<p>จำนวนครั้งการันตีนับรวมกันทั้งอัญเชิญแทงก์ · ดาเมจ · ซัพพอร์ต</p>
 <p><b>ไมล์สะสม</b>  ครั้งละ 1 แต้ม, 300 แต้มได้ ตั๋วเลือกตัวละครตำนาน</p>
 <p><b>ในระดับเดียวกันเท่ากัน</b> · ตัวละครที่มีแล้วได้ทะลวงขีด +1</p>
 <div class="gap"></div>
 <p><b>อัตรารายตัว</b> (พื้นฐาน)</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ลุค   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  มินา   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  โตโต้   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ซิลวี   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ลูลู   9%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  เอลิน   6%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  คายา   6%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  บาอู   6%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  เบลล่า   6%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  มาริน   6%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ไอวี่   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  อิกนิส   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  โดดัม   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  อาร์เต้   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  นายา   3%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ซิลเฟีย   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  คาเอน   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  โรก้า   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  เซเรน่า   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ชิริน   1.6%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ซิเอล   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  อิฟเรีย   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  เทอร์ร่า   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  อาร์เจน   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  น็อกซ์   0.4%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ลุค (ผู้พิทักษ์)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  บาอู (ผู้พิทักษ์)   15%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  โบริ (พาลาดิน)   15%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  อิกนิส (นักรบคลั่ง)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ดูริ (นักรบขวาน)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  โฮยา (นักสู้)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  คาเอน (นักรบคลั่ง)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  โมรู (นักรบขวาน)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ฟลอเรน (พาลาดิน)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  อึนบี (นักสู้)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  อาร์เจน (ผู้พิทักษ์)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ฟรีดา (นักรบคลั่ง)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  กรานิต (นักรบขวาน)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  อัลดริก (พาลาดิน)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  มีร์ (นักสู้)   0.4%</p>
 <div class="gap"></div>
 <p><span class="s">อัตราแสดงแบบปัดเศษทศนิยม ผลการอัญเชิญตัดสินที่เซิร์ฟเวอร์</span></p>
 <div class="gap"></div>
-<h2>อัตราอัญเชิญอุปกรณ์</h2>
+<h2>อัตราอัญเชิญดาเมจ</h2>
+<p><b>อัตราตามระดับ</b>  (อัตราพื้นฐาน / ค่าเฉลี่ยจริงรวมการันตี)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>การันตี</b>  หากไม่ได้ตำนานขึ้นไปใน 79 ครั้ง ครั้งที่ 80 จะได้ตำนานแน่นอน เมื่อได้ตำนานขึ้นไปจะนับใหม่จาก 0</p>
+<p>จำนวนครั้งการันตีนับรวมกันทั้งอัญเชิญแทงก์ · ดาเมจ · ซัพพอร์ต</p>
+<p><b>ไมล์สะสม</b>  ครั้งละ 1 แต้ม, 300 แต้มได้ ตั๋วเลือกตัวละครตำนาน</p>
+<p><b>ในระดับเดียวกันเท่ากัน</b> · ตัวละครที่มีแล้วได้ทะลวงขีด +1</p>
+<div class="gap"></div>
+<p><b>อัตรารายตัว</b> (พื้นฐาน)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  โตโต้ (นักล่า)   22.5%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  มินา (จอมเวท)   22.5%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  คายา (นักฆ่า)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  เอลิน (นักแม่นธนู)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  มาริน (จอมเวท)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  นายา (นักฆ่า)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  อาร์เต้ (นักแม่นธนู)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ไอวี่ (ชาแมน)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  โรก้า (นักล่า)   4%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ชิริน (ชาแมน)   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  น็อกซ์ (นักฆ่า)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  แฮซล (นักล่า)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ซิเอล (นักแม่นธนู)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  อิฟเรีย (จอมเวท)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ซาฮารา (ชาแมน)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">อัตราแสดงแบบปัดเศษทศนิยม ผลการอัญเชิญตัดสินที่เซิร์ฟเวอร์</span></p>
+<div class="gap"></div>
+<h2>อัตราอัญเชิญซัพพอร์ต</h2>
+<p><b>อัตราตามระดับ</b>  (อัตราพื้นฐาน / ค่าเฉลี่ยจริงรวมการันตี)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>การันตี</b>  หากไม่ได้ตำนานขึ้นไปใน 79 ครั้ง ครั้งที่ 80 จะได้ตำนานแน่นอน เมื่อได้ตำนานขึ้นไปจะนับใหม่จาก 0</p>
+<p>จำนวนครั้งการันตีนับรวมกันทั้งอัญเชิญแทงก์ · ดาเมจ · ซัพพอร์ต</p>
+<p><b>ไมล์สะสม</b>  ครั้งละ 1 แต้ม, 300 แต้มได้ ตั๋วเลือกตัวละครตำนาน</p>
+<p><b>ในระดับเดียวกันเท่ากัน</b> · ตัวละครที่มีแล้วได้ทะลวงขีด +1</p>
+<div class="gap"></div>
+<p><b>อัตรารายตัว</b> (พื้นฐาน)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ลูลู (ฮีลเลอร์)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  เบลล่า (นักบวช)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  เมโล (บาร์ด)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  บอเกิล (นักแปรธาตุ)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  โดดัม (ฮีลเลอร์)   7.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  เดซี่ (ภูต)   7.5%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ซิลเฟีย (นักบวช)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  คันตา (บาร์ด)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  เซจ (นักแปรธาตุ)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  โชรง (ภูต)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  เทอร์ร่า (นักบวช)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ฟีเนีย (ฮีลเลอร์)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ไซเรน (บาร์ด)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  อีลิกเซีย (นักแปรธาตุ)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ไททาเนีย (ภูต)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">อัตราแสดงแบบปัดเศษทศนิยม ผลการอัญเชิญตัดสินที่เซิร์ฟเวอร์</span></p>
+<div class="gap"></div>
+<h2>อัตราอัญเชิญอาวุธสายแทงก์</h2>
 <p><b>อัตราตามระดับ</b>  (อัตราพื้นฐาน / ค่าเฉลี่ยจริงรวมการันตี)</p>
 <p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>   40%   /   39.92%</p>
 <p>  <span class="c" style="--c:#62c94a">ดี</span>   31.3%   /   31.24%</p>
@@ -147,139 +254,460 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>   0.25%   /   0.25%</p>
 <p>  <span class="c" style="--c:#ffc94d">อมตะ</span>   0.05%   /   0.05%</p>
 <div class="gap"></div>
-<p><b>การันตี</b>  หากไม่ได้ระดับตำนานขึ้นไปใน 79 ครั้ง ครั้งที่ 80 จะได้ตำนานแน่นอน เมื่อได้ตำนานขึ้นไปจะนับใหม่จาก 0</p>
+<p><b>การันตี</b>  หากไม่ได้ตำนานขึ้นไปใน 79 ครั้ง ครั้งที่ 80 จะได้ตำนานแน่นอน เมื่อได้ตำนานขึ้นไปจะนับใหม่จาก 0</p>
+<p>จำนวนครั้งการันตีของอาวุธ · ชุดเกราะ · เครื่องประดับนับแยกกัน แต่แทงก์ · ดาเมจ · ซัพพอร์ตนับรวมกัน</p>
 <p><b>ไมล์สะสม</b>  ครั้งละ 1 แต้ม, 1000 แต้มได้ ตั๋วเลือกอุปกรณ์อมตะ</p>
-<p><b>ส่วน</b>  อาวุธ 40% · ชุดเกราะ 30% · เครื่องประดับ 30%  · ชนิดในส่วนเดียวกันเท่ากัน</p>
+<h2>ระดับเดียวกันมีโอกาสเท่ากันหมด</h2>
 <div class="gap"></div>
 <p><b>อัตรารายตัว</b> (พื้นฐาน)</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ดาบ (ธรรมดา)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ดาบใหญ่ (ธรรมดา)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  มีดสั้น (ธรรมดา)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ดาวกระจาย (ธรรมดา)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ธนู (ธรรมดา)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  หน้าไม้ (ธรรมดา)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ไม้เท้า (ธรรมดา)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  คทา (ธรรมดา)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ลูกแก้ว (ธรรมดา)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  คัมภีร์ศักดิ์สิทธิ์ (ธรรมดา)   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ชุดคลุม (ธรรมดา)   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  เกราะผ้า (ธรรมดา)   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  เกราะโซ่ (ธรรมดา)   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  แหวน (ธรรมดา)   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  สร้อยคอ (ธรรมดา)   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  กำไล (ธรรมดา)   4%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  ดาบ (ดี)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  ดาบใหญ่ (ดี)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  มีดสั้น (ดี)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  ดาวกระจาย (ดี)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  ธนู (ดี)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  หน้าไม้ (ดี)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  ไม้เท้า (ดี)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  คทา (ดี)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  ลูกแก้ว (ดี)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  คัมภีร์ศักดิ์สิทธิ์ (ดี)   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  ชุดคลุม (ดี)   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  เกราะผ้า (ดี)   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  เกราะโซ่ (ดี)   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  แหวน (ดี)   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  สร้อยคอ (ดี)   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">ดี</span>  กำไล (ดี)   3.13%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ดาบ (หายาก)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ดาบใหญ่ (หายาก)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  มีดสั้น (หายาก)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ดาวกระจาย (หายาก)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ธนู (หายาก)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  หน้าไม้ (หายาก)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ไม้เท้า (หายาก)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  คทา (หายาก)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ลูกแก้ว (หายาก)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  คัมภีร์ศักดิ์สิทธิ์ (หายาก)   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ชุดคลุม (หายาก)   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  เกราะผ้า (หายาก)   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  เกราะโซ่ (หายาก)   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  แหวน (หายาก)   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  สร้อยคอ (หายาก)   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  กำไล (หายาก)   1.7%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ดาบ (มหากาพย์)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ดาบใหญ่ (มหากาพย์)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  มีดสั้น (มหากาพย์)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ดาวกระจาย (มหากาพย์)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ธนู (มหากาพย์)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  หน้าไม้ (มหากาพย์)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ไม้เท้า (มหากาพย์)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  คทา (มหากาพย์)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ลูกแก้ว (มหากาพย์)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  คัมภีร์ศักดิ์สิทธิ์ (มหากาพย์)   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ชุดคลุม (มหากาพย์)   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  เกราะผ้า (มหากาพย์)   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  เกราะโซ่ (มหากาพย์)   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  แหวน (มหากาพย์)   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  สร้อยคอ (มหากาพย์)   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  กำไล (มหากาพย์)   0.8%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ดาบ (ตำนาน)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ดาบใหญ่ (ตำนาน)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  มีดสั้น (ตำนาน)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ดาวกระจาย (ตำนาน)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ธนู (ตำนาน)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  หน้าไม้ (ตำนาน)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ไม้เท้า (ตำนาน)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  คทา (ตำนาน)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ลูกแก้ว (ตำนาน)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  คัมภีร์ศักดิ์สิทธิ์ (ตำนาน)   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ชุดคลุม (ตำนาน)   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  เกราะผ้า (ตำนาน)   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  เกราะโซ่ (ตำนาน)   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  แหวน (ตำนาน)   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  สร้อยคอ (ตำนาน)   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  กำไล (ตำนาน)   0.25%</p>
-<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ดาบ (เทพ)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ดาบใหญ่ (เทพ)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">เทพ</span>  มีดสั้น (เทพ)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ดาวกระจาย (เทพ)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ธนู (เทพ)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">เทพ</span>  หน้าไม้ (เทพ)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ไม้เท้า (เทพ)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">เทพ</span>  คทา (เทพ)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ลูกแก้ว (เทพ)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">เทพ</span>  คัมภีร์ศักดิ์สิทธิ์ (เทพ)   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ชุดคลุม (เทพ)   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">เทพ</span>  เกราะผ้า (เทพ)   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">เทพ</span>  เกราะโซ่ (เทพ)   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">เทพ</span>  แหวน (เทพ)   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">เทพ</span>  สร้อยคอ (เทพ)   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">เทพ</span>  กำไล (เทพ)   0.09%</p>
-<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ดาบ (เหนือเทพ)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ดาบใหญ่ (เหนือเทพ)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  มีดสั้น (เหนือเทพ)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ดาวกระจาย (เหนือเทพ)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ธนู (เหนือเทพ)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  หน้าไม้ (เหนือเทพ)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ไม้เท้า (เหนือเทพ)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  คทา (เหนือเทพ)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ลูกแก้ว (เหนือเทพ)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  คัมภีร์ศักดิ์สิทธิ์ (เหนือเทพ)   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ชุดคลุม (เหนือเทพ)   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  เกราะผ้า (เหนือเทพ)   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  เกราะโซ่ (เหนือเทพ)   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  แหวน (เหนือเทพ)   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  สร้อยคอ (เหนือเทพ)   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  กำไล (เหนือเทพ)   0.025%</p>
-<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ดาบ (อมตะ)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ดาบใหญ่ (อมตะ)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  มีดสั้น (อมตะ)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ดาวกระจาย (อมตะ)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ธนู (อมตะ)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  หน้าไม้ (อมตะ)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ไม้เท้า (อมตะ)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  คทา (อมตะ)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ลูกแก้ว (อมตะ)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  คัมภีร์ศักดิ์สิทธิ์ (อมตะ)   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ชุดคลุม (อมตะ)   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  เกราะผ้า (อมตะ)   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  เกราะโซ่ (อมตะ)   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  แหวน (อมตะ)   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  สร้อยคอ (อมตะ)   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  กำไล (อมตะ)   0.005%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ดาบ   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ดาบใหญ่   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ขวาน   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  โล่   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  สนับมือ   8%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  ดาบ   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  ดาบใหญ่   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  ขวาน   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  โล่   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  สนับมือ   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ดาบ   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ดาบใหญ่   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ขวาน   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  โล่   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  สนับมือ   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ดาบ   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ดาบใหญ่   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ขวาน   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  โล่   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  สนับมือ   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ดาบ   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ดาบใหญ่   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ขวาน   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  โล่   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  สนับมือ   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ดาบ   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ดาบใหญ่   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ขวาน   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  โล่   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  สนับมือ   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ดาบ   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ดาบใหญ่   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ขวาน   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  โล่   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  สนับมือ   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ดาบ   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ดาบใหญ่   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ขวาน   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  โล่   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  สนับมือ   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">อัตราแสดงแบบปัดเศษทศนิยม ผลการอัญเชิญตัดสินที่เซิร์ฟเวอร์</span></p>
+<div class="gap"></div>
+<h2>อัตราอัญเชิญชุดเกราะสายแทงก์</h2>
+<p><b>อัตราตามระดับ</b>  (อัตราพื้นฐาน / ค่าเฉลี่ยจริงรวมการันตี)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>การันตี</b>  หากไม่ได้ตำนานขึ้นไปใน 79 ครั้ง ครั้งที่ 80 จะได้ตำนานแน่นอน เมื่อได้ตำนานขึ้นไปจะนับใหม่จาก 0</p>
+<p>จำนวนครั้งการันตีของอาวุธ · ชุดเกราะ · เครื่องประดับนับแยกกัน แต่แทงก์ · ดาเมจ · ซัพพอร์ตนับรวมกัน</p>
+<p><b>ไมล์สะสม</b>  ครั้งละ 1 แต้ม, 1000 แต้มได้ ตั๋วเลือกอุปกรณ์อมตะ</p>
+<h2>ระดับเดียวกันมีโอกาสเท่ากันหมด</h2>
+<div class="gap"></div>
+<p><b>อัตรารายตัว</b> (พื้นฐาน)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  เกราะแผ่นเหล็ก   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  เกราะขนสัตว์   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  เกราะหนักดวอร์ฟ   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  เกราะพาลาดิน   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ชุดฝึกยุทธ์   8%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  เกราะแผ่นเหล็ก   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  เกราะขนสัตว์   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  เกราะหนักดวอร์ฟ   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  เกราะพาลาดิน   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  ชุดฝึกยุทธ์   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  เกราะแผ่นเหล็ก   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  เกราะขนสัตว์   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  เกราะหนักดวอร์ฟ   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  เกราะพาลาดิน   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ชุดฝึกยุทธ์   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  เกราะแผ่นเหล็ก   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  เกราะขนสัตว์   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  เกราะหนักดวอร์ฟ   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  เกราะพาลาดิน   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ชุดฝึกยุทธ์   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  เกราะแผ่นเหล็ก   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  เกราะขนสัตว์   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  เกราะหนักดวอร์ฟ   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  เกราะพาลาดิน   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ชุดฝึกยุทธ์   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  เกราะแผ่นเหล็ก   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  เกราะขนสัตว์   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  เกราะหนักดวอร์ฟ   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  เกราะพาลาดิน   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ชุดฝึกยุทธ์   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  เกราะแผ่นเหล็ก   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  เกราะขนสัตว์   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  เกราะหนักดวอร์ฟ   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  เกราะพาลาดิน   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ชุดฝึกยุทธ์   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  เกราะแผ่นเหล็ก   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  เกราะขนสัตว์   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  เกราะหนักดวอร์ฟ   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  เกราะพาลาดิน   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ชุดฝึกยุทธ์   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">อัตราแสดงแบบปัดเศษทศนิยม ผลการอัญเชิญตัดสินที่เซิร์ฟเวอร์</span></p>
+<div class="gap"></div>
+<h2>อัตราอัญเชิญเครื่องประดับสายแทงก์</h2>
+<p><b>อัตราตามระดับ</b>  (อัตราพื้นฐาน / ค่าเฉลี่ยจริงรวมการันตี)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>การันตี</b>  หากไม่ได้ตำนานขึ้นไปใน 99 ครั้ง ครั้งที่ 100 จะได้ตำนานแน่นอน เมื่อได้ตำนานขึ้นไปจะนับใหม่จาก 0</p>
+<p>จำนวนครั้งการันตีของอาวุธ · ชุดเกราะ · เครื่องประดับนับแยกกัน แต่แทงก์ · ดาเมจ · ซัพพอร์ตนับรวมกัน</p>
+<p><b>ไมล์สะสม</b>  ครั้งละ 1 แต้ม, 1000 แต้มได้ ตั๋วเลือกอุปกรณ์อมตะ</p>
+<h2>ระดับเดียวกันมีโอกาสเท่ากันหมด</h2>
+<div class="gap"></div>
+<p><b>อัตรารายตัว</b> (พื้นฐาน)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  กำไล   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  เข็มขัด   20%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  กำไล   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  เข็มขัด   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  กำไล   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  เข็มขัด   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  กำไล   4%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  เข็มขัด   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  กำไล   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  เข็มขัด   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  กำไล   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  เข็มขัด   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  กำไล   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  เข็มขัด   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  กำไล   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  เข็มขัด   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">อัตราแสดงแบบปัดเศษทศนิยม ผลการอัญเชิญตัดสินที่เซิร์ฟเวอร์</span></p>
+<div class="gap"></div>
+<h2>อัตราอัญเชิญอาวุธสายดาเมจ</h2>
+<p><b>อัตราตามระดับ</b>  (อัตราพื้นฐาน / ค่าเฉลี่ยจริงรวมการันตี)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>การันตี</b>  หากไม่ได้ตำนานขึ้นไปใน 79 ครั้ง ครั้งที่ 80 จะได้ตำนานแน่นอน เมื่อได้ตำนานขึ้นไปจะนับใหม่จาก 0</p>
+<p>จำนวนครั้งการันตีของอาวุธ · ชุดเกราะ · เครื่องประดับนับแยกกัน แต่แทงก์ · ดาเมจ · ซัพพอร์ตนับรวมกัน</p>
+<p><b>ไมล์สะสม</b>  ครั้งละ 1 แต้ม, 1000 แต้มได้ ตั๋วเลือกอุปกรณ์อมตะ</p>
+<h2>ระดับเดียวกันมีโอกาสเท่ากันหมด</h2>
+<div class="gap"></div>
+<p><b>อัตรารายตัว</b> (พื้นฐาน)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  มีดสั้น   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  หน้าไม้   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ธนู   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ไม้เท้า   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  คทา   8%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  มีดสั้น   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  หน้าไม้   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  ธนู   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  ไม้เท้า   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  คทา   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  มีดสั้น   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  หน้าไม้   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ธนู   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ไม้เท้า   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  คทา   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  มีดสั้น   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  หน้าไม้   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ธนู   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ไม้เท้า   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  คทา   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  มีดสั้น   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  หน้าไม้   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ธนู   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ไม้เท้า   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  คทา   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  มีดสั้น   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  หน้าไม้   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ธนู   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ไม้เท้า   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  คทา   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  มีดสั้น   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  หน้าไม้   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ธนู   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ไม้เท้า   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  คทา   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  มีดสั้น   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  หน้าไม้   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ธนู   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ไม้เท้า   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  คทา   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">อัตราแสดงแบบปัดเศษทศนิยม ผลการอัญเชิญตัดสินที่เซิร์ฟเวอร์</span></p>
+<div class="gap"></div>
+<h2>อัตราอัญเชิญชุดเกราะสายดาเมจ</h2>
+<p><b>อัตราตามระดับ</b>  (อัตราพื้นฐาน / ค่าเฉลี่ยจริงรวมการันตี)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>การันตี</b>  หากไม่ได้ตำนานขึ้นไปใน 79 ครั้ง ครั้งที่ 80 จะได้ตำนานแน่นอน เมื่อได้ตำนานขึ้นไปจะนับใหม่จาก 0</p>
+<p>จำนวนครั้งการันตีของอาวุธ · ชุดเกราะ · เครื่องประดับนับแยกกัน แต่แทงก์ · ดาเมจ · ซัพพอร์ตนับรวมกัน</p>
+<p><b>ไมล์สะสม</b>  ครั้งละ 1 แต้ม, 1000 แต้มได้ ตั๋วเลือกอุปกรณ์อมตะ</p>
+<h2>ระดับเดียวกันมีโอกาสเท่ากันหมด</h2>
+<div class="gap"></div>
+<p><b>อัตรารายตัว</b> (พื้นฐาน)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ชุดเงา   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  โค้ทนักล่า   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ชุดสายลม   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ชุดคลุมดวงดาว   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ชุดคลุมชาแมน   8%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  ชุดเงา   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  โค้ทนักล่า   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  ชุดสายลม   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  ชุดคลุมดวงดาว   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  ชุดคลุมชาแมน   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ชุดเงา   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  โค้ทนักล่า   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ชุดสายลม   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ชุดคลุมดวงดาว   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ชุดคลุมชาแมน   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ชุดเงา   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  โค้ทนักล่า   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ชุดสายลม   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ชุดคลุมดวงดาว   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ชุดคลุมชาแมน   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ชุดเงา   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  โค้ทนักล่า   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ชุดสายลม   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ชุดคลุมดวงดาว   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ชุดคลุมชาแมน   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ชุดเงา   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  โค้ทนักล่า   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ชุดสายลม   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ชุดคลุมดวงดาว   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ชุดคลุมชาแมน   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ชุดเงา   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  โค้ทนักล่า   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ชุดสายลม   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ชุดคลุมดวงดาว   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ชุดคลุมชาแมน   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ชุดเงา   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  โค้ทนักล่า   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ชุดสายลม   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ชุดคลุมดวงดาว   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ชุดคลุมชาแมน   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">อัตราแสดงแบบปัดเศษทศนิยม ผลการอัญเชิญตัดสินที่เซิร์ฟเวอร์</span></p>
+<div class="gap"></div>
+<h2>อัตราอัญเชิญเครื่องประดับสายดาเมจ</h2>
+<p><b>อัตราตามระดับ</b>  (อัตราพื้นฐาน / ค่าเฉลี่ยจริงรวมการันตี)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>การันตี</b>  หากไม่ได้ตำนานขึ้นไปใน 99 ครั้ง ครั้งที่ 100 จะได้ตำนานแน่นอน เมื่อได้ตำนานขึ้นไปจะนับใหม่จาก 0</p>
+<p>จำนวนครั้งการันตีของอาวุธ · ชุดเกราะ · เครื่องประดับนับแยกกัน แต่แทงก์ · ดาเมจ · ซัพพอร์ตนับรวมกัน</p>
+<p><b>ไมล์สะสม</b>  ครั้งละ 1 แต้ม, 1000 แต้มได้ ตั๋วเลือกอุปกรณ์อมตะ</p>
+<h2>ระดับเดียวกันมีโอกาสเท่ากันหมด</h2>
+<div class="gap"></div>
+<p><b>อัตรารายตัว</b> (พื้นฐาน)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  แหวน   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  สร้อยคอ   20%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  แหวน   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  สร้อยคอ   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  แหวน   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  สร้อยคอ   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  แหวน   4%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  สร้อยคอ   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  แหวน   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  สร้อยคอ   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  แหวน   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  สร้อยคอ   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  แหวน   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  สร้อยคอ   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  แหวน   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  สร้อยคอ   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">อัตราแสดงแบบปัดเศษทศนิยม ผลการอัญเชิญตัดสินที่เซิร์ฟเวอร์</span></p>
+<div class="gap"></div>
+<h2>อัตราอัญเชิญอาวุธสายซัพพอร์ต</h2>
+<p><b>อัตราตามระดับ</b>  (อัตราพื้นฐาน / ค่าเฉลี่ยจริงรวมการันตี)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>การันตี</b>  หากไม่ได้ตำนานขึ้นไปใน 79 ครั้ง ครั้งที่ 80 จะได้ตำนานแน่นอน เมื่อได้ตำนานขึ้นไปจะนับใหม่จาก 0</p>
+<p>จำนวนครั้งการันตีของอาวุธ · ชุดเกราะ · เครื่องประดับนับแยกกัน แต่แทงก์ · ดาเมจ · ซัพพอร์ตนับรวมกัน</p>
+<p><b>ไมล์สะสม</b>  ครั้งละ 1 แต้ม, 1000 แต้มได้ ตั๋วเลือกอุปกรณ์อมตะ</p>
+<h2>ระดับเดียวกันมีโอกาสเท่ากันหมด</h2>
+<div class="gap"></div>
+<p><b>อัตรารายตัว</b> (พื้นฐาน)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  คัมภีร์ศักดิ์สิทธิ์   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ลูกแก้ว   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  พิณ   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  น้ำยา   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ดอกไม้   8%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  คัมภีร์ศักดิ์สิทธิ์   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  ลูกแก้ว   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  พิณ   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  น้ำยา   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  ดอกไม้   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  คัมภีร์ศักดิ์สิทธิ์   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ลูกแก้ว   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  พิณ   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  น้ำยา   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ดอกไม้   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  คัมภีร์ศักดิ์สิทธิ์   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ลูกแก้ว   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  พิณ   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  น้ำยา   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ดอกไม้   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  คัมภีร์ศักดิ์สิทธิ์   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ลูกแก้ว   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  พิณ   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  น้ำยา   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ดอกไม้   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  คัมภีร์ศักดิ์สิทธิ์   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ลูกแก้ว   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  พิณ   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  น้ำยา   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ดอกไม้   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  คัมภีร์ศักดิ์สิทธิ์   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ลูกแก้ว   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  พิณ   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  น้ำยา   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ดอกไม้   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  คัมภีร์ศักดิ์สิทธิ์   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ลูกแก้ว   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  พิณ   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  น้ำยา   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ดอกไม้   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">อัตราแสดงแบบปัดเศษทศนิยม ผลการอัญเชิญตัดสินที่เซิร์ฟเวอร์</span></p>
+<div class="gap"></div>
+<h2>อัตราอัญเชิญชุดเกราะสายซัพพอร์ต</h2>
+<p><b>อัตราตามระดับ</b>  (อัตราพื้นฐาน / ค่าเฉลี่ยจริงรวมการันตี)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>การันตี</b>  หากไม่ได้ตำนานขึ้นไปใน 79 ครั้ง ครั้งที่ 80 จะได้ตำนานแน่นอน เมื่อได้ตำนานขึ้นไปจะนับใหม่จาก 0</p>
+<p>จำนวนครั้งการันตีของอาวุธ · ชุดเกราะ · เครื่องประดับนับแยกกัน แต่แทงก์ · ดาเมจ · ซัพพอร์ตนับรวมกัน</p>
+<p><b>ไมล์สะสม</b>  ครั้งละ 1 แต้ม, 1000 แต้มได้ ตั๋วเลือกอุปกรณ์อมตะ</p>
+<h2>ระดับเดียวกันมีโอกาสเท่ากันหมด</h2>
+<div class="gap"></div>
+<p><b>อัตรารายตัว</b> (พื้นฐาน)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ชุดนักบวช   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  เสื้อกาวน์ฮีลเลอร์   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ชุดทักซิโด้   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  เสื้อกาวน์แล็บ   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ชุดกลีบดอกไม้   8%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  ชุดนักบวช   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  เสื้อกาวน์ฮีลเลอร์   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  ชุดทักซิโด้   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  เสื้อกาวน์แล็บ   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  ชุดกลีบดอกไม้   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ชุดนักบวช   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  เสื้อกาวน์ฮีลเลอร์   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ชุดทักซิโด้   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  เสื้อกาวน์แล็บ   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ชุดกลีบดอกไม้   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ชุดนักบวช   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  เสื้อกาวน์ฮีลเลอร์   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ชุดทักซิโด้   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  เสื้อกาวน์แล็บ   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ชุดกลีบดอกไม้   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ชุดนักบวช   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  เสื้อกาวน์ฮีลเลอร์   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ชุดทักซิโด้   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  เสื้อกาวน์แล็บ   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ชุดกลีบดอกไม้   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ชุดนักบวช   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  เสื้อกาวน์ฮีลเลอร์   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ชุดทักซิโด้   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  เสื้อกาวน์แล็บ   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ชุดกลีบดอกไม้   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ชุดนักบวช   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  เสื้อกาวน์ฮีลเลอร์   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ชุดทักซิโด้   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  เสื้อกาวน์แล็บ   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ชุดกลีบดอกไม้   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ชุดนักบวช   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  เสื้อกาวน์ฮีลเลอร์   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ชุดทักซิโด้   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  เสื้อกาวน์แล็บ   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ชุดกลีบดอกไม้   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">อัตราแสดงแบบปัดเศษทศนิยม ผลการอัญเชิญตัดสินที่เซิร์ฟเวอร์</span></p>
+<div class="gap"></div>
+<h2>อัตราอัญเชิญเครื่องประดับสายซัพพอร์ต</h2>
+<p><b>อัตราตามระดับ</b>  (อัตราพื้นฐาน / ค่าเฉลี่ยจริงรวมการันตี)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>การันตี</b>  หากไม่ได้ตำนานขึ้นไปใน 99 ครั้ง ครั้งที่ 100 จะได้ตำนานแน่นอน เมื่อได้ตำนานขึ้นไปจะนับใหม่จาก 0</p>
+<p>จำนวนครั้งการันตีของอาวุธ · ชุดเกราะ · เครื่องประดับนับแยกกัน แต่แทงก์ · ดาเมจ · ซัพพอร์ตนับรวมกัน</p>
+<p><b>ไมล์สะสม</b>  ครั้งละ 1 แต้ม, 1000 แต้มได้ ตั๋วเลือกอุปกรณ์อมตะ</p>
+<h2>ระดับเดียวกันมีโอกาสเท่ากันหมด</h2>
+<div class="gap"></div>
+<p><b>อัตรารายตัว</b> (พื้นฐาน)</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  ต่างหู   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">ธรรมดา</span>  เข็มกลัด   20%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  ต่างหู   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">ดี</span>  เข็มกลัด   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  ต่างหู   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">หายาก</span>  เข็มกลัด   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  ต่างหู   4%</p>
+<p>  <span class="c" style="--c:#a463ff">มหากาพย์</span>  เข็มกลัด   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  ต่างหู   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">ตำนาน</span>  เข็มกลัด   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  ต่างหู   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">เทพ</span>  เข็มกลัด   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  ต่างหู   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">เหนือเทพ</span>  เข็มกลัด   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  ต่างหู   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">อมตะ</span>  เข็มกลัด   0.025%</p>
 <div class="gap"></div>
 <p><span class="s">อัตราแสดงแบบปัดเศษทศนิยม ผลการอัญเชิญตัดสินที่เซิร์ฟเวอร์</span></p>
 <div class="gap"></div>
@@ -505,6 +933,6 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <p><span class="s">อัตราแสดงแบบปัดเศษทศนิยม ผลการอัญเชิญตัดสินที่เซิร์ฟเวอร์</span></p>
 </main>
-<footer>มองเกิลทาวเวอร์ · อัปเดต 2026-12-14</footer>
+<footer>มองเกิลทาวเวอร์ · อัปเดต 2026-12-29</footer>
 </body>
 </html>

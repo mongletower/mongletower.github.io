@@ -4,8 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>확률 정보 · 몽글몽글 만층탑</title>
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" hreflang="ko" href="../ko/odds.html">
 <link rel="alternate" hreflang="en" href="../en/odds.html">
 <link rel="alternate" hreflang="ja" href="../ja/odds.html">
@@ -18,6 +16,8 @@
 <link rel="alternate" hreflang="pt-BR" href="../pt/odds.html">
 <link rel="alternate" hreflang="de" href="../de/odds.html">
 <link rel="alternate" hreflang="fr" href="../fr/odds.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 :root{--bg:#fbf7ff;--card:#fff;--ink:#3a2a4a;--sub:#7d6c8e;--pink:#e0559a;--line:#eadff3}
 *{box-sizing:border-box}
@@ -36,7 +36,6 @@ main{max-width:880px;margin:16px auto;padding:22px 24px;background:var(--card);b
 h1{font-size:24px;line-height:1.35;margin:0 0 8px;color:var(--pink)}
 h2{font-size:18px;margin:14px 0 4px}
 p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
-html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 p.li{padding-left:1.1em;text-indent:-1.1em}
 .gap{height:10px}
 .c{color:var(--c);color:color-mix(in srgb,var(--c) 70%,#2a1240)}
@@ -45,6 +44,7 @@ p.li{padding-left:1.1em;text-indent:-1.1em}
 a{color:#7a3fbf}
 footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-size:13px}
 @media (max-width:520px){main{margin:10px 8px;padding:16px}h1{font-size:21px}}
+html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 </style>
 </head>
 <body>
@@ -61,7 +61,7 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <h2>장비 소환</h2>
 <p><span class="c" style="--c:#ffc94d">불멸 0.05%</span>  <span class="c" style="--c:#22d3b0">초월 0.25%</span>  <span class="c" style="--c:#ff4058">신화 0.9%</span>  <span class="c" style="--c:#ffb51e">전설 2.5%</span>  <span class="c" style="--c:#a463ff">영웅 8%</span>  <span class="c" style="--c:#4f95ff">희귀 17%</span>  <span class="c" style="--c:#62c94a">고급 31.3%</span>  <span class="c" style="--c:#a9a3b8">일반 40%</span></p>
-<p>전설 이상이 안 나오면 80회째에 전설</p>
+<p>전설 이상이 안 나오면 무기 · 방어구는 80회째, 장신구는 100회째에 전설</p>
 <div class="gap"></div>
 <h2>캐릭터 소환</h2>
 <p><span class="c" style="--c:#ffb51e">전설 2%</span>  <span class="c" style="--c:#a463ff">영웅 8%</span>  <span class="c" style="--c:#4f95ff">희귀 15%</span>  <span class="c" style="--c:#62c94a">고급 30%</span>  <span class="c" style="--c:#a9a3b8">일반 45%</span></p>
@@ -82,20 +82,72 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p><span class="c" style="--c:#ffc94d">불멸 0.05%</span>  <span class="c" style="--c:#22d3b0">초월 0.25%</span>  <span class="c" style="--c:#ff4058">신화 0.9%</span>  <span class="c" style="--c:#ffb51e">전설 2.5%</span>  <span class="c" style="--c:#a463ff">영웅 8%</span>  <span class="c" style="--c:#4f95ff">희귀 17%</span>  <span class="c" style="--c:#62c94a">고급 31.3%</span>  <span class="c" style="--c:#a9a3b8">일반 40%</span></p>
 <div class="gap"></div>
 <h2>장비 합성</h2>
-<p>같은 등급 장비를 모아 한 등급 위 장비 1개를 만들어요 (종류는 랜덤).</p>
-<p>실패하면 넣은 장비의 절반(내림)을 돌려받고, 그 등급의 다음 성공 확률이 올라가요.</p>
+<p>등급과 부위가 같은 장비를 모아 한 등급 위 장비 1개를 만들어요.</p>
+<p>나오는 종류는 넣은 장비 가운데 하나예요. 5개 중 3개가 같은 종류면 그 종류가 나올 확률은 60%예요.</p>
+<p>실패하면 넣은 장비의 절반(내림)을 많이 넣은 종류부터 돌려받고, 다음 성공 확률이 올라가요. 무기 · 방어구 · 장신구는 따로 올라가요.</p>
 <div class="gap"></div>
-<p><span class="c" style="--c:#a9a3b8">일반</span> 3개 &gt; <span class="c" style="--c:#62c94a">고급</span>  성공 100% (실패 1번마다 +10%, 지금 100%)</p>
-<p><span class="c" style="--c:#62c94a">고급</span> 3개 &gt; <span class="c" style="--c:#4f95ff">희귀</span>  성공 70% (실패 1번마다 +10%, 지금 70%)</p>
-<p><span class="c" style="--c:#4f95ff">희귀</span> 4개 &gt; <span class="c" style="--c:#a463ff">영웅</span>  성공 50% (실패 1번마다 +10%, 지금 50%) · 정수 8 · 결정 0</p>
-<p><span class="c" style="--c:#a463ff">영웅</span> 5개 &gt; <span class="c" style="--c:#ffb51e">전설</span>  성공 30% (실패 1번마다 +10%, 지금 30%) · 정수 23 · 결정 38</p>
-<p><span class="c" style="--c:#ffb51e">전설</span> 5개 &gt; <span class="c" style="--c:#ff4058">신화</span>  성공 30% (실패 1번마다 +10%, 지금 30%) · 정수 38 · 결정 150</p>
-<p><span class="c" style="--c:#ff4058">신화</span> 5개 &gt; <span class="c" style="--c:#22d3b0">초월</span>  성공 25% (실패 1번마다 +10%, 지금 25%) · 정수 113 · 결정 450</p>
-<p><span class="c" style="--c:#22d3b0">초월</span> 5개 &gt; <span class="c" style="--c:#ffc94d">불멸</span>  성공 20% (실패 1번마다 +10%, 지금 20%) · 정수 300 · 결정 1.13K</p>
+<p><span class="c" style="--c:#a9a3b8">일반</span> 3개 &gt; <span class="c" style="--c:#62c94a">고급</span>  성공 100%</p>
+<p><span class="c" style="--c:#62c94a">고급</span> 3개 &gt; <span class="c" style="--c:#4f95ff">희귀</span>  성공 70% (실패 1번마다 +30%)</p>
+<p><span class="c" style="--c:#4f95ff">희귀</span> 4개 &gt; <span class="c" style="--c:#a463ff">영웅</span>  성공 50% (실패 1번마다 +30%) · 정수 8 · 결정 0</p>
+<p><span class="c" style="--c:#a463ff">영웅</span> 5개 &gt; <span class="c" style="--c:#ffb51e">전설</span>  성공 30% (실패 1번마다 +30%) · 정수 23 · 결정 38</p>
+<p><span class="c" style="--c:#ffb51e">전설</span> 5개 &gt; <span class="c" style="--c:#ff4058">신화</span>  성공 30% (실패 1번마다 +30%) · 정수 38 · 결정 150</p>
+<p><span class="c" style="--c:#ff4058">신화</span> 5개 &gt; <span class="c" style="--c:#22d3b0">초월</span>  성공 25% (실패 1번마다 +30%) · 정수 113 · 결정 450</p>
+<p><span class="c" style="--c:#22d3b0">초월</span> 5개 &gt; <span class="c" style="--c:#ffc94d">불멸</span>  성공 20% (실패 1번마다 +30%) · 정수 300 · 결정 1.13K</p>
 <div class="gap"></div>
-<p>만들어지는 장비 부위: 무기 40% · 방어구 30% · 장신구 30%, 종류는 부위 안에서 같은 확률</p>
+<p>모두 합성은 잠근 장비와 큐브를 쓴 장비를 빼고, 같은 종류가 많은 것부터 모아 불멸까지 합성해요. 진화에 쓸 정수와 결정은 남겨 둬요.</p>
 <div class="gap"></div>
-<h2>캐릭터 소환 확률</h2>
+<h2>큐브</h2>
+<p>영웅 등급 이상 장비에 옵션 줄을 붙여요. 하급 1줄 · 중급 2줄 · 상급부터 3줄이에요.</p>
+<p>돌릴 때마다 잠그지 않은 줄이 새로 나와요. 어떤 줄이든 적힌 숫자만큼 전투력이 올라요.</p>
+<div class="gap"></div>
+<h2>등급이 오를 확률 (돌릴 때마다)</h2>
+<p><span class="c" style="--c:#9aa0a6">하급</span> &gt; <span class="c" style="--c:#3d8bfd">중급</span>  8% · 30번 안에 반드시 올라요</p>
+<p><span class="c" style="--c:#3d8bfd">중급</span> &gt; <span class="c" style="--c:#a54ee0">상급</span>  3% · 90번 안에 반드시 올라요</p>
+<p><span class="c" style="--c:#a54ee0">상급</span> &gt; <span class="c" style="--c:#f5a623">최상급</span>  0.8% · 300번 안에 반드시 올라요</p>
+<div class="gap"></div>
+<p><b>큐브 개수</b>  잠근 줄이 없으면 1개 · 1줄 잠그면 2개 · 2줄 잠그면 4개</p>
+<div class="gap"></div>
+<h2>한 줄이 얼마나 강하게 나오나</h2>
+<p><span class="c" style="--c:#9aa0a6">하급</span>  +1,000~2,000 100.0%</p>
+<p><span class="c" style="--c:#3d8bfd">중급</span>  +1,000~2,000 63.0% · +2,000~3,000 37.0%</p>
+<p><span class="c" style="--c:#a54ee0">상급</span>  +1,000~2,000 48.1% · +2,000~3,000 28.2% · +3,000~4,000 23.7%</p>
+<p><span class="c" style="--c:#f5a623">최상급</span>  +1,000~2,000 39.7% · +2,000~3,000 23.3% · +3,000~4,000 19.6% · +4,000~5,000 17.5%</p>
+<div class="gap"></div>
+<h2>줄의 종류 (줄마다)</h2>
+<p>공격력  10%  (공격력이 올라요)</p>
+<p>체력  10%  (체력이 올라요)</p>
+<p>공격력과 체력  10%  (공격력과 체력이 함께 올라요)</p>
+<p>보스에게 주는 피해  9%  (보스를 만나면 효과가 1.5배예요)</p>
+<p>특징 몬스터에게 주는 피해  9%  (특징이 있는 몬스터에게는 효과가 1.5배예요)</p>
+<p>스킬 피해  9%  (스킬이 더 강해져요)</p>
+<p>치명타 피해  9%  (치명타가 더 강해져요)</p>
+<p>기본 공격 피해  8%  (기본 공격이 더 강해져요)</p>
+<p>유리한 속성에게 주는 피해  8%  (유리한 속성을 만나면 더 강해져요)</p>
+<p>회복량과 보호막  6%  (회복량과 보호막이 커져요)</p>
+<p>받는 피해 감소  8%  (맞을 때 받는 피해가 줄어요)</p>
+<p>결투장에서 주는 피해  4%  (결투장에서는 효과가 2.5배예요)</p>
+<div class="gap"></div>
+<p><b>파티 버프 줄</b>  상급부터 줄마다 4% 확률로 위의 줄 대신 나와요 (여섯 가지가 같은 확률 · 전투력 +500~2,500). 같은 버프는 한 번만 걸리고, 결투장에서는 전투력만 올라요</p>
+<p>매의 눈  0.67%  (세 명 모두 치명타 확률 +10%)</p>
+<p>바람 신발  0.67%  (세 명 모두 공격 속도 +10%)</p>
+<p>거인의 심장  0.67%  (세 명 모두 최대 체력 +20%)</p>
+<p>강철 피부  0.67%  (세 명 모두 받는 피해 -10%)</p>
+<p>별의 지혜  0.67%  (세 명 모두 스킬 피해 +15%)</p>
+<p>빠른 모래시계  0.67%  (세 명 모두 쿨타임 -10%)</p>
+<div class="gap"></div>
+<h2>황금 도깨비</h2>
+<p>켜 두고 사냥하는 동안 5~15분마다 한 번 (평균 10분 · 배속이면 그만큼 빨리) · 하루 최대 10마리</p>
+<p>보스·벽 층, 무한 탑, 사원, 오프라인 보상에는 나오지 않아요</p>
+<p>체력은 그 층 몬스터와 같고 공격도 도망도 하지 않아요</p>
+<div class="gap"></div>
+<p>잡으면 받는 것</p>
+<p class="li">· 골드 100% (보스 5마리 몫)</p>
+<p class="li">· 재료는 하나씩 따로 굴려요: 강화석 60% · 속성석 50% · 세공석 40% · 정수 40% · 성장 열매 30% · 고대 파편 30% · 원소 결정 30%</p>
+<p>  (양은 그 층에서 20분 동안 사냥해 얻는 만큼)</p>
+<p class="li">· 보석 50개 5%</p>
+<p class="li">· 장비 1개 3% (<span class="c" style="--c:#ffb51e">전설 5%</span>  <span class="c" style="--c:#a463ff">영웅 25%</span>  <span class="c" style="--c:#4f95ff">희귀 70%</span>)</p>
+<div class="gap"></div>
+<h2>탱커 소환 확률</h2>
 <p><b>등급별 확률</b>  (기본 확률 / 천장 포함 실제 평균)</p>
 <p>  <span class="c" style="--c:#a9a3b8">일반</span>   45%   /   44.77%</p>
 <p>  <span class="c" style="--c:#62c94a">고급</span>   30%   /   29.85%</p>
@@ -103,40 +155,95 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p>  <span class="c" style="--c:#a463ff">영웅</span>   8%   /   7.96%</p>
 <p>  <span class="c" style="--c:#ffb51e">전설</span>   2%   /   2.5%</p>
 <div class="gap"></div>
-<p><b>천장</b>  79회 동안 전설 이상이 없으면 80회째는 전설 확정. 전설 이상이 나오면 다시 0부터</p>
+<p><b>천장</b>  79회 동안 전설 이상이 안 나오면 80회째는 꼭 전설이에요. 전설 이상이 나오면 다시 0부터 세요.</p>
+<p>천장 횟수는 탱커 · 딜러 · 서포터 소환이 함께 세요.</p>
 <p><b>마일리지</b>  1회 1점, 300점이면 전설 캐릭터 선택권</p>
 <p><b>같은 등급 안에서는 균등</b> · 이미 있는 캐릭터는 돌파 +1</p>
 <div class="gap"></div>
 <p><b>하나하나 확률</b> (기본)</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  루크   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  미나   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  토토   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  실비   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  루루   9%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  엘린   6%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  카야   6%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  바우   6%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  벨라   6%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  마린   6%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  아이비   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  이그니스   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  도담   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  아르테   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  나야   3%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  실피아   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  카엔   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  로카   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  세레나   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  시린   1.6%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  시엘   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  이프리아   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  테라   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  아르젠   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  녹스   0.4%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  루크 (수호자)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  바우 (수호자)   15%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  보리 (성기사)   15%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  이그니스 (광전사)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  두리 (도끼 전사)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  호야 (격투가)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  카엔 (광전사)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  모루 (도끼 전사)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  플로렌 (성기사)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  은비 (격투가)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  아르젠 (수호자)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  프리다 (광전사)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  그라니트 (도끼 전사)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  알드릭 (성기사)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  미르 (격투가)   0.4%</p>
 <div class="gap"></div>
 <p><span class="s">확률은 소수점 아래에서 반올림해 보여 줘요. 뽑기 결과는 서버에서 정해요.</span></p>
 <div class="gap"></div>
-<h2>장비 소환 확률</h2>
+<h2>딜러 소환 확률</h2>
+<p><b>등급별 확률</b>  (기본 확률 / 천장 포함 실제 평균)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>천장</b>  79회 동안 전설 이상이 안 나오면 80회째는 꼭 전설이에요. 전설 이상이 나오면 다시 0부터 세요.</p>
+<p>천장 횟수는 탱커 · 딜러 · 서포터 소환이 함께 세요.</p>
+<p><b>마일리지</b>  1회 1점, 300점이면 전설 캐릭터 선택권</p>
+<p><b>같은 등급 안에서는 균등</b> · 이미 있는 캐릭터는 돌파 +1</p>
+<div class="gap"></div>
+<p><b>하나하나 확률</b> (기본)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  토토 (사냥꾼)   22.5%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  미나 (마법사)   22.5%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  카야 (암살자)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  엘린 (명사수)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  마린 (마법사)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  나야 (암살자)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  아르테 (명사수)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  아이비 (주술사)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  로카 (사냥꾼)   4%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  시린 (주술사)   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  녹스 (암살자)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  해솔 (사냥꾼)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  시엘 (명사수)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  이프리아 (마법사)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  사하라 (주술사)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">확률은 소수점 아래에서 반올림해 보여 줘요. 뽑기 결과는 서버에서 정해요.</span></p>
+<div class="gap"></div>
+<h2>서포터 소환 확률</h2>
+<p><b>등급별 확률</b>  (기본 확률 / 천장 포함 실제 평균)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>천장</b>  79회 동안 전설 이상이 안 나오면 80회째는 꼭 전설이에요. 전설 이상이 나오면 다시 0부터 세요.</p>
+<p>천장 횟수는 탱커 · 딜러 · 서포터 소환이 함께 세요.</p>
+<p><b>마일리지</b>  1회 1점, 300점이면 전설 캐릭터 선택권</p>
+<p><b>같은 등급 안에서는 균등</b> · 이미 있는 캐릭터는 돌파 +1</p>
+<div class="gap"></div>
+<p><b>하나하나 확률</b> (기본)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  루루 (치유사)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  벨라 (축복사)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  멜로 (음유시인)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  보글 (연금술사)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  도담 (치유사)   7.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  데이지 (요정)   7.5%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  실피아 (축복사)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  칸타 (음유시인)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  세이지 (연금술사)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  초롱 (요정)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  테라 (축복사)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  피니아 (치유사)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  세이렌 (음유시인)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  엘릭시아 (연금술사)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  티타니아 (요정)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">확률은 소수점 아래에서 반올림해 보여 줘요. 뽑기 결과는 서버에서 정해요.</span></p>
+<div class="gap"></div>
+<h2>탱커 무기 소환 확률</h2>
 <p><b>등급별 확률</b>  (기본 확률 / 천장 포함 실제 평균)</p>
 <p>  <span class="c" style="--c:#a9a3b8">일반</span>   40%   /   39.92%</p>
 <p>  <span class="c" style="--c:#62c94a">고급</span>   31.3%   /   31.24%</p>
@@ -147,139 +254,460 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p>  <span class="c" style="--c:#22d3b0">초월</span>   0.25%   /   0.25%</p>
 <p>  <span class="c" style="--c:#ffc94d">불멸</span>   0.05%   /   0.05%</p>
 <div class="gap"></div>
-<p><b>천장</b>  79회 동안 전설 이상이 없으면 80회째는 전설 확정. 전설 이상이 나오면 다시 0부터</p>
+<p><b>천장</b>  79회 동안 전설 이상이 안 나오면 80회째는 꼭 전설이에요. 전설 이상이 나오면 다시 0부터 세요.</p>
+<p>천장 횟수는 무기 · 방어구 · 장신구를 따로 세고, 탱커 · 딜러 · 서포터는 함께 세요.</p>
 <p><b>마일리지</b>  1회 1점, 1000점이면 불멸 장비 선택권</p>
-<p><b>부위</b>  무기 40% · 방어구 30% · 장신구 30%  · 부위 안에서 종류는 균등</p>
+<h2>같은 등급 안에서는 모두 같은 확률</h2>
 <div class="gap"></div>
 <p><b>하나하나 확률</b> (기본)</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  일반 검   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  일반 대검   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  일반 단검   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  일반 표창   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  일반 활   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  일반 석궁   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  일반 스태프   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  일반 완드   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  일반 오브   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  일반 성서   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  일반 로브   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  일반 천갑옷   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  일반 체인메일   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  일반 반지   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  일반 목걸이   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">일반</span>  일반 팔찌   4%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  고급 검   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  고급 대검   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  고급 단검   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  고급 표창   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  고급 활   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  고급 석궁   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  고급 스태프   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  고급 완드   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  고급 오브   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  고급 성서   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  고급 로브   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  고급 천갑옷   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  고급 체인메일   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  고급 반지   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  고급 목걸이   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">고급</span>  고급 팔찌   3.13%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  희귀 검   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  희귀 대검   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  희귀 단검   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  희귀 표창   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  희귀 활   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  희귀 석궁   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  희귀 스태프   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  희귀 완드   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  희귀 오브   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  희귀 성서   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  희귀 로브   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  희귀 천갑옷   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  희귀 체인메일   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  희귀 반지   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  희귀 목걸이   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">희귀</span>  희귀 팔찌   1.7%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  영웅 검   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  영웅 대검   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  영웅 단검   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  영웅 표창   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  영웅 활   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  영웅 석궁   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  영웅 스태프   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  영웅 완드   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  영웅 오브   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  영웅 성서   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  영웅 로브   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  영웅 천갑옷   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  영웅 체인메일   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  영웅 반지   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  영웅 목걸이   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">영웅</span>  영웅 팔찌   0.8%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  전설 검   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  전설 대검   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  전설 단검   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  전설 표창   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  전설 활   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  전설 석궁   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  전설 스태프   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  전설 완드   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  전설 오브   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  전설 성서   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  전설 로브   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  전설 천갑옷   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  전설 체인메일   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  전설 반지   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  전설 목걸이   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">전설</span>  전설 팔찌   0.25%</p>
-<p>  <span class="c" style="--c:#ff4058">신화</span>  신화 검   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">신화</span>  신화 대검   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">신화</span>  신화 단검   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">신화</span>  신화 표창   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">신화</span>  신화 활   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">신화</span>  신화 석궁   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">신화</span>  신화 스태프   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">신화</span>  신화 완드   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">신화</span>  신화 오브   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">신화</span>  신화 성서   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">신화</span>  신화 로브   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">신화</span>  신화 천갑옷   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">신화</span>  신화 체인메일   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">신화</span>  신화 반지   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">신화</span>  신화 목걸이   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">신화</span>  신화 팔찌   0.09%</p>
-<p>  <span class="c" style="--c:#22d3b0">초월</span>  초월 검   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">초월</span>  초월 대검   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">초월</span>  초월 단검   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">초월</span>  초월 표창   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">초월</span>  초월 활   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">초월</span>  초월 석궁   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">초월</span>  초월 스태프   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">초월</span>  초월 완드   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">초월</span>  초월 오브   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">초월</span>  초월 성서   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">초월</span>  초월 로브   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">초월</span>  초월 천갑옷   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">초월</span>  초월 체인메일   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">초월</span>  초월 반지   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">초월</span>  초월 목걸이   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">초월</span>  초월 팔찌   0.025%</p>
-<p>  <span class="c" style="--c:#ffc94d">불멸</span>  불멸 검   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">불멸</span>  불멸 대검   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">불멸</span>  불멸 단검   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">불멸</span>  불멸 표창   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">불멸</span>  불멸 활   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">불멸</span>  불멸 석궁   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">불멸</span>  불멸 스태프   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">불멸</span>  불멸 완드   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">불멸</span>  불멸 오브   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">불멸</span>  불멸 성서   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">불멸</span>  불멸 로브   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">불멸</span>  불멸 천갑옷   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">불멸</span>  불멸 체인메일   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">불멸</span>  불멸 반지   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">불멸</span>  불멸 목걸이   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">불멸</span>  불멸 팔찌   0.005%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  검   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  대검   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  도끼   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  방패   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  건틀릿   8%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  검   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  대검   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  도끼   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  방패   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  건틀릿   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  검   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  대검   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  도끼   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  방패   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  건틀릿   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  검   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  대검   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  도끼   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  방패   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  건틀릿   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  검   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  대검   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  도끼   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  방패   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  건틀릿   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  검   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  대검   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  도끼   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  방패   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  건틀릿   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  검   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  대검   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  도끼   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  방패   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  건틀릿   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  검   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  대검   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  도끼   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  방패   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  건틀릿   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">확률은 소수점 아래에서 반올림해 보여 줘요. 뽑기 결과는 서버에서 정해요.</span></p>
+<div class="gap"></div>
+<h2>탱커 방어구 소환 확률</h2>
+<p><b>등급별 확률</b>  (기본 확률 / 천장 포함 실제 평균)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>천장</b>  79회 동안 전설 이상이 안 나오면 80회째는 꼭 전설이에요. 전설 이상이 나오면 다시 0부터 세요.</p>
+<p>천장 횟수는 무기 · 방어구 · 장신구를 따로 세고, 탱커 · 딜러 · 서포터는 함께 세요.</p>
+<p><b>마일리지</b>  1회 1점, 1000점이면 불멸 장비 선택권</p>
+<h2>같은 등급 안에서는 모두 같은 확률</h2>
+<div class="gap"></div>
+<p><b>하나하나 확률</b> (기본)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  판금 갑옷   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  털가죽 갑옷   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  드워프 중갑   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  성기사 갑옷   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  도복   8%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  판금 갑옷   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  털가죽 갑옷   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  드워프 중갑   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  성기사 갑옷   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  도복   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  판금 갑옷   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  털가죽 갑옷   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  드워프 중갑   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  성기사 갑옷   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  도복   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  판금 갑옷   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  털가죽 갑옷   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  드워프 중갑   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  성기사 갑옷   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  도복   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  판금 갑옷   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  털가죽 갑옷   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  드워프 중갑   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  성기사 갑옷   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  도복   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  판금 갑옷   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  털가죽 갑옷   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  드워프 중갑   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  성기사 갑옷   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  도복   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  판금 갑옷   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  털가죽 갑옷   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  드워프 중갑   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  성기사 갑옷   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  도복   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  판금 갑옷   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  털가죽 갑옷   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  드워프 중갑   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  성기사 갑옷   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  도복   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">확률은 소수점 아래에서 반올림해 보여 줘요. 뽑기 결과는 서버에서 정해요.</span></p>
+<div class="gap"></div>
+<h2>탱커 장신구 소환 확률</h2>
+<p><b>등급별 확률</b>  (기본 확률 / 천장 포함 실제 평균)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>천장</b>  99회 동안 전설 이상이 안 나오면 100회째는 꼭 전설이에요. 전설 이상이 나오면 다시 0부터 세요.</p>
+<p>천장 횟수는 무기 · 방어구 · 장신구를 따로 세고, 탱커 · 딜러 · 서포터는 함께 세요.</p>
+<p><b>마일리지</b>  1회 1점, 1000점이면 불멸 장비 선택권</p>
+<h2>같은 등급 안에서는 모두 같은 확률</h2>
+<div class="gap"></div>
+<p><b>하나하나 확률</b> (기본)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  팔찌   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  허리띠   20%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  팔찌   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  허리띠   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  팔찌   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  허리띠   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  팔찌   4%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  허리띠   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  팔찌   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  허리띠   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  팔찌   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  허리띠   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  팔찌   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  허리띠   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  팔찌   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  허리띠   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">확률은 소수점 아래에서 반올림해 보여 줘요. 뽑기 결과는 서버에서 정해요.</span></p>
+<div class="gap"></div>
+<h2>딜러 무기 소환 확률</h2>
+<p><b>등급별 확률</b>  (기본 확률 / 천장 포함 실제 평균)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>천장</b>  79회 동안 전설 이상이 안 나오면 80회째는 꼭 전설이에요. 전설 이상이 나오면 다시 0부터 세요.</p>
+<p>천장 횟수는 무기 · 방어구 · 장신구를 따로 세고, 탱커 · 딜러 · 서포터는 함께 세요.</p>
+<p><b>마일리지</b>  1회 1점, 1000점이면 불멸 장비 선택권</p>
+<h2>같은 등급 안에서는 모두 같은 확률</h2>
+<div class="gap"></div>
+<p><b>하나하나 확률</b> (기본)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  단검   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  석궁   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  활   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  스태프   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  완드   8%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  단검   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  석궁   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  활   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  스태프   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  완드   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  단검   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  석궁   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  활   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  스태프   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  완드   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  단검   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  석궁   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  활   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  스태프   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  완드   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  단검   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  석궁   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  활   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  스태프   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  완드   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  단검   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  석궁   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  활   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  스태프   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  완드   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  단검   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  석궁   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  활   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  스태프   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  완드   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  단검   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  석궁   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  활   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  스태프   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  완드   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">확률은 소수점 아래에서 반올림해 보여 줘요. 뽑기 결과는 서버에서 정해요.</span></p>
+<div class="gap"></div>
+<h2>딜러 방어구 소환 확률</h2>
+<p><b>등급별 확률</b>  (기본 확률 / 천장 포함 실제 평균)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>천장</b>  79회 동안 전설 이상이 안 나오면 80회째는 꼭 전설이에요. 전설 이상이 나오면 다시 0부터 세요.</p>
+<p>천장 횟수는 무기 · 방어구 · 장신구를 따로 세고, 탱커 · 딜러 · 서포터는 함께 세요.</p>
+<p><b>마일리지</b>  1회 1점, 1000점이면 불멸 장비 선택권</p>
+<h2>같은 등급 안에서는 모두 같은 확률</h2>
+<div class="gap"></div>
+<p><b>하나하나 확률</b> (기본)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  그림자 옷   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  사냥 외투   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  바람 옷   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  별 로브   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  주술 도포   8%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  그림자 옷   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  사냥 외투   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  바람 옷   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  별 로브   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  주술 도포   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  그림자 옷   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  사냥 외투   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  바람 옷   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  별 로브   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  주술 도포   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  그림자 옷   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  사냥 외투   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  바람 옷   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  별 로브   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  주술 도포   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  그림자 옷   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  사냥 외투   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  바람 옷   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  별 로브   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  주술 도포   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  그림자 옷   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  사냥 외투   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  바람 옷   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  별 로브   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  주술 도포   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  그림자 옷   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  사냥 외투   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  바람 옷   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  별 로브   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  주술 도포   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  그림자 옷   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  사냥 외투   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  바람 옷   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  별 로브   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  주술 도포   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">확률은 소수점 아래에서 반올림해 보여 줘요. 뽑기 결과는 서버에서 정해요.</span></p>
+<div class="gap"></div>
+<h2>딜러 장신구 소환 확률</h2>
+<p><b>등급별 확률</b>  (기본 확률 / 천장 포함 실제 평균)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>천장</b>  99회 동안 전설 이상이 안 나오면 100회째는 꼭 전설이에요. 전설 이상이 나오면 다시 0부터 세요.</p>
+<p>천장 횟수는 무기 · 방어구 · 장신구를 따로 세고, 탱커 · 딜러 · 서포터는 함께 세요.</p>
+<p><b>마일리지</b>  1회 1점, 1000점이면 불멸 장비 선택권</p>
+<h2>같은 등급 안에서는 모두 같은 확률</h2>
+<div class="gap"></div>
+<p><b>하나하나 확률</b> (기본)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  반지   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  목걸이   20%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  반지   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  목걸이   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  반지   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  목걸이   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  반지   4%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  목걸이   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  반지   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  목걸이   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  반지   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  목걸이   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  반지   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  목걸이   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  반지   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  목걸이   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">확률은 소수점 아래에서 반올림해 보여 줘요. 뽑기 결과는 서버에서 정해요.</span></p>
+<div class="gap"></div>
+<h2>서포터 무기 소환 확률</h2>
+<p><b>등급별 확률</b>  (기본 확률 / 천장 포함 실제 평균)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>천장</b>  79회 동안 전설 이상이 안 나오면 80회째는 꼭 전설이에요. 전설 이상이 나오면 다시 0부터 세요.</p>
+<p>천장 횟수는 무기 · 방어구 · 장신구를 따로 세고, 탱커 · 딜러 · 서포터는 함께 세요.</p>
+<p><b>마일리지</b>  1회 1점, 1000점이면 불멸 장비 선택권</p>
+<h2>같은 등급 안에서는 모두 같은 확률</h2>
+<div class="gap"></div>
+<p><b>하나하나 확률</b> (기본)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  성서   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  오브   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  하프   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  물약   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  꽃   8%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  성서   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  오브   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  하프   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  물약   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  꽃   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  성서   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  오브   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  하프   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  물약   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  꽃   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  성서   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  오브   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  하프   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  물약   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  꽃   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  성서   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  오브   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  하프   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  물약   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  꽃   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  성서   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  오브   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  하프   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  물약   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  꽃   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  성서   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  오브   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  하프   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  물약   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  꽃   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  성서   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  오브   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  하프   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  물약   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  꽃   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">확률은 소수점 아래에서 반올림해 보여 줘요. 뽑기 결과는 서버에서 정해요.</span></p>
+<div class="gap"></div>
+<h2>서포터 방어구 소환 확률</h2>
+<p><b>등급별 확률</b>  (기본 확률 / 천장 포함 실제 평균)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>천장</b>  79회 동안 전설 이상이 안 나오면 80회째는 꼭 전설이에요. 전설 이상이 나오면 다시 0부터 세요.</p>
+<p>천장 횟수는 무기 · 방어구 · 장신구를 따로 세고, 탱커 · 딜러 · 서포터는 함께 세요.</p>
+<p><b>마일리지</b>  1회 1점, 1000점이면 불멸 장비 선택권</p>
+<h2>같은 등급 안에서는 모두 같은 확률</h2>
+<div class="gap"></div>
+<p><b>하나하나 확률</b> (기본)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  사제복   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  치유사 가운   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  연미복   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  연구 가운   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  꽃잎 옷   8%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  사제복   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  치유사 가운   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  연미복   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  연구 가운   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  꽃잎 옷   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  사제복   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  치유사 가운   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  연미복   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  연구 가운   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  꽃잎 옷   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  사제복   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  치유사 가운   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  연미복   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  연구 가운   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  꽃잎 옷   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  사제복   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  치유사 가운   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  연미복   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  연구 가운   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  꽃잎 옷   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  사제복   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  치유사 가운   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  연미복   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  연구 가운   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  꽃잎 옷   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  사제복   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  치유사 가운   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  연미복   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  연구 가운   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  꽃잎 옷   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  사제복   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  치유사 가운   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  연미복   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  연구 가운   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  꽃잎 옷   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">확률은 소수점 아래에서 반올림해 보여 줘요. 뽑기 결과는 서버에서 정해요.</span></p>
+<div class="gap"></div>
+<h2>서포터 장신구 소환 확률</h2>
+<p><b>등급별 확률</b>  (기본 확률 / 천장 포함 실제 평균)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>천장</b>  99회 동안 전설 이상이 안 나오면 100회째는 꼭 전설이에요. 전설 이상이 나오면 다시 0부터 세요.</p>
+<p>천장 횟수는 무기 · 방어구 · 장신구를 따로 세고, 탱커 · 딜러 · 서포터는 함께 세요.</p>
+<p><b>마일리지</b>  1회 1점, 1000점이면 불멸 장비 선택권</p>
+<h2>같은 등급 안에서는 모두 같은 확률</h2>
+<div class="gap"></div>
+<p><b>하나하나 확률</b> (기본)</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  귀걸이   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">일반</span>  브로치   20%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  귀걸이   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">고급</span>  브로치   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  귀걸이   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">희귀</span>  브로치   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  귀걸이   4%</p>
+<p>  <span class="c" style="--c:#a463ff">영웅</span>  브로치   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  귀걸이   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">전설</span>  브로치   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  귀걸이   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">신화</span>  브로치   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  귀걸이   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">초월</span>  브로치   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  귀걸이   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">불멸</span>  브로치   0.025%</p>
 <div class="gap"></div>
 <p><span class="s">확률은 소수점 아래에서 반올림해 보여 줘요. 뽑기 결과는 서버에서 정해요.</span></p>
 <div class="gap"></div>
@@ -505,6 +933,6 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <p><span class="s">확률은 소수점 아래에서 반올림해 보여 줘요. 뽑기 결과는 서버에서 정해요.</span></p>
 </main>
-<footer>몽글몽글 만층탑 · 업데이트 2026-12-14</footer>
+<footer>몽글몽글 만층탑 · 업데이트 2026-12-29</footer>
 </body>
 </html>

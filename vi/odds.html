@@ -4,8 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Thông tin tỉ lệ · Mongle Tower</title>
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" hreflang="ko" href="../ko/odds.html">
 <link rel="alternate" hreflang="en" href="../en/odds.html">
 <link rel="alternate" hreflang="ja" href="../ja/odds.html">
@@ -18,6 +16,8 @@
 <link rel="alternate" hreflang="pt-BR" href="../pt/odds.html">
 <link rel="alternate" hreflang="de" href="../de/odds.html">
 <link rel="alternate" hreflang="fr" href="../fr/odds.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 :root{--bg:#fbf7ff;--card:#fff;--ink:#3a2a4a;--sub:#7d6c8e;--pink:#e0559a;--line:#eadff3}
 *{box-sizing:border-box}
@@ -36,7 +36,6 @@ main{max-width:880px;margin:16px auto;padding:22px 24px;background:var(--card);b
 h1{font-size:24px;line-height:1.35;margin:0 0 8px;color:var(--pink)}
 h2{font-size:18px;margin:14px 0 4px}
 p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
-html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 p.li{padding-left:1.1em;text-indent:-1.1em}
 .gap{height:10px}
 .c{color:var(--c);color:color-mix(in srgb,var(--c) 70%,#2a1240)}
@@ -45,6 +44,7 @@ p.li{padding-left:1.1em;text-indent:-1.1em}
 a{color:#7a3fbf}
 footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-size:13px}
 @media (max-width:520px){main{margin:10px 8px;padding:16px}h1{font-size:21px}}
+html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 </style>
 </head>
 <body>
@@ -61,7 +61,7 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <h2>Triệu hồi trang bị</h2>
 <p><span class="c" style="--c:#ffc94d">Bất Tử 0.05%</span>  <span class="c" style="--c:#22d3b0">Siêu Việt 0.25%</span>  <span class="c" style="--c:#ff4058">Thần Thoại 0.9%</span>  <span class="c" style="--c:#ffb51e">Huyền Thoại 2.5%</span>  <span class="c" style="--c:#a463ff">Sử Thi 8%</span>  <span class="c" style="--c:#4f95ff">Hiếm 17%</span>  <span class="c" style="--c:#62c94a">Cao Cấp 31.3%</span>  <span class="c" style="--c:#a9a3b8">Thường 40%</span></p>
-<p>Nếu không ra Huyền Thoại trở lên, lần thứ 80 là Huyền Thoại</p>
+<p>Nếu không ra Huyền Thoại trở lên, lần thứ 80 (Vũ Khí · Giáp) và lần thứ 100 (Trang Sức) là Huyền Thoại</p>
 <div class="gap"></div>
 <h2>Triệu hồi nhân vật</h2>
 <p><span class="c" style="--c:#ffb51e">Huyền Thoại 2%</span>  <span class="c" style="--c:#a463ff">Sử Thi 8%</span>  <span class="c" style="--c:#4f95ff">Hiếm 15%</span>  <span class="c" style="--c:#62c94a">Cao Cấp 30%</span>  <span class="c" style="--c:#a9a3b8">Thường 45%</span></p>
@@ -82,20 +82,72 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p><span class="c" style="--c:#ffc94d">Bất Tử 0.05%</span>  <span class="c" style="--c:#22d3b0">Siêu Việt 0.25%</span>  <span class="c" style="--c:#ff4058">Thần Thoại 0.9%</span>  <span class="c" style="--c:#ffb51e">Huyền Thoại 2.5%</span>  <span class="c" style="--c:#a463ff">Sử Thi 8%</span>  <span class="c" style="--c:#4f95ff">Hiếm 17%</span>  <span class="c" style="--c:#62c94a">Cao Cấp 31.3%</span>  <span class="c" style="--c:#a9a3b8">Thường 40%</span></p>
 <div class="gap"></div>
 <h2>Hợp thành trang bị</h2>
-<p>Gom trang bị cùng cấp bậc để tạo 1 món cao hơn một bậc (loại ngẫu nhiên).</p>
-<p>Nếu thất bại sẽ nhận lại một nửa trang bị (làm tròn xuống) và tỉ lệ thành công lần sau của cấp bậc đó tăng lên.</p>
+<p>Gom trang bị cùng cấp bậc và vị trí để tạo 1 trang bị cao hơn một cấp bậc.</p>
+<p>Loại nhận được là một trong các loại đã bỏ vào. Nếu 3 trong 5 món cùng loại thì tỉ lệ ra loại đó là 60%.</p>
+<p>Nếu thất bại, bạn nhận lại một nửa số trang bị đã bỏ vào (làm tròn xuống), ưu tiên loại bỏ vào nhiều, và tỉ lệ thành công lần sau tăng lên. Vũ Khí · Giáp · Trang Sức tăng riêng.</p>
 <div class="gap"></div>
-<p><span class="c" style="--c:#a9a3b8">Thường</span> 3 món &gt; <span class="c" style="--c:#62c94a">Cao Cấp</span>  Thành công 100% (+10% mỗi lần thất bại, hiện 100%)</p>
-<p><span class="c" style="--c:#62c94a">Cao Cấp</span> 3 món &gt; <span class="c" style="--c:#4f95ff">Hiếm</span>  Thành công 70% (+10% mỗi lần thất bại, hiện 70%)</p>
-<p><span class="c" style="--c:#4f95ff">Hiếm</span> 4 món &gt; <span class="c" style="--c:#a463ff">Sử Thi</span>  Thành công 50% (+10% mỗi lần thất bại, hiện 50%) · Tinh Chất 8 · Pha Lê 0</p>
-<p><span class="c" style="--c:#a463ff">Sử Thi</span> 5 món &gt; <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Thành công 30% (+10% mỗi lần thất bại, hiện 30%) · Tinh Chất 23 · Pha Lê 38</p>
-<p><span class="c" style="--c:#ffb51e">Huyền Thoại</span> 5 món &gt; <span class="c" style="--c:#ff4058">Thần Thoại</span>  Thành công 30% (+10% mỗi lần thất bại, hiện 30%) · Tinh Chất 38 · Pha Lê 150</p>
-<p><span class="c" style="--c:#ff4058">Thần Thoại</span> 5 món &gt; <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Thành công 25% (+10% mỗi lần thất bại, hiện 25%) · Tinh Chất 113 · Pha Lê 450</p>
-<p><span class="c" style="--c:#22d3b0">Siêu Việt</span> 5 món &gt; <span class="c" style="--c:#ffc94d">Bất Tử</span>  Thành công 20% (+10% mỗi lần thất bại, hiện 20%) · Tinh Chất 300 · Pha Lê 1.13K</p>
+<p><span class="c" style="--c:#a9a3b8">Thường</span> 3 món &gt; <span class="c" style="--c:#62c94a">Cao Cấp</span>  Thành công 100%</p>
+<p><span class="c" style="--c:#62c94a">Cao Cấp</span> 3 món &gt; <span class="c" style="--c:#4f95ff">Hiếm</span>  Thành công 70% (+30% mỗi lần thất bại)</p>
+<p><span class="c" style="--c:#4f95ff">Hiếm</span> 4 món &gt; <span class="c" style="--c:#a463ff">Sử Thi</span>  Thành công 50% (+30% mỗi lần thất bại) · Tinh Chất 8 · Pha Lê 0</p>
+<p><span class="c" style="--c:#a463ff">Sử Thi</span> 5 món &gt; <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Thành công 30% (+30% mỗi lần thất bại) · Tinh Chất 23 · Pha Lê 38</p>
+<p><span class="c" style="--c:#ffb51e">Huyền Thoại</span> 5 món &gt; <span class="c" style="--c:#ff4058">Thần Thoại</span>  Thành công 30% (+30% mỗi lần thất bại) · Tinh Chất 38 · Pha Lê 150</p>
+<p><span class="c" style="--c:#ff4058">Thần Thoại</span> 5 món &gt; <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Thành công 25% (+30% mỗi lần thất bại) · Tinh Chất 113 · Pha Lê 450</p>
+<p><span class="c" style="--c:#22d3b0">Siêu Việt</span> 5 món &gt; <span class="c" style="--c:#ffc94d">Bất Tử</span>  Thành công 20% (+30% mỗi lần thất bại) · Tinh Chất 300 · Pha Lê 1.13K</p>
 <div class="gap"></div>
-<p>Vị trí trang bị tạo ra: Vũ Khí 40% · Giáp 30% · Trang Sức 30%, các loại trong cùng vị trí có tỉ lệ như nhau</p>
+<p>Hợp thành tất cả sẽ bỏ qua trang bị đã khóa và trang bị đã dùng Khối Ma Thuật, gom loại có nhiều nhất trước và hợp thành tới Bất Tử. Tinh Chất và Pha Lê cần cho tiến hóa sẽ được giữ lại.</p>
 <div class="gap"></div>
-<h2>Tỉ lệ triệu hồi Nhân vật</h2>
+<h2>Khối Ma Thuật</h2>
+<p>Thêm dòng tùy chọn cho trang bị từ Sử Thi trở lên. Hạ Cấp: 1 dòng · Trung Cấp: 2 dòng · từ Thượng Cấp: 3 dòng.</p>
+<p>Mỗi lần quay, các dòng chưa khóa sẽ đổi mới. Dòng nào cũng tăng Lực chiến đúng bằng số ghi.</p>
+<div class="gap"></div>
+<h2>Tỉ lệ lên cấp bậc (mỗi lần quay)</h2>
+<p><span class="c" style="--c:#9aa0a6">Hạ Cấp</span> &gt; <span class="c" style="--c:#3d8bfd">Trung Cấp</span>  8% · chắc chắn lên trong vòng 30 lần</p>
+<p><span class="c" style="--c:#3d8bfd">Trung Cấp</span> &gt; <span class="c" style="--c:#a54ee0">Thượng Cấp</span>  3% · chắc chắn lên trong vòng 90 lần</p>
+<p><span class="c" style="--c:#a54ee0">Thượng Cấp</span> &gt; <span class="c" style="--c:#f5a623">Tối Thượng</span>  0.8% · chắc chắn lên trong vòng 300 lần</p>
+<div class="gap"></div>
+<p><b>Số Khối cần dùng</b>  Không khóa: 1 · Khóa 1 dòng: 2 · Khóa 2 dòng: 4</p>
+<div class="gap"></div>
+<h2>Độ mạnh của mỗi dòng</h2>
+<p><span class="c" style="--c:#9aa0a6">Hạ Cấp</span>  +1,000~2,000 100.0%</p>
+<p><span class="c" style="--c:#3d8bfd">Trung Cấp</span>  +1,000~2,000 63.0% · +2,000~3,000 37.0%</p>
+<p><span class="c" style="--c:#a54ee0">Thượng Cấp</span>  +1,000~2,000 48.1% · +2,000~3,000 28.2% · +3,000~4,000 23.7%</p>
+<p><span class="c" style="--c:#f5a623">Tối Thượng</span>  +1,000~2,000 39.7% · +2,000~3,000 23.3% · +3,000~4,000 19.6% · +4,000~5,000 17.5%</p>
+<div class="gap"></div>
+<h2>Loại dòng (cho mỗi dòng)</h2>
+<p>Tấn Công  10%  (Tấn Công tăng lên)</p>
+<p>HP  10%  (HP tăng lên)</p>
+<p>Tấn Công và HP  10%  (Tấn Công và HP cùng tăng lên)</p>
+<p>ST lên Trùm  9%  (Hiệu quả x1.5 khi gặp Trùm)</p>
+<p>ST lên quái có đặc điểm  9%  (Hiệu quả x1.5 với quái có đặc điểm)</p>
+<p>ST kỹ năng  9%  (Kỹ năng mạnh hơn)</p>
+<p>ST chí mạng  9%  (Đòn chí mạng mạnh hơn)</p>
+<p>ST đánh thường  8%  (Đánh thường mạnh hơn)</p>
+<p>ST khi khắc hệ  8%  (Mạnh hơn khi khắc hệ đối thủ)</p>
+<p>Hồi máu và khiên  6%  (Lượng hồi máu và khiên lớn hơn)</p>
+<p>Giảm ST nhận vào  8%  (Giảm ST nhận vào khi bị đánh)</p>
+<p>ST ở Đấu Trường  4%  (Hiệu quả x2.5 ở Đấu Trường)</p>
+<div class="gap"></div>
+<p><b>Dòng Buff Đội</b>  Từ Thượng Cấp, mỗi dòng có tỉ lệ 4% ra Buff Đội thay cho các dòng trên (6 loại cùng tỉ lệ · Lực chiến +500~2,500). Buff giống nhau chỉ có tác dụng một lần, và ở Đấu Trường chỉ tăng Lực chiến</p>
+<p>Mắt Ưng  0.67%  (cả ba: Tỉ lệ chí mạng +10%)</p>
+<p>Giày Gió  0.67%  (cả ba: Tốc đánh +10%)</p>
+<p>Trái Tim Khổng Lồ  0.67%  (cả ba: HP tối đa +20%)</p>
+<p>Da Thép  0.67%  (cả ba: ST nhận vào -10%)</p>
+<p>Trí Tuệ Tinh Tú  0.67%  (cả ba: ST kỹ năng +15%)</p>
+<p>Đồng Hồ Cát Nhanh  0.67%  (cả ba: Hồi chiêu -10%)</p>
+<div class="gap"></div>
+<h2>Yêu Tinh Vàng</h2>
+<p>Khi mở game để săn, cứ 5–15 phút xuất hiện một lần (trung bình 10 phút · tăng tốc thì nhanh hơn tương ứng) · tối đa 10 con mỗi ngày</p>
+<p>Không xuất hiện ở tầng boss·tầng cường hóa, Tháp Vô Tận, Đền và Thưởng Ngoại Tuyến</p>
+<p>HP bằng quái của tầng đó, không tấn công cũng không bỏ chạy</p>
+<div class="gap"></div>
+<p>Phần thưởng khi bắt được</p>
+<p class="li">· Vàng 100% (bằng 5 con boss)</p>
+<p class="li">· Mỗi loại nguyên liệu quay riêng: Đá Cường Hóa 60% · Đá Nguyên Tố 50% · Đá Tinh Luyện 40% · Tinh Chất 40% · Quả Trưởng Thành 30% · Mảnh Cổ Đại 30% · Pha Lê 30%</p>
+<p>  (số lượng bằng lượng săn 20 phút ở tầng đó)</p>
+<p class="li">· 50 Ngọc 5%</p>
+<p class="li">· 1 Trang bị 3% (<span class="c" style="--c:#ffb51e">Huyền Thoại 5%</span>  <span class="c" style="--c:#a463ff">Sử Thi 25%</span>  <span class="c" style="--c:#4f95ff">Hiếm 70%</span>)</p>
+<div class="gap"></div>
+<h2>Tỉ lệ Triệu hồi Đỡ Đòn</h2>
 <p><b>Tỉ lệ theo cấp bậc</b>  (tỉ lệ cơ bản / trung bình thực tế gồm bảo hiểm)</p>
 <p>  <span class="c" style="--c:#a9a3b8">Thường</span>   45%   /   44.77%</p>
 <p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>   30%   /   29.85%</p>
@@ -103,40 +155,95 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p>  <span class="c" style="--c:#a463ff">Sử Thi</span>   8%   /   7.96%</p>
 <p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>   2%   /   2.5%</p>
 <div class="gap"></div>
-<p><b>Bảo hiểm</b>  Nếu trong 79 lần không ra Huyền Thoại trở lên, lần thứ 80 chắc chắn ra Huyền Thoại. Khi ra Huyền Thoại trở lên sẽ đếm lại từ 0</p>
+<p><b>Bảo hiểm</b>  Nếu trong 79 lần không ra Huyền Thoại trở lên, lần thứ 80 chắc chắn ra Huyền Thoại. Khi ra Huyền Thoại trở lên sẽ đếm lại từ 0.</p>
+<p>Số lần bảo hiểm được tính chung cho triệu hồi Đỡ Đòn · Sát Thương · Hỗ Trợ.</p>
 <p><b>Tích điểm</b>  1 điểm mỗi lần, 300 điểm đổi Phiếu Chọn nhân vật Huyền Thoại</p>
 <p><b>Như nhau trong cùng cấp bậc</b> · Nhân vật đã có được Đột phá +1</p>
 <div class="gap"></div>
 <p><b>Tỉ lệ từng món</b> (cơ bản)</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Luke   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Mina   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Toto   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Silvie   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Lulu   9%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Elin   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Kaya   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Bau   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Bella   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Marin   6%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Ivy   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Ignis   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Dodam   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Arte   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Naya   3%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Sylphia   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Kaen   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Roka   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Serena   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Sirin   1.6%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Ciel   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Ifria   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Terra   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Argen   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Nox   0.4%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Luke (Hộ Vệ)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Bau (Hộ Vệ)   15%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Bori (Thánh Kỵ Sĩ)   15%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Ignis (Cuồng Chiến Binh)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Duri (Chiến Binh Rìu)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Hoya (Võ Sĩ)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Kaen (Cuồng Chiến Binh)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Moru (Chiến Binh Rìu)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Floren (Thánh Kỵ Sĩ)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Eunbi (Võ Sĩ)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Argen (Hộ Vệ)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Frida (Cuồng Chiến Binh)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Granit (Chiến Binh Rìu)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Aldric (Thánh Kỵ Sĩ)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Mir (Võ Sĩ)   0.4%</p>
 <div class="gap"></div>
 <p><span class="s">Tỉ lệ được làm tròn khi hiển thị. Kết quả triệu hồi do máy chủ quyết định.</span></p>
 <div class="gap"></div>
-<h2>Tỉ lệ triệu hồi Trang Bị</h2>
+<h2>Tỉ lệ Triệu hồi Sát Thương</h2>
+<p><b>Tỉ lệ theo cấp bậc</b>  (tỉ lệ cơ bản / trung bình thực tế gồm bảo hiểm)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>Bảo hiểm</b>  Nếu trong 79 lần không ra Huyền Thoại trở lên, lần thứ 80 chắc chắn ra Huyền Thoại. Khi ra Huyền Thoại trở lên sẽ đếm lại từ 0.</p>
+<p>Số lần bảo hiểm được tính chung cho triệu hồi Đỡ Đòn · Sát Thương · Hỗ Trợ.</p>
+<p><b>Tích điểm</b>  1 điểm mỗi lần, 300 điểm đổi Phiếu Chọn nhân vật Huyền Thoại</p>
+<p><b>Như nhau trong cùng cấp bậc</b> · Nhân vật đã có được Đột phá +1</p>
+<div class="gap"></div>
+<p><b>Tỉ lệ từng món</b> (cơ bản)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Toto (Thợ Săn)   22.5%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Mina (Pháp Sư)   22.5%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Kaya (Sát Thủ)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Elin (Xạ Thủ)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Marin (Pháp Sư)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Naya (Sát Thủ)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Arte (Xạ Thủ)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Ivy (Chú Thuật Sư)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Roka (Thợ Săn)   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Sirin (Chú Thuật Sư)   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Nox (Sát Thủ)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Haesol (Thợ Săn)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Ciel (Xạ Thủ)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Ifria (Pháp Sư)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Sahara (Chú Thuật Sư)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">Tỉ lệ được làm tròn khi hiển thị. Kết quả triệu hồi do máy chủ quyết định.</span></p>
+<div class="gap"></div>
+<h2>Tỉ lệ Triệu hồi Hỗ Trợ</h2>
+<p><b>Tỉ lệ theo cấp bậc</b>  (tỉ lệ cơ bản / trung bình thực tế gồm bảo hiểm)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>Bảo hiểm</b>  Nếu trong 79 lần không ra Huyền Thoại trở lên, lần thứ 80 chắc chắn ra Huyền Thoại. Khi ra Huyền Thoại trở lên sẽ đếm lại từ 0.</p>
+<p>Số lần bảo hiểm được tính chung cho triệu hồi Đỡ Đòn · Sát Thương · Hỗ Trợ.</p>
+<p><b>Tích điểm</b>  1 điểm mỗi lần, 300 điểm đổi Phiếu Chọn nhân vật Huyền Thoại</p>
+<p><b>Như nhau trong cùng cấp bậc</b> · Nhân vật đã có được Đột phá +1</p>
+<div class="gap"></div>
+<p><b>Tỉ lệ từng món</b> (cơ bản)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Lulu (Trị Liệu Sư)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Bella (Tư Tế)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Melo (Nhạc Sĩ)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Bogle (Nhà Giả Kim)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Dodam (Trị Liệu Sư)   7.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Daisy (Tiên)   7.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Sylphia (Tư Tế)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Canta (Nhạc Sĩ)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Sage (Nhà Giả Kim)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Chorong (Tiên)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Terra (Tư Tế)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Finia (Trị Liệu Sư)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Siren (Nhạc Sĩ)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Elixia (Nhà Giả Kim)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Titania (Tiên)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">Tỉ lệ được làm tròn khi hiển thị. Kết quả triệu hồi do máy chủ quyết định.</span></p>
+<div class="gap"></div>
+<h2>Tỉ lệ Triệu Hồi Vũ Khí Đỡ Đòn</h2>
 <p><b>Tỉ lệ theo cấp bậc</b>  (tỉ lệ cơ bản / trung bình thực tế gồm bảo hiểm)</p>
 <p>  <span class="c" style="--c:#a9a3b8">Thường</span>   40%   /   39.92%</p>
 <p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>   31.3%   /   31.24%</p>
@@ -147,143 +254,464 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>   0.25%   /   0.25%</p>
 <p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>   0.05%   /   0.05%</p>
 <div class="gap"></div>
-<p><b>Bảo hiểm</b>  Nếu trong 79 lần không ra Huyền Thoại trở lên, lần thứ 80 chắc chắn ra Huyền Thoại. Khi ra Huyền Thoại trở lên sẽ đếm lại từ 0</p>
+<p><b>Bảo hiểm</b>  Nếu trong 79 lần không ra Huyền Thoại trở lên, lần thứ 80 chắc chắn ra Huyền Thoại. Khi ra Huyền Thoại trở lên sẽ đếm lại từ 0.</p>
+<p>Số lần bảo hiểm tính riêng cho Vũ Khí · Giáp · Trang Sức, và tính chung cho Đỡ Đòn · Sát Thương · Hỗ Trợ.</p>
 <p><b>Tích điểm</b>  1 điểm mỗi lần, 1000 điểm đổi Phiếu Chọn trang bị Bất Tử</p>
-<p><b>Vị trí</b>  Vũ Khí 40% · Giáp 30% · Trang Sức 30%  · các loại trong vị trí như nhau</p>
+<h2>Trong cùng cấp bậc, mọi món có tỉ lệ như nhau</h2>
 <div class="gap"></div>
 <p><b>Tỉ lệ từng món</b> (cơ bản)</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Kiếm Thường   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Đại Kiếm Thường   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Dao Găm Thường   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Phi Tiêu Thường   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Cung Thường   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Nỏ Thường   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Trượng Thường   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Đũa Phép Thường   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Quả Cầu Thường   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Thánh Thư Thường   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Áo Choàng Thường   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Giáp Vải Thường   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Giáp Xích Thường   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Nhẫn Thường   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Dây Chuyền Thường   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Vòng Tay Thường   4%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Kiếm Cao Cấp   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Đại Kiếm Cao Cấp   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Dao Găm Cao Cấp   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Phi Tiêu Cao Cấp   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Cung Cao Cấp   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Nỏ Cao Cấp   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Trượng Cao Cấp   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Đũa Phép Cao Cấp   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Quả Cầu Cao Cấp   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Thánh Thư Cao Cấp   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Áo Choàng Cao Cấp   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Giáp Vải Cao Cấp   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Giáp Xích Cao Cấp   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Nhẫn Cao Cấp   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Dây Chuyền Cao Cấp   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Vòng Tay Cao Cấp   3.13%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Kiếm Hiếm   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Đại Kiếm Hiếm   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Dao Găm Hiếm   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Phi Tiêu Hiếm   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Cung Hiếm   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Nỏ Hiếm   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Trượng Hiếm   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Đũa Phép Hiếm   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Quả Cầu Hiếm   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Thánh Thư Hiếm   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Áo Choàng Hiếm   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Giáp Vải Hiếm   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Giáp Xích Hiếm   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Nhẫn Hiếm   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Dây Chuyền Hiếm   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Vòng Tay Hiếm   1.7%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Kiếm Sử Thi   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Đại Kiếm Sử Thi   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Dao Găm Sử Thi   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Phi Tiêu Sử Thi   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Cung Sử Thi   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Nỏ Sử Thi   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Trượng Sử Thi   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Đũa Phép Sử Thi   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Quả Cầu Sử Thi   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Thánh Thư Sử Thi   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Áo Choàng Sử Thi   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Giáp Vải Sử Thi   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Giáp Xích Sử Thi   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Nhẫn Sử Thi   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Dây Chuyền Sử Thi   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Vòng Tay Sử Thi   0.8%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Kiếm Huyền Thoại   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Đại Kiếm Huyền Thoại   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Dao Găm Huyền Thoại   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Phi Tiêu Huyền Thoại   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Cung Huyền Thoại   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Nỏ Huyền Thoại   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Trượng Huyền Thoại   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Đũa Phép Huyền Thoại   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Quả Cầu Huyền Thoại   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Thánh Thư Huyền Thoại   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Áo Choàng Huyền Thoại   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Giáp Vải Huyền Thoại   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Giáp Xích Huyền Thoại   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Nhẫn Huyền Thoại   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Dây Chuyền Huyền Thoại   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Vòng Tay Huyền Thoại   0.25%</p>
-<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Kiếm Thần Thoại   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Đại Kiếm Thần Thoại   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Dao Găm Thần Thoại   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Phi Tiêu Thần Thoại   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Cung Thần Thoại   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Nỏ Thần Thoại   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Trượng Thần Thoại   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Đũa Phép Thần Thoại   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Quả Cầu Thần Thoại   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Thánh Thư Thần Thoại   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Áo Choàng Thần Thoại   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Giáp Vải Thần Thoại   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Giáp Xích Thần Thoại   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Nhẫn Thần Thoại   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Dây Chuyền Thần Thoại   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Vòng Tay Thần Thoại   0.09%</p>
-<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Kiếm Siêu Việt   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Đại Kiếm Siêu Việt   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Dao Găm Siêu Việt   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Phi Tiêu Siêu Việt   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Cung Siêu Việt   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Nỏ Siêu Việt   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Trượng Siêu Việt   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Đũa Phép Siêu Việt   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Quả Cầu Siêu Việt   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Thánh Thư Siêu Việt   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Áo Choàng Siêu Việt   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Giáp Vải Siêu Việt   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Giáp Xích Siêu Việt   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Nhẫn Siêu Việt   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Dây Chuyền Siêu Việt   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Vòng Tay Siêu Việt   0.025%</p>
-<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Kiếm Bất Tử   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Đại Kiếm Bất Tử   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Dao Găm Bất Tử   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Phi Tiêu Bất Tử   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Cung Bất Tử   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Nỏ Bất Tử   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Trượng Bất Tử   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Đũa Phép Bất Tử   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Quả Cầu Bất Tử   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Thánh Thư Bất Tử   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Áo Choàng Bất Tử   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Giáp Vải Bất Tử   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Giáp Xích Bất Tử   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Nhẫn Bất Tử   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Dây Chuyền Bất Tử   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Vòng Tay Bất Tử   0.005%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Kiếm   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Đại Kiếm   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Rìu   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Tấm Khiên   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Găng Sắt   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Kiếm   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Đại Kiếm   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Rìu   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Tấm Khiên   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Găng Sắt   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Kiếm   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Đại Kiếm   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Rìu   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Tấm Khiên   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Găng Sắt   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Kiếm   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Đại Kiếm   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Rìu   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Tấm Khiên   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Găng Sắt   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Kiếm   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Đại Kiếm   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Rìu   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Tấm Khiên   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Găng Sắt   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Kiếm   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Đại Kiếm   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Rìu   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Tấm Khiên   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Găng Sắt   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Kiếm   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Đại Kiếm   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Rìu   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Tấm Khiên   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Găng Sắt   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Kiếm   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Đại Kiếm   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Rìu   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Tấm Khiên   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Găng Sắt   0.01%</p>
 <div class="gap"></div>
 <p><span class="s">Tỉ lệ được làm tròn khi hiển thị. Kết quả triệu hồi do máy chủ quyết định.</span></p>
 <div class="gap"></div>
-<h2>Tỉ lệ triệu hồi Di Vật</h2>
+<h2>Tỉ lệ Triệu Hồi Giáp Đỡ Đòn</h2>
+<p><b>Tỉ lệ theo cấp bậc</b>  (tỉ lệ cơ bản / trung bình thực tế gồm bảo hiểm)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Bảo hiểm</b>  Nếu trong 79 lần không ra Huyền Thoại trở lên, lần thứ 80 chắc chắn ra Huyền Thoại. Khi ra Huyền Thoại trở lên sẽ đếm lại từ 0.</p>
+<p>Số lần bảo hiểm tính riêng cho Vũ Khí · Giáp · Trang Sức, và tính chung cho Đỡ Đòn · Sát Thương · Hỗ Trợ.</p>
+<p><b>Tích điểm</b>  1 điểm mỗi lần, 1000 điểm đổi Phiếu Chọn trang bị Bất Tử</p>
+<h2>Trong cùng cấp bậc, mọi món có tỉ lệ như nhau</h2>
+<div class="gap"></div>
+<p><b>Tỉ lệ từng món</b> (cơ bản)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Giáp Tấm   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Giáp Lông Thú   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Trọng Giáp Người Lùn   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Giáp Thánh Kỵ Sĩ   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Võ Phục   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Giáp Tấm   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Giáp Lông Thú   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Trọng Giáp Người Lùn   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Giáp Thánh Kỵ Sĩ   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Võ Phục   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Giáp Tấm   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Giáp Lông Thú   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Trọng Giáp Người Lùn   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Giáp Thánh Kỵ Sĩ   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Võ Phục   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Giáp Tấm   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Giáp Lông Thú   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Trọng Giáp Người Lùn   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Giáp Thánh Kỵ Sĩ   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Võ Phục   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Giáp Tấm   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Giáp Lông Thú   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Trọng Giáp Người Lùn   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Giáp Thánh Kỵ Sĩ   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Võ Phục   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Giáp Tấm   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Giáp Lông Thú   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Trọng Giáp Người Lùn   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Giáp Thánh Kỵ Sĩ   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Võ Phục   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Giáp Tấm   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Giáp Lông Thú   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Trọng Giáp Người Lùn   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Giáp Thánh Kỵ Sĩ   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Võ Phục   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Giáp Tấm   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Giáp Lông Thú   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Trọng Giáp Người Lùn   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Giáp Thánh Kỵ Sĩ   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Võ Phục   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Tỉ lệ được làm tròn khi hiển thị. Kết quả triệu hồi do máy chủ quyết định.</span></p>
+<div class="gap"></div>
+<h2>Tỉ lệ Triệu Hồi Trang Sức Đỡ Đòn</h2>
+<p><b>Tỉ lệ theo cấp bậc</b>  (tỉ lệ cơ bản / trung bình thực tế gồm bảo hiểm)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Bảo hiểm</b>  Nếu trong 99 lần không ra Huyền Thoại trở lên, lần thứ 100 chắc chắn ra Huyền Thoại. Khi ra Huyền Thoại trở lên sẽ đếm lại từ 0.</p>
+<p>Số lần bảo hiểm tính riêng cho Vũ Khí · Giáp · Trang Sức, và tính chung cho Đỡ Đòn · Sát Thương · Hỗ Trợ.</p>
+<p><b>Tích điểm</b>  1 điểm mỗi lần, 1000 điểm đổi Phiếu Chọn trang bị Bất Tử</p>
+<h2>Trong cùng cấp bậc, mọi món có tỉ lệ như nhau</h2>
+<div class="gap"></div>
+<p><b>Tỉ lệ từng món</b> (cơ bản)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Vòng Tay   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Đai Lưng   20%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Vòng Tay   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Đai Lưng   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Vòng Tay   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Đai Lưng   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Vòng Tay   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Đai Lưng   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Vòng Tay   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Đai Lưng   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Vòng Tay   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Đai Lưng   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Vòng Tay   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Đai Lưng   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Vòng Tay   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Đai Lưng   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">Tỉ lệ được làm tròn khi hiển thị. Kết quả triệu hồi do máy chủ quyết định.</span></p>
+<div class="gap"></div>
+<h2>Tỉ lệ Triệu Hồi Vũ Khí Sát Thương</h2>
+<p><b>Tỉ lệ theo cấp bậc</b>  (tỉ lệ cơ bản / trung bình thực tế gồm bảo hiểm)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Bảo hiểm</b>  Nếu trong 79 lần không ra Huyền Thoại trở lên, lần thứ 80 chắc chắn ra Huyền Thoại. Khi ra Huyền Thoại trở lên sẽ đếm lại từ 0.</p>
+<p>Số lần bảo hiểm tính riêng cho Vũ Khí · Giáp · Trang Sức, và tính chung cho Đỡ Đòn · Sát Thương · Hỗ Trợ.</p>
+<p><b>Tích điểm</b>  1 điểm mỗi lần, 1000 điểm đổi Phiếu Chọn trang bị Bất Tử</p>
+<h2>Trong cùng cấp bậc, mọi món có tỉ lệ như nhau</h2>
+<div class="gap"></div>
+<p><b>Tỉ lệ từng món</b> (cơ bản)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Dao Găm   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Nỏ   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Cung   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Trượng   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Đũa Phép   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Dao Găm   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Nỏ   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Cung   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Trượng   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Đũa Phép   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Dao Găm   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Nỏ   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Cung   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Trượng   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Đũa Phép   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Dao Găm   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Nỏ   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Cung   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Trượng   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Đũa Phép   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Dao Găm   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Nỏ   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Cung   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Trượng   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Đũa Phép   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Dao Găm   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Nỏ   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Cung   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Trượng   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Đũa Phép   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Dao Găm   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Nỏ   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Cung   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Trượng   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Đũa Phép   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Dao Găm   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Nỏ   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Cung   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Trượng   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Đũa Phép   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Tỉ lệ được làm tròn khi hiển thị. Kết quả triệu hồi do máy chủ quyết định.</span></p>
+<div class="gap"></div>
+<h2>Tỉ lệ Triệu Hồi Giáp Sát Thương</h2>
+<p><b>Tỉ lệ theo cấp bậc</b>  (tỉ lệ cơ bản / trung bình thực tế gồm bảo hiểm)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Bảo hiểm</b>  Nếu trong 79 lần không ra Huyền Thoại trở lên, lần thứ 80 chắc chắn ra Huyền Thoại. Khi ra Huyền Thoại trở lên sẽ đếm lại từ 0.</p>
+<p>Số lần bảo hiểm tính riêng cho Vũ Khí · Giáp · Trang Sức, và tính chung cho Đỡ Đòn · Sát Thương · Hỗ Trợ.</p>
+<p><b>Tích điểm</b>  1 điểm mỗi lần, 1000 điểm đổi Phiếu Chọn trang bị Bất Tử</p>
+<h2>Trong cùng cấp bậc, mọi món có tỉ lệ như nhau</h2>
+<div class="gap"></div>
+<p><b>Tỉ lệ từng món</b> (cơ bản)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Áo Bóng Tối   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Áo Khoác Săn   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Áo Làn Gió   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Áo Choàng Sao   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Áo Bào Chú Thuật   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Áo Bóng Tối   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Áo Khoác Săn   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Áo Làn Gió   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Áo Choàng Sao   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Áo Bào Chú Thuật   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Áo Bóng Tối   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Áo Khoác Săn   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Áo Làn Gió   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Áo Choàng Sao   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Áo Bào Chú Thuật   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Áo Bóng Tối   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Áo Khoác Săn   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Áo Làn Gió   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Áo Choàng Sao   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Áo Bào Chú Thuật   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Áo Bóng Tối   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Áo Khoác Săn   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Áo Làn Gió   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Áo Choàng Sao   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Áo Bào Chú Thuật   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Áo Bóng Tối   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Áo Khoác Săn   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Áo Làn Gió   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Áo Choàng Sao   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Áo Bào Chú Thuật   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Áo Bóng Tối   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Áo Khoác Săn   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Áo Làn Gió   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Áo Choàng Sao   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Áo Bào Chú Thuật   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Áo Bóng Tối   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Áo Khoác Săn   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Áo Làn Gió   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Áo Choàng Sao   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Áo Bào Chú Thuật   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Tỉ lệ được làm tròn khi hiển thị. Kết quả triệu hồi do máy chủ quyết định.</span></p>
+<div class="gap"></div>
+<h2>Tỉ lệ Triệu Hồi Trang Sức Sát Thương</h2>
+<p><b>Tỉ lệ theo cấp bậc</b>  (tỉ lệ cơ bản / trung bình thực tế gồm bảo hiểm)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Bảo hiểm</b>  Nếu trong 99 lần không ra Huyền Thoại trở lên, lần thứ 100 chắc chắn ra Huyền Thoại. Khi ra Huyền Thoại trở lên sẽ đếm lại từ 0.</p>
+<p>Số lần bảo hiểm tính riêng cho Vũ Khí · Giáp · Trang Sức, và tính chung cho Đỡ Đòn · Sát Thương · Hỗ Trợ.</p>
+<p><b>Tích điểm</b>  1 điểm mỗi lần, 1000 điểm đổi Phiếu Chọn trang bị Bất Tử</p>
+<h2>Trong cùng cấp bậc, mọi món có tỉ lệ như nhau</h2>
+<div class="gap"></div>
+<p><b>Tỉ lệ từng món</b> (cơ bản)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Nhẫn   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Dây Chuyền   20%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Nhẫn   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Dây Chuyền   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Nhẫn   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Dây Chuyền   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Nhẫn   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Dây Chuyền   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Nhẫn   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Dây Chuyền   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Nhẫn   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Dây Chuyền   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Nhẫn   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Dây Chuyền   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Nhẫn   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Dây Chuyền   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">Tỉ lệ được làm tròn khi hiển thị. Kết quả triệu hồi do máy chủ quyết định.</span></p>
+<div class="gap"></div>
+<h2>Tỉ lệ Triệu Hồi Vũ Khí Hỗ Trợ</h2>
+<p><b>Tỉ lệ theo cấp bậc</b>  (tỉ lệ cơ bản / trung bình thực tế gồm bảo hiểm)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Bảo hiểm</b>  Nếu trong 79 lần không ra Huyền Thoại trở lên, lần thứ 80 chắc chắn ra Huyền Thoại. Khi ra Huyền Thoại trở lên sẽ đếm lại từ 0.</p>
+<p>Số lần bảo hiểm tính riêng cho Vũ Khí · Giáp · Trang Sức, và tính chung cho Đỡ Đòn · Sát Thương · Hỗ Trợ.</p>
+<p><b>Tích điểm</b>  1 điểm mỗi lần, 1000 điểm đổi Phiếu Chọn trang bị Bất Tử</p>
+<h2>Trong cùng cấp bậc, mọi món có tỉ lệ như nhau</h2>
+<div class="gap"></div>
+<p><b>Tỉ lệ từng món</b> (cơ bản)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Thánh Thư   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Quả Cầu   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Đàn Hạc   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Bình Thuốc   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Hoa   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Thánh Thư   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Quả Cầu   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Đàn Hạc   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Bình Thuốc   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Hoa   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Thánh Thư   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Quả Cầu   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Đàn Hạc   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Bình Thuốc   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Hoa   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Thánh Thư   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Quả Cầu   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Đàn Hạc   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Bình Thuốc   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Hoa   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Thánh Thư   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Quả Cầu   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Đàn Hạc   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Bình Thuốc   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Hoa   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Thánh Thư   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Quả Cầu   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Đàn Hạc   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Bình Thuốc   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Hoa   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Thánh Thư   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Quả Cầu   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Đàn Hạc   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Bình Thuốc   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Hoa   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Thánh Thư   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Quả Cầu   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Đàn Hạc   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Bình Thuốc   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Hoa   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Tỉ lệ được làm tròn khi hiển thị. Kết quả triệu hồi do máy chủ quyết định.</span></p>
+<div class="gap"></div>
+<h2>Tỉ lệ Triệu Hồi Giáp Hỗ Trợ</h2>
+<p><b>Tỉ lệ theo cấp bậc</b>  (tỉ lệ cơ bản / trung bình thực tế gồm bảo hiểm)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Bảo hiểm</b>  Nếu trong 79 lần không ra Huyền Thoại trở lên, lần thứ 80 chắc chắn ra Huyền Thoại. Khi ra Huyền Thoại trở lên sẽ đếm lại từ 0.</p>
+<p>Số lần bảo hiểm tính riêng cho Vũ Khí · Giáp · Trang Sức, và tính chung cho Đỡ Đòn · Sát Thương · Hỗ Trợ.</p>
+<p><b>Tích điểm</b>  1 điểm mỗi lần, 1000 điểm đổi Phiếu Chọn trang bị Bất Tử</p>
+<h2>Trong cùng cấp bậc, mọi món có tỉ lệ như nhau</h2>
+<div class="gap"></div>
+<p><b>Tỉ lệ từng món</b> (cơ bản)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Áo Tư Tế   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Áo Trị Liệu Sư   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Áo Đuôi Tôm   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Áo Thí Nghiệm   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Áo Cánh Hoa   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Áo Tư Tế   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Áo Trị Liệu Sư   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Áo Đuôi Tôm   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Áo Thí Nghiệm   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Áo Cánh Hoa   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Áo Tư Tế   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Áo Trị Liệu Sư   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Áo Đuôi Tôm   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Áo Thí Nghiệm   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Áo Cánh Hoa   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Áo Tư Tế   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Áo Trị Liệu Sư   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Áo Đuôi Tôm   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Áo Thí Nghiệm   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Áo Cánh Hoa   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Áo Tư Tế   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Áo Trị Liệu Sư   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Áo Đuôi Tôm   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Áo Thí Nghiệm   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Áo Cánh Hoa   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Áo Tư Tế   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Áo Trị Liệu Sư   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Áo Đuôi Tôm   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Áo Thí Nghiệm   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Áo Cánh Hoa   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Áo Tư Tế   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Áo Trị Liệu Sư   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Áo Đuôi Tôm   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Áo Thí Nghiệm   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Áo Cánh Hoa   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Áo Tư Tế   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Áo Trị Liệu Sư   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Áo Đuôi Tôm   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Áo Thí Nghiệm   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Áo Cánh Hoa   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Tỉ lệ được làm tròn khi hiển thị. Kết quả triệu hồi do máy chủ quyết định.</span></p>
+<div class="gap"></div>
+<h2>Tỉ lệ Triệu Hồi Trang Sức Hỗ Trợ</h2>
+<p><b>Tỉ lệ theo cấp bậc</b>  (tỉ lệ cơ bản / trung bình thực tế gồm bảo hiểm)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Bảo hiểm</b>  Nếu trong 99 lần không ra Huyền Thoại trở lên, lần thứ 100 chắc chắn ra Huyền Thoại. Khi ra Huyền Thoại trở lên sẽ đếm lại từ 0.</p>
+<p>Số lần bảo hiểm tính riêng cho Vũ Khí · Giáp · Trang Sức, và tính chung cho Đỡ Đòn · Sát Thương · Hỗ Trợ.</p>
+<p><b>Tích điểm</b>  1 điểm mỗi lần, 1000 điểm đổi Phiếu Chọn trang bị Bất Tử</p>
+<h2>Trong cùng cấp bậc, mọi món có tỉ lệ như nhau</h2>
+<div class="gap"></div>
+<p><b>Tỉ lệ từng món</b> (cơ bản)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Bông Tai   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Thường</span>  Trâm Cài   20%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Bông Tai   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">Cao Cấp</span>  Trâm Cài   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Bông Tai   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Hiếm</span>  Trâm Cài   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Bông Tai   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Sử Thi</span>  Trâm Cài   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Bông Tai   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">Huyền Thoại</span>  Trâm Cài   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Bông Tai   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">Thần Thoại</span>  Trâm Cài   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Bông Tai   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">Siêu Việt</span>  Trâm Cài   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Bông Tai   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">Bất Tử</span>  Trâm Cài   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">Tỉ lệ được làm tròn khi hiển thị. Kết quả triệu hồi do máy chủ quyết định.</span></p>
+<div class="gap"></div>
+<h2>Tỉ lệ Triệu hồi Di Vật</h2>
 <p><b>Tỉ lệ theo cấp bậc</b>  (cơ bản / còn lại / tỉ lệ hiện tại / mỗi món hiện tại)</p>
 <p>  <span class="c" style="--c:#a9a3b8">Thường</span>   50%  /  24  /  50%  /  2.08%</p>
 <p>  <span class="c" style="--c:#4f95ff">Hiếm</span>   30%  /  20  /  30%  /  1.5%</p>
@@ -394,7 +822,7 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <p><span class="s">Tỉ lệ được làm tròn khi hiển thị. Kết quả triệu hồi do máy chủ quyết định.</span></p>
 <div class="gap"></div>
-<h2>Tỉ lệ triệu hồi Thú Cưng</h2>
+<h2>Tỉ lệ Triệu hồi Thú Cưng</h2>
 <p><b>Tỉ lệ theo cấp bậc</b>  (cơ bản / còn lại / tỉ lệ hiện tại / mỗi món hiện tại)</p>
 <p>  <span class="c" style="--c:#a9a3b8">Thường</span>   50%  /  30  /  50%  /  1.67%</p>
 <p>  <span class="c" style="--c:#4f95ff">Hiếm</span>   30%  /  24  /  30%  /  1.25%</p>
@@ -505,6 +933,6 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <p><span class="s">Tỉ lệ được làm tròn khi hiển thị. Kết quả triệu hồi do máy chủ quyết định.</span></p>
 </main>
-<footer>Mongle Tower · Cập nhật 2026-12-14</footer>
+<footer>Mongle Tower · Cập nhật 2026-12-29</footer>
 </body>
 </html>

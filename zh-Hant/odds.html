@@ -4,8 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>機率資訊 · 軟萌萬層塔</title>
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" hreflang="ko" href="../ko/odds.html">
 <link rel="alternate" hreflang="en" href="../en/odds.html">
 <link rel="alternate" hreflang="ja" href="../ja/odds.html">
@@ -18,6 +16,8 @@
 <link rel="alternate" hreflang="pt-BR" href="../pt/odds.html">
 <link rel="alternate" hreflang="de" href="../de/odds.html">
 <link rel="alternate" hreflang="fr" href="../fr/odds.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 :root{--bg:#fbf7ff;--card:#fff;--ink:#3a2a4a;--sub:#7d6c8e;--pink:#e0559a;--line:#eadff3}
 *{box-sizing:border-box}
@@ -36,7 +36,6 @@ main{max-width:880px;margin:16px auto;padding:22px 24px;background:var(--card);b
 h1{font-size:24px;line-height:1.35;margin:0 0 8px;color:var(--pink)}
 h2{font-size:18px;margin:14px 0 4px}
 p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
-html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 p.li{padding-left:1.1em;text-indent:-1.1em}
 .gap{height:10px}
 .c{color:var(--c);color:color-mix(in srgb,var(--c) 70%,#2a1240)}
@@ -45,6 +44,7 @@ p.li{padding-left:1.1em;text-indent:-1.1em}
 a{color:#7a3fbf}
 footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-size:13px}
 @media (max-width:520px){main{margin:10px 8px;padding:16px}h1{font-size:21px}}
+html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 body{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft JhengHei UI",system-ui,"Noto Sans TC",sans-serif}
 </style>
 </head>
@@ -62,7 +62,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft Jheng
 <div class="gap"></div>
 <h2>裝備召喚</h2>
 <p><span class="c" style="--c:#ffc94d">不朽 0.05%</span>  <span class="c" style="--c:#22d3b0">超越 0.25%</span>  <span class="c" style="--c:#ff4058">神話 0.9%</span>  <span class="c" style="--c:#ffb51e">傳說 2.5%</span>  <span class="c" style="--c:#a463ff">英雄 8%</span>  <span class="c" style="--c:#4f95ff">稀有 17%</span>  <span class="c" style="--c:#62c94a">高級 31.3%</span>  <span class="c" style="--c:#a9a3b8">普通 40%</span></p>
-<p>未出傳說以上時，第80次必定傳說</p>
+<p>未出傳說以上時，武器 · 防具第80次、飾品第100次必定傳說</p>
 <div class="gap"></div>
 <h2>角色召喚</h2>
 <p><span class="c" style="--c:#ffb51e">傳說 2%</span>  <span class="c" style="--c:#a463ff">英雄 8%</span>  <span class="c" style="--c:#4f95ff">稀有 15%</span>  <span class="c" style="--c:#62c94a">高級 30%</span>  <span class="c" style="--c:#a9a3b8">普通 45%</span></p>
@@ -83,20 +83,72 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft Jheng
 <p><span class="c" style="--c:#ffc94d">不朽 0.05%</span>  <span class="c" style="--c:#22d3b0">超越 0.25%</span>  <span class="c" style="--c:#ff4058">神話 0.9%</span>  <span class="c" style="--c:#ffb51e">傳說 2.5%</span>  <span class="c" style="--c:#a463ff">英雄 8%</span>  <span class="c" style="--c:#4f95ff">稀有 17%</span>  <span class="c" style="--c:#62c94a">高級 31.3%</span>  <span class="c" style="--c:#a9a3b8">普通 40%</span></p>
 <div class="gap"></div>
 <h2>裝備合成</h2>
-<p>收集同等級裝備，製作1件高一級的裝備（種類隨機）。</p>
-<p>失敗時退還一半放入的裝備（無條件捨去），該等級的下次成功機率提升。</p>
+<p>收集等級與部位相同的裝備，製作1件高一級的裝備。</p>
+<p>產出的種類會是放入裝備的其中一種。5件中有3件同種類時，該種類的出現機率為60%。</p>
+<p>失敗時退還一半放入的裝備（無條件捨去），從放入最多的種類開始退還，下次成功機率也會提升。武器 · 防具 · 飾品分開累計。</p>
 <div class="gap"></div>
-<p><span class="c" style="--c:#a9a3b8">普通</span> 3件 &gt; <span class="c" style="--c:#62c94a">高級</span>  成功 100%（每失敗1次 +10%，目前 100%）</p>
-<p><span class="c" style="--c:#62c94a">高級</span> 3件 &gt; <span class="c" style="--c:#4f95ff">稀有</span>  成功 70%（每失敗1次 +10%，目前 70%）</p>
-<p><span class="c" style="--c:#4f95ff">稀有</span> 4件 &gt; <span class="c" style="--c:#a463ff">英雄</span>  成功 50%（每失敗1次 +10%，目前 50%） · 精華 8 · 結晶 0</p>
-<p><span class="c" style="--c:#a463ff">英雄</span> 5件 &gt; <span class="c" style="--c:#ffb51e">傳說</span>  成功 30%（每失敗1次 +10%，目前 30%） · 精華 23 · 結晶 38</p>
-<p><span class="c" style="--c:#ffb51e">傳說</span> 5件 &gt; <span class="c" style="--c:#ff4058">神話</span>  成功 30%（每失敗1次 +10%，目前 30%） · 精華 38 · 結晶 150</p>
-<p><span class="c" style="--c:#ff4058">神話</span> 5件 &gt; <span class="c" style="--c:#22d3b0">超越</span>  成功 25%（每失敗1次 +10%，目前 25%） · 精華 113 · 結晶 450</p>
-<p><span class="c" style="--c:#22d3b0">超越</span> 5件 &gt; <span class="c" style="--c:#ffc94d">不朽</span>  成功 20%（每失敗1次 +10%，目前 20%） · 精華 300 · 結晶 1.13K</p>
+<p><span class="c" style="--c:#a9a3b8">普通</span> 3件 &gt; <span class="c" style="--c:#62c94a">高級</span>  成功 100%</p>
+<p><span class="c" style="--c:#62c94a">高級</span> 3件 &gt; <span class="c" style="--c:#4f95ff">稀有</span>  成功 70% （每失敗1次 +30%）</p>
+<p><span class="c" style="--c:#4f95ff">稀有</span> 4件 &gt; <span class="c" style="--c:#a463ff">英雄</span>  成功 50% （每失敗1次 +30%） · 精華 8 · 結晶 0</p>
+<p><span class="c" style="--c:#a463ff">英雄</span> 5件 &gt; <span class="c" style="--c:#ffb51e">傳說</span>  成功 30% （每失敗1次 +30%） · 精華 23 · 結晶 38</p>
+<p><span class="c" style="--c:#ffb51e">傳說</span> 5件 &gt; <span class="c" style="--c:#ff4058">神話</span>  成功 30% （每失敗1次 +30%） · 精華 38 · 結晶 150</p>
+<p><span class="c" style="--c:#ff4058">神話</span> 5件 &gt; <span class="c" style="--c:#22d3b0">超越</span>  成功 25% （每失敗1次 +30%） · 精華 113 · 結晶 450</p>
+<p><span class="c" style="--c:#22d3b0">超越</span> 5件 &gt; <span class="c" style="--c:#ffc94d">不朽</span>  成功 20% （每失敗1次 +30%） · 精華 300 · 結晶 1.13K</p>
 <div class="gap"></div>
-<p>產出裝備部位：武器 40% · 防具 30% · 飾品 30%，部位內種類機率相同</p>
+<p>全部合成會跳過已鎖定和用過魔方的裝備，從同種類最多的開始，一路合成到不朽。進化要用的精華與結晶會保留下來。</p>
 <div class="gap"></div>
-<h2>角色召喚機率</h2>
+<h2>魔方</h2>
+<p>為英雄等級以上的裝備附加選項行。下級1行 · 中級2行 · 上級起3行。</p>
+<p>每次洗煉時，未鎖定的行會重新產生。每一行都會依標示的數字提升戰鬥力。</p>
+<div class="gap"></div>
+<h2>等級提升機率（每次洗煉）</h2>
+<p><span class="c" style="--c:#9aa0a6">下級</span> &gt; <span class="c" style="--c:#3d8bfd">中級</span>  8% · 30次內必定提升</p>
+<p><span class="c" style="--c:#3d8bfd">中級</span> &gt; <span class="c" style="--c:#a54ee0">上級</span>  3% · 90次內必定提升</p>
+<p><span class="c" style="--c:#a54ee0">上級</span> &gt; <span class="c" style="--c:#f5a623">最上級</span>  0.8% · 300次內必定提升</p>
+<div class="gap"></div>
+<p><b>魔方數量</b>  未鎖定 1個 · 鎖定1行 2個 · 鎖定2行 4個</p>
+<div class="gap"></div>
+<h2>每行會出現的強度</h2>
+<p><span class="c" style="--c:#9aa0a6">下級</span>  +1,000~2,000 100.0%</p>
+<p><span class="c" style="--c:#3d8bfd">中級</span>  +1,000~2,000 63.0% · +2,000~3,000 37.0%</p>
+<p><span class="c" style="--c:#a54ee0">上級</span>  +1,000~2,000 48.1% · +2,000~3,000 28.2% · +3,000~4,000 23.7%</p>
+<p><span class="c" style="--c:#f5a623">最上級</span>  +1,000~2,000 39.7% · +2,000~3,000 23.3% · +3,000~4,000 19.6% · +4,000~5,000 17.5%</p>
+<div class="gap"></div>
+<h2>行的種類（每行）</h2>
+<p>攻擊力  10%  (提升攻擊力)</p>
+<p>生命  10%  (提升生命)</p>
+<p>攻擊力與生命  10%  (同時提升攻擊力與生命)</p>
+<p>對首領傷害  9%  (面對首領時效果為1.5倍)</p>
+<p>對特性怪物傷害  9%  (面對特性怪物時效果為1.5倍)</p>
+<p>技能傷害  9%  (技能變得更強)</p>
+<p>暴擊傷害  9%  (暴擊變得更強)</p>
+<p>普通攻擊傷害  8%  (普通攻擊變得更強)</p>
+<p>對有利屬性傷害  8%  (面對有利屬性時變得更強)</p>
+<p>治療量與護盾  6%  (提升治療量與護盾)</p>
+<p>受到傷害減少  8%  (受擊時受到的傷害減少)</p>
+<p>競技場傷害  4%  (在競技場中效果為2.5倍)</p>
+<div class="gap"></div>
+<p><b>隊伍增益行</b>  上級起，每行有4%機率改為出現隊伍增益（六種機率相同 · 戰鬥力 +500~2,500）。相同增益只會生效一次，在競技場中只提升戰鬥力</p>
+<p>鷹眼  0.67%  （全隊暴擊率+10%）</p>
+<p>疾風之靴  0.67%  （全隊攻速+10%）</p>
+<p>巨人之心  0.67%  （全隊最大生命+20%）</p>
+<p>鋼鐵皮膚  0.67%  （全隊受到傷害-10%）</p>
+<p>星辰智慧  0.67%  （全隊技能傷害+15%）</p>
+<p>快速沙漏  0.67%  （全隊冷卻-10%）</p>
+<div class="gap"></div>
+<h2>黃金哥布林</h2>
+<p>開著遊戲狩獵時，每5～15分鐘出現一次（平均10分鐘 · 倍速則相應更快）· 每天最多10隻</p>
+<p>首領·強化樓層、無限之塔、神殿、離線獎勵中不會出現</p>
+<p>生命與該樓層怪物相同，不會攻擊也不會逃走</p>
+<div class="gap"></div>
+<p>打倒後獲得</p>
+<p class="li">· 金幣 100%（5隻首領份）</p>
+<p class="li">· 材料逐一分別抽選：強化石 60% · 屬性石 50% · 精煉石 40% · 精華 40% · 成長果實 30% · 古代碎片 30% · 結晶 30%</p>
+<p>  （數量為在該樓層狩獵20分鐘可得的量）</p>
+<p class="li">· 寶石50顆 5%</p>
+<p class="li">· 裝備1件 3%（<span class="c" style="--c:#ffb51e">傳說 5%</span>  <span class="c" style="--c:#a463ff">英雄 25%</span>  <span class="c" style="--c:#4f95ff">稀有 70%</span>）</p>
+<div class="gap"></div>
+<h2>坦克召喚 機率</h2>
 <p><b>各等級機率</b>  （基本機率 / 含保底的實際平均）</p>
 <p>  <span class="c" style="--c:#a9a3b8">普通</span>   45%   /   44.77%</p>
 <p>  <span class="c" style="--c:#62c94a">高級</span>   30%   /   29.85%</p>
@@ -104,40 +156,95 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft Jheng
 <p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.96%</p>
 <p>  <span class="c" style="--c:#ffb51e">傳說</span>   2%   /   2.5%</p>
 <div class="gap"></div>
-<p><b>保底</b>  連續79次未出現傳說以上時，第80次必定為傳說。出現傳說以上時從0重新計算</p>
+<p><b>保底</b>  連續79次未出現傳說以上時，第80次必定為傳說。出現傳說以上時從0重新計算。</p>
+<p>坦克 · 輸出 · 輔助召喚共用保底次數。</p>
 <p><b>里程</b>  每次1點，300點可換傳說角色自選券</p>
 <p><b>同等級內均等</b> · 已擁有的角色突破 +1</p>
 <div class="gap"></div>
 <p><b>個別機率</b>（基本）</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  路克   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  米娜   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  托托   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  希爾薇   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  露露   9%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  艾林   6%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  卡雅   6%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  巴烏   6%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  貝拉   6%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  馬林   6%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  艾薇   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  伊格尼斯   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  朵譚   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  亞爾特   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  娜雅   3%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  希爾菲亞   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  卡恩   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  洛卡   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  瑟蕾娜   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  希林   1.6%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  希耶爾   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  伊芙莉亞   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  泰菈   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  亞爾珍   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  諾克斯   0.4%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  路克 (守護者)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  巴烏 (守護者)   15%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  波里 (聖騎士)   15%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  伊格尼斯 (狂戰士)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  杜里 (斧戰士)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  霍雅 (格鬥家)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  卡恩 (狂戰士)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  莫魯 (斧戰士)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  弗洛倫 (聖騎士)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  恩菲 (格鬥家)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  亞爾珍 (守護者)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  芙莉達 (狂戰士)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  格拉尼特 (斧戰士)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  奧德里克 (聖騎士)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  米爾 (格鬥家)   0.4%</p>
 <div class="gap"></div>
 <p><span class="s">機率顯示時四捨五入至小數點。召喚結果由伺服器決定。</span></p>
 <div class="gap"></div>
-<h2>裝備召喚機率</h2>
+<h2>輸出召喚 機率</h2>
+<p><b>各等級機率</b>  （基本機率 / 含保底的實際平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>保底</b>  連續79次未出現傳說以上時，第80次必定為傳說。出現傳說以上時從0重新計算。</p>
+<p>坦克 · 輸出 · 輔助召喚共用保底次數。</p>
+<p><b>里程</b>  每次1點，300點可換傳說角色自選券</p>
+<p><b>同等級內均等</b> · 已擁有的角色突破 +1</p>
+<div class="gap"></div>
+<p><b>個別機率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  托托 (獵人)   22.5%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  米娜 (法師)   22.5%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  卡雅 (刺客)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  艾林 (神射手)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  馬林 (法師)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  娜雅 (刺客)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  亞爾特 (神射手)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  艾薇 (咒術師)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  洛卡 (獵人)   4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  希林 (咒術師)   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  諾克斯 (刺客)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  海松 (獵人)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  希耶爾 (神射手)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  伊芙莉亞 (法師)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  撒哈拉 (咒術師)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">機率顯示時四捨五入至小數點。召喚結果由伺服器決定。</span></p>
+<div class="gap"></div>
+<h2>輔助召喚 機率</h2>
+<p><b>各等級機率</b>  （基本機率 / 含保底的實際平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>保底</b>  連續79次未出現傳說以上時，第80次必定為傳說。出現傳說以上時從0重新計算。</p>
+<p>坦克 · 輸出 · 輔助召喚共用保底次數。</p>
+<p><b>里程</b>  每次1點，300點可換傳說角色自選券</p>
+<p><b>同等級內均等</b> · 已擁有的角色突破 +1</p>
+<div class="gap"></div>
+<p><b>個別機率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  露露 (治療師)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  貝拉 (祭司)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  梅洛 (吟遊詩人)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  波咕 (鍊金術師)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  朵譚 (治療師)   7.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  黛西 (妖精)   7.5%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  希爾菲亞 (祭司)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  坎塔 (吟遊詩人)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  賽吉 (鍊金術師)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  楚瓏 (妖精)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  泰菈 (祭司)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  菲尼亞 (治療師)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  塞壬 (吟遊詩人)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  艾利克西亞 (鍊金術師)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  蒂塔妮婭 (妖精)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">機率顯示時四捨五入至小數點。召喚結果由伺服器決定。</span></p>
+<div class="gap"></div>
+<h2>坦克武器召喚 機率</h2>
 <p><b>各等級機率</b>  （基本機率 / 含保底的實際平均）</p>
 <p>  <span class="c" style="--c:#a9a3b8">普通</span>   40%   /   39.92%</p>
 <p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.24%</p>
@@ -148,143 +255,464 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft Jheng
 <p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
 <p>  <span class="c" style="--c:#ffc94d">不朽</span>   0.05%   /   0.05%</p>
 <div class="gap"></div>
-<p><b>保底</b>  連續79次未出現傳說以上時，第80次必定為傳說。出現傳說以上時從0重新計算</p>
+<p><b>保底</b>  連續79次未出現傳說以上時，第80次必定為傳說。出現傳說以上時從0重新計算。</p>
+<p>保底次數依武器 · 防具 · 飾品分開計算，坦克 · 輸出 · 輔助則共用。</p>
 <p><b>里程</b>  每次1點，1000點可換不朽裝備自選券</p>
-<p><b>部位</b>  武器 40% · 防具 30% · 飾品 30%  · 部位內種類均等</p>
+<h2>同等級內機率全部相同</h2>
 <div class="gap"></div>
 <p><b>個別機率</b>（基本）</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  普通劍   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  普通大劍   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  普通短劍   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  普通飛鏢   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  普通弓   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  普通弩   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  普通法杖   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  普通魔杖   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  普通寶珠   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  普通聖典   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  普通長袍   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  普通布甲   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  普通鎖子甲   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  普通戒指   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  普通項鍊   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">普通</span>  普通手環   4%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  高級劍   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  高級大劍   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  高級短劍   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  高級飛鏢   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  高級弓   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  高級弩   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  高級法杖   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  高級魔杖   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  高級寶珠   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  高級聖典   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  高級長袍   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  高級布甲   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  高級鎖子甲   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  高級戒指   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  高級項鍊   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  高級手環   3.13%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  稀有劍   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  稀有大劍   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  稀有短劍   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  稀有飛鏢   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  稀有弓   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  稀有弩   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  稀有法杖   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  稀有魔杖   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  稀有寶珠   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  稀有聖典   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  稀有長袍   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  稀有布甲   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  稀有鎖子甲   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  稀有戒指   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  稀有項鍊   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">稀有</span>  稀有手環   1.7%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  英雄劍   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  英雄大劍   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  英雄短劍   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  英雄飛鏢   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  英雄弓   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  英雄弩   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  英雄法杖   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  英雄魔杖   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  英雄寶珠   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  英雄聖典   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  英雄長袍   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  英雄布甲   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  英雄鎖子甲   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  英雄戒指   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  英雄項鍊   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  英雄手環   0.8%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  傳說劍   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  傳說大劍   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  傳說短劍   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  傳說飛鏢   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  傳說弓   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  傳說弩   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  傳說法杖   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  傳說魔杖   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  傳說寶珠   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  傳說聖典   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  傳說長袍   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  傳說布甲   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  傳說鎖子甲   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  傳說戒指   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  傳說項鍊   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">傳說</span>  傳說手環   0.25%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  神話劍   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  神話大劍   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  神話短劍   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  神話飛鏢   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  神話弓   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  神話弩   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  神話法杖   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  神話魔杖   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  神話寶珠   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  神話聖典   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  神話長袍   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  神話布甲   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  神話鎖子甲   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  神話戒指   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  神話項鍊   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  神話手環   0.09%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  超越劍   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  超越大劍   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  超越短劍   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  超越飛鏢   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  超越弓   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  超越弩   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  超越法杖   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  超越魔杖   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  超越寶珠   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  超越聖典   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  超越長袍   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  超越布甲   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  超越鎖子甲   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  超越戒指   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  超越項鍊   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  超越手環   0.025%</p>
-<p>  <span class="c" style="--c:#ffc94d">不朽</span>  不朽劍   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不朽</span>  不朽大劍   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不朽</span>  不朽短劍   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不朽</span>  不朽飛鏢   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不朽</span>  不朽弓   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不朽</span>  不朽弩   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不朽</span>  不朽法杖   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不朽</span>  不朽魔杖   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不朽</span>  不朽寶珠   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不朽</span>  不朽聖典   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不朽</span>  不朽長袍   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">不朽</span>  不朽布甲   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">不朽</span>  不朽鎖子甲   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">不朽</span>  不朽戒指   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">不朽</span>  不朽項鍊   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">不朽</span>  不朽手環   0.005%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  劍   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  大劍   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  斧頭   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  盾牌   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  拳套   8%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  劍   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  大劍   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  斧頭   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  盾牌   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  拳套   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  劍   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  大劍   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  斧頭   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  盾牌   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  拳套   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  劍   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  大劍   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  斧頭   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  盾牌   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  拳套   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  劍   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  大劍   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  斧頭   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  盾牌   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  拳套   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  劍   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  大劍   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  斧頭   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  盾牌   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  拳套   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  劍   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  大劍   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  斧頭   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  盾牌   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  拳套   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  劍   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  大劍   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  斧頭   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  盾牌   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  拳套   0.01%</p>
 <div class="gap"></div>
 <p><span class="s">機率顯示時四捨五入至小數點。召喚結果由伺服器決定。</span></p>
 <div class="gap"></div>
-<h2>遺物召喚機率</h2>
+<h2>坦克防具召喚 機率</h2>
+<p><b>各等級機率</b>  （基本機率 / 含保底的實際平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>保底</b>  連續79次未出現傳說以上時，第80次必定為傳說。出現傳說以上時從0重新計算。</p>
+<p>保底次數依武器 · 防具 · 飾品分開計算，坦克 · 輸出 · 輔助則共用。</p>
+<p><b>里程</b>  每次1點，1000點可換不朽裝備自選券</p>
+<h2>同等級內機率全部相同</h2>
+<div class="gap"></div>
+<p><b>個別機率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  板甲   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  毛皮甲   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  矮人重甲   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  聖騎士鎧甲   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  武道服   8%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  板甲   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  毛皮甲   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  矮人重甲   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  聖騎士鎧甲   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  武道服   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  板甲   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  毛皮甲   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  矮人重甲   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  聖騎士鎧甲   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  武道服   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  板甲   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  毛皮甲   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  矮人重甲   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  聖騎士鎧甲   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  武道服   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  板甲   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  毛皮甲   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  矮人重甲   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  聖騎士鎧甲   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  武道服   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  板甲   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  毛皮甲   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  矮人重甲   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  聖騎士鎧甲   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  武道服   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  板甲   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  毛皮甲   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  矮人重甲   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  聖騎士鎧甲   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  武道服   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  板甲   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  毛皮甲   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  矮人重甲   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  聖騎士鎧甲   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  武道服   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">機率顯示時四捨五入至小數點。召喚結果由伺服器決定。</span></p>
+<div class="gap"></div>
+<h2>坦克飾品召喚 機率</h2>
+<p><b>各等級機率</b>  （基本機率 / 含保底的實際平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>保底</b>  連續99次未出現傳說以上時，第100次必定為傳說。出現傳說以上時從0重新計算。</p>
+<p>保底次數依武器 · 防具 · 飾品分開計算，坦克 · 輸出 · 輔助則共用。</p>
+<p><b>里程</b>  每次1點，1000點可換不朽裝備自選券</p>
+<h2>同等級內機率全部相同</h2>
+<div class="gap"></div>
+<p><b>個別機率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  手環   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  腰帶   20%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  手環   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  腰帶   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  手環   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  腰帶   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  手環   4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  腰帶   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  手環   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  腰帶   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  手環   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  腰帶   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  手環   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  腰帶   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  手環   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  腰帶   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">機率顯示時四捨五入至小數點。召喚結果由伺服器決定。</span></p>
+<div class="gap"></div>
+<h2>輸出武器召喚 機率</h2>
+<p><b>各等級機率</b>  （基本機率 / 含保底的實際平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>保底</b>  連續79次未出現傳說以上時，第80次必定為傳說。出現傳說以上時從0重新計算。</p>
+<p>保底次數依武器 · 防具 · 飾品分開計算，坦克 · 輸出 · 輔助則共用。</p>
+<p><b>里程</b>  每次1點，1000點可換不朽裝備自選券</p>
+<h2>同等級內機率全部相同</h2>
+<div class="gap"></div>
+<p><b>個別機率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  短劍   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  弩   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  弓   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  法杖   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  魔杖   8%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  短劍   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  弩   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  弓   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  法杖   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  魔杖   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  短劍   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  弩   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  弓   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  法杖   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  魔杖   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  短劍   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  弩   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  弓   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  法杖   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  魔杖   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  短劍   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  弩   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  弓   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  法杖   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  魔杖   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  短劍   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  弩   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  弓   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  法杖   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  魔杖   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  短劍   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  弩   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  弓   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  法杖   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  魔杖   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  短劍   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  弩   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  弓   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  法杖   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  魔杖   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">機率顯示時四捨五入至小數點。召喚結果由伺服器決定。</span></p>
+<div class="gap"></div>
+<h2>輸出防具召喚 機率</h2>
+<p><b>各等級機率</b>  （基本機率 / 含保底的實際平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>保底</b>  連續79次未出現傳說以上時，第80次必定為傳說。出現傳說以上時從0重新計算。</p>
+<p>保底次數依武器 · 防具 · 飾品分開計算，坦克 · 輸出 · 輔助則共用。</p>
+<p><b>里程</b>  每次1點，1000點可換不朽裝備自選券</p>
+<h2>同等級內機率全部相同</h2>
+<div class="gap"></div>
+<p><b>個別機率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  暗影衣   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  狩獵外套   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  疾風衣   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  星辰長袍   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  咒術袍   8%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  暗影衣   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  狩獵外套   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  疾風衣   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  星辰長袍   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  咒術袍   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  暗影衣   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  狩獵外套   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  疾風衣   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  星辰長袍   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  咒術袍   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  暗影衣   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  狩獵外套   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  疾風衣   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  星辰長袍   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  咒術袍   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  暗影衣   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  狩獵外套   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  疾風衣   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  星辰長袍   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  咒術袍   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  暗影衣   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  狩獵外套   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  疾風衣   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  星辰長袍   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  咒術袍   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  暗影衣   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  狩獵外套   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  疾風衣   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  星辰長袍   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  咒術袍   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  暗影衣   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  狩獵外套   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  疾風衣   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  星辰長袍   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  咒術袍   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">機率顯示時四捨五入至小數點。召喚結果由伺服器決定。</span></p>
+<div class="gap"></div>
+<h2>輸出飾品召喚 機率</h2>
+<p><b>各等級機率</b>  （基本機率 / 含保底的實際平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>保底</b>  連續99次未出現傳說以上時，第100次必定為傳說。出現傳說以上時從0重新計算。</p>
+<p>保底次數依武器 · 防具 · 飾品分開計算，坦克 · 輸出 · 輔助則共用。</p>
+<p><b>里程</b>  每次1點，1000點可換不朽裝備自選券</p>
+<h2>同等級內機率全部相同</h2>
+<div class="gap"></div>
+<p><b>個別機率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  戒指   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  項鍊   20%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  戒指   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  項鍊   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  戒指   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  項鍊   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  戒指   4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  項鍊   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  戒指   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  項鍊   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  戒指   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  項鍊   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  戒指   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  項鍊   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  戒指   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  項鍊   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">機率顯示時四捨五入至小數點。召喚結果由伺服器決定。</span></p>
+<div class="gap"></div>
+<h2>輔助武器召喚 機率</h2>
+<p><b>各等級機率</b>  （基本機率 / 含保底的實際平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>保底</b>  連續79次未出現傳說以上時，第80次必定為傳說。出現傳說以上時從0重新計算。</p>
+<p>保底次數依武器 · 防具 · 飾品分開計算，坦克 · 輸出 · 輔助則共用。</p>
+<p><b>里程</b>  每次1點，1000點可換不朽裝備自選券</p>
+<h2>同等級內機率全部相同</h2>
+<div class="gap"></div>
+<p><b>個別機率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  聖典   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  寶珠   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  豎琴   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  藥水   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  花朵   8%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  聖典   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  寶珠   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  豎琴   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  藥水   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  花朵   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  聖典   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  寶珠   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  豎琴   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  藥水   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  花朵   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  聖典   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  寶珠   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  豎琴   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  藥水   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  花朵   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  聖典   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  寶珠   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  豎琴   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  藥水   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  花朵   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  聖典   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  寶珠   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  豎琴   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  藥水   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  花朵   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  聖典   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  寶珠   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  豎琴   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  藥水   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  花朵   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  聖典   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  寶珠   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  豎琴   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  藥水   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  花朵   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">機率顯示時四捨五入至小數點。召喚結果由伺服器決定。</span></p>
+<div class="gap"></div>
+<h2>輔助防具召喚 機率</h2>
+<p><b>各等級機率</b>  （基本機率 / 含保底的實際平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>保底</b>  連續79次未出現傳說以上時，第80次必定為傳說。出現傳說以上時從0重新計算。</p>
+<p>保底次數依武器 · 防具 · 飾品分開計算，坦克 · 輸出 · 輔助則共用。</p>
+<p><b>里程</b>  每次1點，1000點可換不朽裝備自選券</p>
+<h2>同等級內機率全部相同</h2>
+<div class="gap"></div>
+<p><b>個別機率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  祭司袍   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  治療師袍   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  燕尾服   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  研究袍   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  花瓣衣   8%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  祭司袍   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  治療師袍   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  燕尾服   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  研究袍   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  花瓣衣   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  祭司袍   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  治療師袍   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  燕尾服   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  研究袍   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  花瓣衣   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  祭司袍   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  治療師袍   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  燕尾服   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  研究袍   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  花瓣衣   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  祭司袍   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  治療師袍   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  燕尾服   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  研究袍   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  花瓣衣   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  祭司袍   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  治療師袍   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  燕尾服   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  研究袍   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  花瓣衣   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  祭司袍   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  治療師袍   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  燕尾服   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  研究袍   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  花瓣衣   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  祭司袍   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  治療師袍   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  燕尾服   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  研究袍   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  花瓣衣   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">機率顯示時四捨五入至小數點。召喚結果由伺服器決定。</span></p>
+<div class="gap"></div>
+<h2>輔助飾品召喚 機率</h2>
+<p><b>各等級機率</b>  （基本機率 / 含保底的實際平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>保底</b>  連續99次未出現傳說以上時，第100次必定為傳說。出現傳說以上時從0重新計算。</p>
+<p>保底次數依武器 · 防具 · 飾品分開計算，坦克 · 輸出 · 輔助則共用。</p>
+<p><b>里程</b>  每次1點，1000點可換不朽裝備自選券</p>
+<h2>同等級內機率全部相同</h2>
+<div class="gap"></div>
+<p><b>個別機率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  耳環   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">普通</span>  胸針   20%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  耳環   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  胸針   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  耳環   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">稀有</span>  胸針   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  耳環   4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  胸針   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  耳環   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">傳說</span>  胸針   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  耳環   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  胸針   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  耳環   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  胸針   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  耳環   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不朽</span>  胸針   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">機率顯示時四捨五入至小數點。召喚結果由伺服器決定。</span></p>
+<div class="gap"></div>
+<h2>遺物召喚 機率</h2>
 <p><b>各等級機率</b>  （基本 / 剩餘數量 / 目前機率 / 每件目前）</p>
 <p>  <span class="c" style="--c:#a9a3b8">普通</span>   50%  /  24件  /  50%  /  2.08%</p>
 <p>  <span class="c" style="--c:#4f95ff">稀有</span>   30%  /  20件  /  30%  /  1.5%</p>
@@ -395,7 +823,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft Jheng
 <div class="gap"></div>
 <p><span class="s">機率顯示時四捨五入至小數點。召喚結果由伺服器決定。</span></p>
 <div class="gap"></div>
-<h2>寵物召喚機率</h2>
+<h2>寵物召喚 機率</h2>
 <p><b>各等級機率</b>  （基本 / 剩餘數量 / 目前機率 / 每件目前）</p>
 <p>  <span class="c" style="--c:#a9a3b8">普通</span>   50%  /  30件  /  50%  /  1.67%</p>
 <p>  <span class="c" style="--c:#4f95ff">稀有</span>   30%  /  24件  /  30%  /  1.25%</p>
@@ -506,6 +934,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Microsoft Jheng
 <div class="gap"></div>
 <p><span class="s">機率顯示時四捨五入至小數點。召喚結果由伺服器決定。</span></p>
 </main>
-<footer>軟萌萬層塔 · 更新 2026-12-14</footer>
+<footer>軟萌萬層塔 · 更新 2026-12-29</footer>
 </body>
 </html>

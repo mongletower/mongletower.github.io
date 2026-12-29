@@ -4,8 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Drop Rates · Mongle Tower</title>
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" hreflang="ko" href="../ko/odds.html">
 <link rel="alternate" hreflang="en" href="../en/odds.html">
 <link rel="alternate" hreflang="ja" href="../ja/odds.html">
@@ -18,6 +16,8 @@
 <link rel="alternate" hreflang="pt-BR" href="../pt/odds.html">
 <link rel="alternate" hreflang="de" href="../de/odds.html">
 <link rel="alternate" hreflang="fr" href="../fr/odds.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 :root{--bg:#fbf7ff;--card:#fff;--ink:#3a2a4a;--sub:#7d6c8e;--pink:#e0559a;--line:#eadff3}
 *{box-sizing:border-box}
@@ -36,7 +36,6 @@ main{max-width:880px;margin:16px auto;padding:22px 24px;background:var(--card);b
 h1{font-size:24px;line-height:1.35;margin:0 0 8px;color:var(--pink)}
 h2{font-size:18px;margin:14px 0 4px}
 p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
-html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 p.li{padding-left:1.1em;text-indent:-1.1em}
 .gap{height:10px}
 .c{color:var(--c);color:color-mix(in srgb,var(--c) 70%,#2a1240)}
@@ -45,6 +44,7 @@ p.li{padding-left:1.1em;text-indent:-1.1em}
 a{color:#7a3fbf}
 footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-size:13px}
 @media (max-width:520px){main{margin:10px 8px;padding:16px}h1{font-size:21px}}
+html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 </style>
 </head>
 <body>
@@ -61,7 +61,7 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <h2>Gear Summon</h2>
 <p><span class="c" style="--c:#ffc94d">Immortal 0.05%</span>  <span class="c" style="--c:#22d3b0">Transcendent 0.25%</span>  <span class="c" style="--c:#ff4058">Mythic 0.9%</span>  <span class="c" style="--c:#ffb51e">Legendary 2.5%</span>  <span class="c" style="--c:#a463ff">Epic 8%</span>  <span class="c" style="--c:#4f95ff">Rare 17%</span>  <span class="c" style="--c:#62c94a">Uncommon 31.3%</span>  <span class="c" style="--c:#a9a3b8">Common 40%</span></p>
-<p>If no Legendary or higher appears, pull 80 is Legendary</p>
+<p>If no Legendary or higher appears, weapons · armor get a Legendary on pull 80, accessories on pull 100</p>
 <div class="gap"></div>
 <h2>Character Summon</h2>
 <p><span class="c" style="--c:#ffb51e">Legendary 2%</span>  <span class="c" style="--c:#a463ff">Epic 8%</span>  <span class="c" style="--c:#4f95ff">Rare 15%</span>  <span class="c" style="--c:#62c94a">Uncommon 30%</span>  <span class="c" style="--c:#a9a3b8">Common 45%</span></p>
@@ -82,20 +82,72 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p><span class="c" style="--c:#ffc94d">Immortal 0.05%</span>  <span class="c" style="--c:#22d3b0">Transcendent 0.25%</span>  <span class="c" style="--c:#ff4058">Mythic 0.9%</span>  <span class="c" style="--c:#ffb51e">Legendary 2.5%</span>  <span class="c" style="--c:#a463ff">Epic 8%</span>  <span class="c" style="--c:#4f95ff">Rare 17%</span>  <span class="c" style="--c:#62c94a">Uncommon 31.3%</span>  <span class="c" style="--c:#a9a3b8">Common 40%</span></p>
 <div class="gap"></div>
 <h2>Gear Merge</h2>
-<p>Combine gear of the same grade into 1 piece one grade higher (random type).</p>
-<p>On failure, half the gear (rounded down) is returned and the next success chance for that grade goes up.</p>
+<p>Combine gear of the same grade and slot into 1 piece one grade higher.</p>
+<p>The result is one of the types you added. If 3 of 5 are the same type, that type has a 60% chance.</p>
+<p>On failure you get back half (rounded down), starting with the type you added most, and the next success chance goes up. Weapons · armor · accessories count separately.</p>
 <div class="gap"></div>
-<p><span class="c" style="--c:#a9a3b8">Common</span> x3 &gt; <span class="c" style="--c:#62c94a">Uncommon</span>  Success 100% (+10% per failure, now 100%)</p>
-<p><span class="c" style="--c:#62c94a">Uncommon</span> x3 &gt; <span class="c" style="--c:#4f95ff">Rare</span>  Success 70% (+10% per failure, now 70%)</p>
-<p><span class="c" style="--c:#4f95ff">Rare</span> x4 &gt; <span class="c" style="--c:#a463ff">Epic</span>  Success 50% (+10% per failure, now 50%) · Essence 8 · Crystal 0</p>
-<p><span class="c" style="--c:#a463ff">Epic</span> x5 &gt; <span class="c" style="--c:#ffb51e">Legendary</span>  Success 30% (+10% per failure, now 30%) · Essence 23 · Crystal 38</p>
-<p><span class="c" style="--c:#ffb51e">Legendary</span> x5 &gt; <span class="c" style="--c:#ff4058">Mythic</span>  Success 30% (+10% per failure, now 30%) · Essence 38 · Crystal 150</p>
-<p><span class="c" style="--c:#ff4058">Mythic</span> x5 &gt; <span class="c" style="--c:#22d3b0">Transcendent</span>  Success 25% (+10% per failure, now 25%) · Essence 113 · Crystal 450</p>
-<p><span class="c" style="--c:#22d3b0">Transcendent</span> x5 &gt; <span class="c" style="--c:#ffc94d">Immortal</span>  Success 20% (+10% per failure, now 20%) · Essence 300 · Crystal 1.13K</p>
+<p><span class="c" style="--c:#a9a3b8">Common</span> x3 &gt; <span class="c" style="--c:#62c94a">Uncommon</span>  Success 100%</p>
+<p><span class="c" style="--c:#62c94a">Uncommon</span> x3 &gt; <span class="c" style="--c:#4f95ff">Rare</span>  Success 70% (+30% per failure)</p>
+<p><span class="c" style="--c:#4f95ff">Rare</span> x4 &gt; <span class="c" style="--c:#a463ff">Epic</span>  Success 50% (+30% per failure) · Essence 8 · Crystal 0</p>
+<p><span class="c" style="--c:#a463ff">Epic</span> x5 &gt; <span class="c" style="--c:#ffb51e">Legendary</span>  Success 30% (+30% per failure) · Essence 23 · Crystal 38</p>
+<p><span class="c" style="--c:#ffb51e">Legendary</span> x5 &gt; <span class="c" style="--c:#ff4058">Mythic</span>  Success 30% (+30% per failure) · Essence 38 · Crystal 150</p>
+<p><span class="c" style="--c:#ff4058">Mythic</span> x5 &gt; <span class="c" style="--c:#22d3b0">Transcendent</span>  Success 25% (+30% per failure) · Essence 113 · Crystal 450</p>
+<p><span class="c" style="--c:#22d3b0">Transcendent</span> x5 &gt; <span class="c" style="--c:#ffc94d">Immortal</span>  Success 20% (+30% per failure) · Essence 300 · Crystal 1.13K</p>
 <div class="gap"></div>
-<p>Slot of the new gear: Weapon 40% · Armor 30% · Accessory 30%, each type equally likely within a slot</p>
+<p>Merge All skips locked gear and gear with Cube lines, starts with the most common types and merges all the way up to Immortal. Essence and Crystals for Evolution are kept.</p>
 <div class="gap"></div>
-<h2>Characters Summon Rates</h2>
+<h2>Cube</h2>
+<p>Adds bonus lines to gear of Epic grade or higher. Low: 1 line · Mid: 2 lines · High and up: 3 lines.</p>
+<p>Every roll replaces all unlocked lines. Every line adds the Power shown.</p>
+<div class="gap"></div>
+<h2>Grade-up chance (per roll)</h2>
+<p><span class="c" style="--c:#9aa0a6">Low</span> &gt; <span class="c" style="--c:#3d8bfd">Mid</span>  8% · guaranteed within 30 rolls</p>
+<p><span class="c" style="--c:#3d8bfd">Mid</span> &gt; <span class="c" style="--c:#a54ee0">High</span>  3% · guaranteed within 90 rolls</p>
+<p><span class="c" style="--c:#a54ee0">High</span> &gt; <span class="c" style="--c:#f5a623">Top</span>  0.8% · guaranteed within 300 rolls</p>
+<div class="gap"></div>
+<p><b>Cubes per roll</b>  No lines locked: 1 · 1 locked: 2 · 2 locked: 4</p>
+<div class="gap"></div>
+<h2>How strong a line can be</h2>
+<p><span class="c" style="--c:#9aa0a6">Low</span>  +1,000~2,000 100.0%</p>
+<p><span class="c" style="--c:#3d8bfd">Mid</span>  +1,000~2,000 63.0% · +2,000~3,000 37.0%</p>
+<p><span class="c" style="--c:#a54ee0">High</span>  +1,000~2,000 48.1% · +2,000~3,000 28.2% · +3,000~4,000 23.7%</p>
+<p><span class="c" style="--c:#f5a623">Top</span>  +1,000~2,000 39.7% · +2,000~3,000 23.3% · +3,000~4,000 19.6% · +4,000~5,000 17.5%</p>
+<div class="gap"></div>
+<h2>Line types (per line)</h2>
+<p>ATK  10%  (ATK up)</p>
+<p>HP  10%  (HP up)</p>
+<p>ATK &amp; HP  10%  (ATK and HP both up)</p>
+<p>Boss DMG  9%  (1.5x effect against bosses)</p>
+<p>DMG to Trait Monsters  9%  (1.5x effect against monsters with traits)</p>
+<p>Skill DMG  9%  (Stronger skills)</p>
+<p>Crit DMG  9%  (Stronger Crits)</p>
+<p>Basic Attack DMG  8%  (Stronger Basic Attacks)</p>
+<p>Element Advantage DMG  8%  (Stronger with element advantage)</p>
+<p>Healing &amp; Shields  6%  (Bigger heals and shields)</p>
+<p>DMG Taken Reduction  8%  (Less DMG taken when hit)</p>
+<p>Arena DMG  4%  (2.5x effect in the Arena)</p>
+<div class="gap"></div>
+<p><b>Party buff lines</b>  From High, each line has a 4% chance to be one of these instead of a line above (six kinds, equal odds · Power +500~2,500). The same buff counts only once, and in the Arena only the Power applies</p>
+<p>Hawk Eye  0.67%  (all three: Crit Rate +10%)</p>
+<p>Wind Shoes  0.67%  (all three: ATK SPD +10%)</p>
+<p>Giant&#39;s Heart  0.67%  (all three: Max HP +20%)</p>
+<p>Steel Skin  0.67%  (all three: DMG Taken -10%)</p>
+<p>Star Wisdom  0.67%  (all three: Skill DMG +15%)</p>
+<p>Swift Hourglass  0.67%  (all three: Cooldown -10%)</p>
+<div class="gap"></div>
+<h2>Golden Goblin</h2>
+<p>Appears once every 5–15 min while you hunt with the game open (avg. 10 min · faster at higher speed) · up to 10 per day</p>
+<p>Not on boss or enhanced floors, in the Endless Tower, Temples or Offline Rewards</p>
+<p>Same HP as that floor&#39;s monsters · it never attacks or runs away</p>
+<div class="gap"></div>
+<p>Rewards when caught</p>
+<p class="li">· Gold 100% (worth 5 bosses)</p>
+<p class="li">· Each material is rolled separately: Upgrade Stone 60% · Element Stone 50% · Refine Stone 40% · Essence 40% · Growth Fruit 30% · Ancient Shard 30% · Crystal 30%</p>
+<p>  (amount = what you&#39;d get hunting 20 min on that floor)</p>
+<p class="li">· 50 Gems 5%</p>
+<p class="li">· Gear x1 3% (<span class="c" style="--c:#ffb51e">Legendary 5%</span>  <span class="c" style="--c:#a463ff">Epic 25%</span>  <span class="c" style="--c:#4f95ff">Rare 70%</span>)</p>
+<div class="gap"></div>
+<h2>Tank Summon Rates</h2>
 <p><b>Rates by grade</b>  (base rate / actual average incl. pity)</p>
 <p>  <span class="c" style="--c:#a9a3b8">Common</span>   45%   /   44.77%</p>
 <p>  <span class="c" style="--c:#62c94a">Uncommon</span>   30%   /   29.85%</p>
@@ -103,40 +155,95 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p>  <span class="c" style="--c:#a463ff">Epic</span>   8%   /   7.96%</p>
 <p>  <span class="c" style="--c:#ffb51e">Legendary</span>   2%   /   2.5%</p>
 <div class="gap"></div>
-<p><b>Pity</b>  If no Legendary or higher appears in 79 pulls, pull 80 is a guaranteed Legendary. The count resets to 0 whenever a Legendary or higher appears</p>
+<p><b>Pity</b>  If no Legendary or higher appears in 79 pulls, pull 80 is a guaranteed Legendary. The count resets to 0 whenever a Legendary or higher appears.</p>
+<p>Tank · DPS · Support summons share one pity count.</p>
 <p><b>Mileage</b>  1 pt per pull, 300 pts for Legendary Character Selector</p>
 <p><b>Equal within the same grade</b> · Owned characters get Breakthrough +1</p>
 <div class="gap"></div>
 <p><b>Individual rates</b> (base)</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Luke   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Mina   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Toto   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Silvie   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Lulu   9%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Elin   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Kaya   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Bau   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Bella   6%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Marin   6%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Ivy   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Ignis   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Dodam   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Arte   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Naya   3%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Sylphia   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Kaen   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Roka   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Serena   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Sirin   1.6%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Ciel   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Ifria   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Terra   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Argen   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Nox   0.4%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Luke (Guardian)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Bau (Guardian)   15%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Bori (Paladin)   15%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Ignis (Berserker)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Duri (Axe Warrior)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Hoya (Fighter)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Kaen (Berserker)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Moru (Axe Warrior)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Floren (Paladin)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Eunbi (Fighter)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Argen (Guardian)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Frida (Berserker)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Granit (Axe Warrior)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Aldric (Paladin)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Mir (Fighter)   0.4%</p>
 <div class="gap"></div>
 <p><span class="s">Rates are rounded for display. Summon results are decided on the server.</span></p>
 <div class="gap"></div>
-<h2>Gear Summon Rates</h2>
+<h2>DPS Summon Rates</h2>
+<p><b>Rates by grade</b>  (base rate / actual average incl. pity)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>Pity</b>  If no Legendary or higher appears in 79 pulls, pull 80 is a guaranteed Legendary. The count resets to 0 whenever a Legendary or higher appears.</p>
+<p>Tank · DPS · Support summons share one pity count.</p>
+<p><b>Mileage</b>  1 pt per pull, 300 pts for Legendary Character Selector</p>
+<p><b>Equal within the same grade</b> · Owned characters get Breakthrough +1</p>
+<div class="gap"></div>
+<p><b>Individual rates</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Toto (Hunter)   22.5%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Mina (Mage)   22.5%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Kaya (Assassin)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Elin (Marksman)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Marin (Mage)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Naya (Assassin)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Arte (Marksman)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Ivy (Shaman)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Roka (Hunter)   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Sirin (Shaman)   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Nox (Assassin)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Haesol (Hunter)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Ciel (Marksman)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Ifria (Mage)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Sahara (Shaman)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">Rates are rounded for display. Summon results are decided on the server.</span></p>
+<div class="gap"></div>
+<h2>Support Summon Rates</h2>
+<p><b>Rates by grade</b>  (base rate / actual average incl. pity)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>Pity</b>  If no Legendary or higher appears in 79 pulls, pull 80 is a guaranteed Legendary. The count resets to 0 whenever a Legendary or higher appears.</p>
+<p>Tank · DPS · Support summons share one pity count.</p>
+<p><b>Mileage</b>  1 pt per pull, 300 pts for Legendary Character Selector</p>
+<p><b>Equal within the same grade</b> · Owned characters get Breakthrough +1</p>
+<div class="gap"></div>
+<p><b>Individual rates</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Lulu (Healer)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Bella (Cleric)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Melo (Bard)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Bogle (Alchemist)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Dodam (Healer)   7.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Daisy (Fairy)   7.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Sylphia (Cleric)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Canta (Bard)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Sage (Alchemist)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Chorong (Fairy)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Terra (Cleric)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Finia (Healer)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Siren (Bard)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Elixia (Alchemist)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Titania (Fairy)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">Rates are rounded for display. Summon results are decided on the server.</span></p>
+<div class="gap"></div>
+<h2>Tank Weapon Summon Rates</h2>
 <p><b>Rates by grade</b>  (base rate / actual average incl. pity)</p>
 <p>  <span class="c" style="--c:#a9a3b8">Common</span>   40%   /   39.92%</p>
 <p>  <span class="c" style="--c:#62c94a">Uncommon</span>   31.3%   /   31.24%</p>
@@ -147,139 +254,460 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <p>  <span class="c" style="--c:#22d3b0">Transcendent</span>   0.25%   /   0.25%</p>
 <p>  <span class="c" style="--c:#ffc94d">Immortal</span>   0.05%   /   0.05%</p>
 <div class="gap"></div>
-<p><b>Pity</b>  If no Legendary or higher appears in 79 pulls, pull 80 is a guaranteed Legendary. The count resets to 0 whenever a Legendary or higher appears</p>
+<p><b>Pity</b>  If no Legendary or higher appears in 79 pulls, pull 80 is a guaranteed Legendary. The count resets to 0 whenever a Legendary or higher appears.</p>
+<p>Weapons · armor · accessories have separate pity counts, each shared by Tank · DPS · Support.</p>
 <p><b>Mileage</b>  1 pt per pull, 1000 pts for Immortal Gear Selector</p>
-<p><b>Slot</b>  Weapon 40% · Armor 30% · Accessory 30%  · types are equal within a slot</p>
+<h2>Equal odds for everything within the same grade</h2>
 <div class="gap"></div>
 <p><b>Individual rates</b> (base)</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Common Sword   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Common Greatsword   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Common Dagger   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Common Shuriken   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Common Bow   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Common Crossbow   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Common Staff   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Common Wand   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Common Orb   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Common Holy Tome   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Common Robe   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Common Cloth Armor   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Common Chainmail   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Common Ring   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Common Necklace   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Common Bracelet   4%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Uncommon Sword   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Uncommon Greatsword   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Uncommon Dagger   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Uncommon Shuriken   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Uncommon Bow   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Uncommon Crossbow   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Uncommon Staff   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Uncommon Wand   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Uncommon Orb   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Uncommon Holy Tome   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Uncommon Robe   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Uncommon Cloth Armor   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Uncommon Chainmail   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Uncommon Ring   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Uncommon Necklace   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Uncommon Bracelet   3.13%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Rare Sword   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Rare Greatsword   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Rare Dagger   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Rare Shuriken   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Rare Bow   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Rare Crossbow   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Rare Staff   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Rare Wand   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Rare Orb   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Rare Holy Tome   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Rare Robe   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Rare Cloth Armor   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Rare Chainmail   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Rare Ring   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Rare Necklace   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Rare Bracelet   1.7%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Epic Sword   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Epic Greatsword   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Epic Dagger   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Epic Shuriken   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Epic Bow   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Epic Crossbow   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Epic Staff   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Epic Wand   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Epic Orb   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Epic Holy Tome   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Epic Robe   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Epic Cloth Armor   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Epic Chainmail   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Epic Ring   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Epic Necklace   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">Epic</span>  Epic Bracelet   0.8%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Legendary Sword   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Legendary Greatsword   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Legendary Dagger   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Legendary Shuriken   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Legendary Bow   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Legendary Crossbow   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Legendary Staff   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Legendary Wand   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Legendary Orb   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Legendary Holy Tome   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Legendary Robe   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Legendary Cloth Armor   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Legendary Chainmail   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Legendary Ring   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Legendary Necklace   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Legendary Bracelet   0.25%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Mythic Sword   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Mythic Greatsword   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Mythic Dagger   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Mythic Shuriken   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Mythic Bow   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Mythic Crossbow   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Mythic Staff   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Mythic Wand   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Mythic Orb   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Mythic Holy Tome   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Mythic Robe   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Mythic Cloth Armor   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Mythic Chainmail   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Mythic Ring   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Mythic Necklace   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Mythic Bracelet   0.09%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Transcendent Sword   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Transcendent Greatsword   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Transcendent Dagger   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Transcendent Shuriken   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Transcendent Bow   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Transcendent Crossbow   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Transcendent Staff   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Transcendent Wand   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Transcendent Orb   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Transcendent Holy Tome   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Transcendent Robe   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Transcendent Cloth Armor   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Transcendent Chainmail   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Transcendent Ring   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Transcendent Necklace   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Transcendent Bracelet   0.025%</p>
-<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Immortal Sword   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Immortal Greatsword   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Immortal Dagger   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Immortal Shuriken   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Immortal Bow   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Immortal Crossbow   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Immortal Staff   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Immortal Wand   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Immortal Orb   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Immortal Holy Tome   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Immortal Robe   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Immortal Cloth Armor   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Immortal Chainmail   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Immortal Ring   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Immortal Necklace   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Immortal Bracelet   0.005%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Sword   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Greatsword   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Axe   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Shield   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Gauntlet   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Sword   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Greatsword   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Axe   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Shield   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Gauntlet   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Sword   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Greatsword   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Axe   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Shield   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Gauntlet   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Sword   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Greatsword   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Axe   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Shield   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Gauntlet   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Sword   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Greatsword   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Axe   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Shield   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Gauntlet   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Sword   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Greatsword   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Axe   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Shield   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Gauntlet   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Sword   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Greatsword   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Axe   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Shield   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Gauntlet   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Sword   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Greatsword   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Axe   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Shield   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Gauntlet   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Rates are rounded for display. Summon results are decided on the server.</span></p>
+<div class="gap"></div>
+<h2>Tank Armor Summon Rates</h2>
+<p><b>Rates by grade</b>  (base rate / actual average incl. pity)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Pity</b>  If no Legendary or higher appears in 79 pulls, pull 80 is a guaranteed Legendary. The count resets to 0 whenever a Legendary or higher appears.</p>
+<p>Weapons · armor · accessories have separate pity counts, each shared by Tank · DPS · Support.</p>
+<p><b>Mileage</b>  1 pt per pull, 1000 pts for Immortal Gear Selector</p>
+<h2>Equal odds for everything within the same grade</h2>
+<div class="gap"></div>
+<p><b>Individual rates</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Plate Armor   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Fur Armor   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Dwarven Armor   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Paladin Armor   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Fighter Gi   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Plate Armor   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Fur Armor   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Dwarven Armor   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Paladin Armor   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Fighter Gi   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Plate Armor   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Fur Armor   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Dwarven Armor   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Paladin Armor   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Fighter Gi   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Plate Armor   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Fur Armor   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Dwarven Armor   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Paladin Armor   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Fighter Gi   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Plate Armor   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Fur Armor   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Dwarven Armor   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Paladin Armor   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Fighter Gi   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Plate Armor   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Fur Armor   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Dwarven Armor   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Paladin Armor   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Fighter Gi   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Plate Armor   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Fur Armor   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Dwarven Armor   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Paladin Armor   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Fighter Gi   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Plate Armor   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Fur Armor   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Dwarven Armor   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Paladin Armor   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Fighter Gi   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Rates are rounded for display. Summon results are decided on the server.</span></p>
+<div class="gap"></div>
+<h2>Tank Accessory Summon Rates</h2>
+<p><b>Rates by grade</b>  (base rate / actual average incl. pity)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Pity</b>  If no Legendary or higher appears in 99 pulls, pull 100 is a guaranteed Legendary. The count resets to 0 whenever a Legendary or higher appears.</p>
+<p>Weapons · armor · accessories have separate pity counts, each shared by Tank · DPS · Support.</p>
+<p><b>Mileage</b>  1 pt per pull, 1000 pts for Immortal Gear Selector</p>
+<h2>Equal odds for everything within the same grade</h2>
+<div class="gap"></div>
+<p><b>Individual rates</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Bracelet   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Belt   20%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Bracelet   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Belt   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Bracelet   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Belt   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Bracelet   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Belt   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Bracelet   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Belt   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Bracelet   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Belt   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Bracelet   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Belt   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Bracelet   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Belt   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">Rates are rounded for display. Summon results are decided on the server.</span></p>
+<div class="gap"></div>
+<h2>DPS Weapon Summon Rates</h2>
+<p><b>Rates by grade</b>  (base rate / actual average incl. pity)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Pity</b>  If no Legendary or higher appears in 79 pulls, pull 80 is a guaranteed Legendary. The count resets to 0 whenever a Legendary or higher appears.</p>
+<p>Weapons · armor · accessories have separate pity counts, each shared by Tank · DPS · Support.</p>
+<p><b>Mileage</b>  1 pt per pull, 1000 pts for Immortal Gear Selector</p>
+<h2>Equal odds for everything within the same grade</h2>
+<div class="gap"></div>
+<p><b>Individual rates</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Dagger   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Crossbow   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Bow   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Staff   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Wand   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Dagger   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Crossbow   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Bow   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Staff   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Wand   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Dagger   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Crossbow   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Bow   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Staff   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Wand   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Dagger   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Crossbow   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Bow   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Staff   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Wand   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Dagger   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Crossbow   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Bow   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Staff   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Wand   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Dagger   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Crossbow   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Bow   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Staff   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Wand   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Dagger   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Crossbow   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Bow   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Staff   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Wand   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Dagger   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Crossbow   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Bow   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Staff   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Wand   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Rates are rounded for display. Summon results are decided on the server.</span></p>
+<div class="gap"></div>
+<h2>DPS Armor Summon Rates</h2>
+<p><b>Rates by grade</b>  (base rate / actual average incl. pity)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Pity</b>  If no Legendary or higher appears in 79 pulls, pull 80 is a guaranteed Legendary. The count resets to 0 whenever a Legendary or higher appears.</p>
+<p>Weapons · armor · accessories have separate pity counts, each shared by Tank · DPS · Support.</p>
+<p><b>Mileage</b>  1 pt per pull, 1000 pts for Immortal Gear Selector</p>
+<h2>Equal odds for everything within the same grade</h2>
+<div class="gap"></div>
+<p><b>Individual rates</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Shadow Garb   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Hunting Coat   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Wind Garb   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Star Robe   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Shaman Robe   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Shadow Garb   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Hunting Coat   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Wind Garb   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Star Robe   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Shaman Robe   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Shadow Garb   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Hunting Coat   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Wind Garb   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Star Robe   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Shaman Robe   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Shadow Garb   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Hunting Coat   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Wind Garb   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Star Robe   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Shaman Robe   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Shadow Garb   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Hunting Coat   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Wind Garb   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Star Robe   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Shaman Robe   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Shadow Garb   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Hunting Coat   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Wind Garb   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Star Robe   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Shaman Robe   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Shadow Garb   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Hunting Coat   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Wind Garb   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Star Robe   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Shaman Robe   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Shadow Garb   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Hunting Coat   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Wind Garb   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Star Robe   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Shaman Robe   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Rates are rounded for display. Summon results are decided on the server.</span></p>
+<div class="gap"></div>
+<h2>DPS Accessory Summon Rates</h2>
+<p><b>Rates by grade</b>  (base rate / actual average incl. pity)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Pity</b>  If no Legendary or higher appears in 99 pulls, pull 100 is a guaranteed Legendary. The count resets to 0 whenever a Legendary or higher appears.</p>
+<p>Weapons · armor · accessories have separate pity counts, each shared by Tank · DPS · Support.</p>
+<p><b>Mileage</b>  1 pt per pull, 1000 pts for Immortal Gear Selector</p>
+<h2>Equal odds for everything within the same grade</h2>
+<div class="gap"></div>
+<p><b>Individual rates</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Ring   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Necklace   20%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Ring   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Necklace   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Ring   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Necklace   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Ring   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Necklace   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Ring   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Necklace   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Ring   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Necklace   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Ring   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Necklace   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Ring   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Necklace   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">Rates are rounded for display. Summon results are decided on the server.</span></p>
+<div class="gap"></div>
+<h2>Support Weapon Summon Rates</h2>
+<p><b>Rates by grade</b>  (base rate / actual average incl. pity)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Pity</b>  If no Legendary or higher appears in 79 pulls, pull 80 is a guaranteed Legendary. The count resets to 0 whenever a Legendary or higher appears.</p>
+<p>Weapons · armor · accessories have separate pity counts, each shared by Tank · DPS · Support.</p>
+<p><b>Mileage</b>  1 pt per pull, 1000 pts for Immortal Gear Selector</p>
+<h2>Equal odds for everything within the same grade</h2>
+<div class="gap"></div>
+<p><b>Individual rates</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Holy Tome   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Orb   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Harp   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Potion   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Flower   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Holy Tome   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Orb   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Harp   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Potion   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Flower   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Holy Tome   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Orb   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Harp   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Potion   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Flower   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Holy Tome   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Orb   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Harp   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Potion   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Flower   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Holy Tome   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Orb   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Harp   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Potion   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Flower   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Holy Tome   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Orb   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Harp   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Potion   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Flower   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Holy Tome   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Orb   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Harp   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Potion   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Flower   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Holy Tome   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Orb   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Harp   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Potion   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Flower   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Rates are rounded for display. Summon results are decided on the server.</span></p>
+<div class="gap"></div>
+<h2>Support Armor Summon Rates</h2>
+<p><b>Rates by grade</b>  (base rate / actual average incl. pity)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Pity</b>  If no Legendary or higher appears in 79 pulls, pull 80 is a guaranteed Legendary. The count resets to 0 whenever a Legendary or higher appears.</p>
+<p>Weapons · armor · accessories have separate pity counts, each shared by Tank · DPS · Support.</p>
+<p><b>Mileage</b>  1 pt per pull, 1000 pts for Immortal Gear Selector</p>
+<h2>Equal odds for everything within the same grade</h2>
+<div class="gap"></div>
+<p><b>Individual rates</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Cleric Robe   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Healer Gown   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Tailcoat   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Lab Coat   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Petal Dress   8%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Cleric Robe   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Healer Gown   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Tailcoat   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Lab Coat   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Petal Dress   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Cleric Robe   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Healer Gown   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Tailcoat   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Lab Coat   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Petal Dress   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Cleric Robe   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Healer Gown   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Tailcoat   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Lab Coat   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Petal Dress   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Cleric Robe   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Healer Gown   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Tailcoat   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Lab Coat   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Petal Dress   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Cleric Robe   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Healer Gown   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Tailcoat   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Lab Coat   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Petal Dress   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Cleric Robe   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Healer Gown   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Tailcoat   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Lab Coat   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Petal Dress   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Cleric Robe   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Healer Gown   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Tailcoat   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Lab Coat   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Petal Dress   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">Rates are rounded for display. Summon results are decided on the server.</span></p>
+<div class="gap"></div>
+<h2>Support Accessory Summon Rates</h2>
+<p><b>Rates by grade</b>  (base rate / actual average incl. pity)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>Pity</b>  If no Legendary or higher appears in 99 pulls, pull 100 is a guaranteed Legendary. The count resets to 0 whenever a Legendary or higher appears.</p>
+<p>Weapons · armor · accessories have separate pity counts, each shared by Tank · DPS · Support.</p>
+<p><b>Mileage</b>  1 pt per pull, 1000 pts for Immortal Gear Selector</p>
+<h2>Equal odds for everything within the same grade</h2>
+<div class="gap"></div>
+<p><b>Individual rates</b> (base)</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Earring   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">Common</span>  Brooch   20%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Earring   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">Uncommon</span>  Brooch   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Earring   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">Rare</span>  Brooch   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Earring   4%</p>
+<p>  <span class="c" style="--c:#a463ff">Epic</span>  Brooch   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Earring   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">Legendary</span>  Brooch   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Earring   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">Mythic</span>  Brooch   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Earring   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">Transcendent</span>  Brooch   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Earring   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">Immortal</span>  Brooch   0.025%</p>
 <div class="gap"></div>
 <p><span class="s">Rates are rounded for display. Summon results are decided on the server.</span></p>
 <div class="gap"></div>
@@ -505,6 +933,6 @@ footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-s
 <div class="gap"></div>
 <p><span class="s">Rates are rounded for display. Summon results are decided on the server.</span></p>
 </main>
-<footer>Mongle Tower · Updated 2026-12-14</footer>
+<footer>Mongle Tower · Updated 2026-12-29</footer>
 </body>
 </html>

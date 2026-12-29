@@ -4,8 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>確率情報 · モングルタワー</title>
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="alternate" hreflang="ko" href="../ko/odds.html">
 <link rel="alternate" hreflang="en" href="../en/odds.html">
 <link rel="alternate" hreflang="ja" href="../ja/odds.html">
@@ -18,6 +16,8 @@
 <link rel="alternate" hreflang="pt-BR" href="../pt/odds.html">
 <link rel="alternate" hreflang="de" href="../de/odds.html">
 <link rel="alternate" hreflang="fr" href="../fr/odds.html">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <style>
 :root{--bg:#fbf7ff;--card:#fff;--ink:#3a2a4a;--sub:#7d6c8e;--pink:#e0559a;--line:#eadff3}
 *{box-sizing:border-box}
@@ -36,7 +36,6 @@ main{max-width:880px;margin:16px auto;padding:22px 24px;background:var(--card);b
 h1{font-size:24px;line-height:1.35;margin:0 0 8px;color:var(--pink)}
 h2{font-size:18px;margin:14px 0 4px}
 p{margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
-html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 p.li{padding-left:1.1em;text-indent:-1.1em}
 .gap{height:10px}
 .c{color:var(--c);color:color-mix(in srgb,var(--c) 70%,#2a1240)}
@@ -45,6 +44,7 @@ p.li{padding-left:1.1em;text-indent:-1.1em}
 a{color:#7a3fbf}
 footer{max-width:880px;margin:0 auto 28px;padding:0 16px;color:var(--sub);font-size:13px}
 @media (max-width:520px){main{margin:10px 8px;padding:16px}h1{font-size:21px}}
+html[lang=ko] p,html[lang=ko] h1,html[lang=ko] h2{word-break:keep-all}
 body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI",Meiryo,system-ui,"Noto Sans JP",sans-serif}
 </style>
 </head>
@@ -62,7 +62,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI"
 <div class="gap"></div>
 <h2>装備召喚</h2>
 <p><span class="c" style="--c:#ffc94d">不滅 0.05%</span>  <span class="c" style="--c:#22d3b0">超越 0.25%</span>  <span class="c" style="--c:#ff4058">神話 0.9%</span>  <span class="c" style="--c:#ffb51e">伝説 2.5%</span>  <span class="c" style="--c:#a463ff">英雄 8%</span>  <span class="c" style="--c:#4f95ff">希少 17%</span>  <span class="c" style="--c:#62c94a">高級 31.3%</span>  <span class="c" style="--c:#a9a3b8">一般 40%</span></p>
-<p>伝説以上が出なければ80回目は伝説</p>
+<p>伝説以上が出なければ、武器 · 防具は80回目、アクセサリーは100回目に伝説</p>
 <div class="gap"></div>
 <h2>キャラクター召喚</h2>
 <p><span class="c" style="--c:#ffb51e">伝説 2%</span>  <span class="c" style="--c:#a463ff">英雄 8%</span>  <span class="c" style="--c:#4f95ff">希少 15%</span>  <span class="c" style="--c:#62c94a">高級 30%</span>  <span class="c" style="--c:#a9a3b8">一般 45%</span></p>
@@ -83,20 +83,72 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI"
 <p><span class="c" style="--c:#ffc94d">不滅 0.05%</span>  <span class="c" style="--c:#22d3b0">超越 0.25%</span>  <span class="c" style="--c:#ff4058">神話 0.9%</span>  <span class="c" style="--c:#ffb51e">伝説 2.5%</span>  <span class="c" style="--c:#a463ff">英雄 8%</span>  <span class="c" style="--c:#4f95ff">希少 17%</span>  <span class="c" style="--c:#62c94a">高級 31.3%</span>  <span class="c" style="--c:#a9a3b8">一般 40%</span></p>
 <div class="gap"></div>
 <h2>装備合成</h2>
-<p>同じ等級の装備を集めて、1つ上の等級の装備を1個作ります（種類はランダム）。</p>
-<p>失敗すると入れた装備の半分（切り捨て）が戻り、その等級の次の成功確率が上がります。</p>
+<p>等級と部位が同じ装備を集めて、1つ上の等級の装備を1個作ります。</p>
+<p>出る種類は、入れた装備のうちのどれかです。5個中3個が同じ種類なら、その種類が出る確率は60%です。</p>
+<p>失敗すると、入れた装備の半分（端数切り捨て）が多く入れた種類から順に戻り、次の成功確率が上がります。武器 · 防具 · アクセサリーは別々に上がります。</p>
 <div class="gap"></div>
-<p><span class="c" style="--c:#a9a3b8">一般</span> 3個 &gt; <span class="c" style="--c:#62c94a">高級</span>  成功 100%（失敗1回ごとに +10%、現在 100%）</p>
-<p><span class="c" style="--c:#62c94a">高級</span> 3個 &gt; <span class="c" style="--c:#4f95ff">希少</span>  成功 70%（失敗1回ごとに +10%、現在 70%）</p>
-<p><span class="c" style="--c:#4f95ff">希少</span> 4個 &gt; <span class="c" style="--c:#a463ff">英雄</span>  成功 50%（失敗1回ごとに +10%、現在 50%） · エッセンス 8 · 結晶 0</p>
-<p><span class="c" style="--c:#a463ff">英雄</span> 5個 &gt; <span class="c" style="--c:#ffb51e">伝説</span>  成功 30%（失敗1回ごとに +10%、現在 30%） · エッセンス 23 · 結晶 38</p>
-<p><span class="c" style="--c:#ffb51e">伝説</span> 5個 &gt; <span class="c" style="--c:#ff4058">神話</span>  成功 30%（失敗1回ごとに +10%、現在 30%） · エッセンス 38 · 結晶 150</p>
-<p><span class="c" style="--c:#ff4058">神話</span> 5個 &gt; <span class="c" style="--c:#22d3b0">超越</span>  成功 25%（失敗1回ごとに +10%、現在 25%） · エッセンス 113 · 結晶 450</p>
-<p><span class="c" style="--c:#22d3b0">超越</span> 5個 &gt; <span class="c" style="--c:#ffc94d">不滅</span>  成功 20%（失敗1回ごとに +10%、現在 20%） · エッセンス 300 · 結晶 1.13K</p>
+<p><span class="c" style="--c:#a9a3b8">一般</span> 3個 &gt; <span class="c" style="--c:#62c94a">高級</span>  成功 100%</p>
+<p><span class="c" style="--c:#62c94a">高級</span> 3個 &gt; <span class="c" style="--c:#4f95ff">希少</span>  成功 70% （失敗1回ごとに +30%）</p>
+<p><span class="c" style="--c:#4f95ff">希少</span> 4個 &gt; <span class="c" style="--c:#a463ff">英雄</span>  成功 50% （失敗1回ごとに +30%） · エッセンス 8 · 結晶 0</p>
+<p><span class="c" style="--c:#a463ff">英雄</span> 5個 &gt; <span class="c" style="--c:#ffb51e">伝説</span>  成功 30% （失敗1回ごとに +30%） · エッセンス 23 · 結晶 38</p>
+<p><span class="c" style="--c:#ffb51e">伝説</span> 5個 &gt; <span class="c" style="--c:#ff4058">神話</span>  成功 30% （失敗1回ごとに +30%） · エッセンス 38 · 結晶 150</p>
+<p><span class="c" style="--c:#ff4058">神話</span> 5個 &gt; <span class="c" style="--c:#22d3b0">超越</span>  成功 25% （失敗1回ごとに +30%） · エッセンス 113 · 結晶 450</p>
+<p><span class="c" style="--c:#22d3b0">超越</span> 5個 &gt; <span class="c" style="--c:#ffc94d">不滅</span>  成功 20% （失敗1回ごとに +30%） · エッセンス 300 · 結晶 1.13K</p>
 <div class="gap"></div>
-<p>作られる装備の部位：武器 40% · 防具 30% · アクセサリー 30%、種類は部位内で同確率</p>
+<p>一括合成では、ロックした装備とキューブを使った装備を除き、同じ種類が多いものから集めて不滅まで合成します。進化に使うエッセンスと結晶は残しておきます。</p>
 <div class="gap"></div>
-<h2>キャラクター召喚の確率</h2>
+<h2>キューブ</h2>
+<p>英雄等級以上の装備にオプションの行を付けます。下級は1行 · 中級は2行 · 上級から3行です。</p>
+<p>回すたびに、ロックしていない行が新しくなります。どの行も、書かれた数値の分だけ戦闘力が上がります。</p>
+<div class="gap"></div>
+<h2>等級が上がる確率（回すたびに）</h2>
+<p><span class="c" style="--c:#9aa0a6">下級</span> &gt; <span class="c" style="--c:#3d8bfd">中級</span>  8% · 30回以内に必ず上がります</p>
+<p><span class="c" style="--c:#3d8bfd">中級</span> &gt; <span class="c" style="--c:#a54ee0">上級</span>  3% · 90回以内に必ず上がります</p>
+<p><span class="c" style="--c:#a54ee0">上級</span> &gt; <span class="c" style="--c:#f5a623">最上級</span>  0.8% · 300回以内に必ず上がります</p>
+<div class="gap"></div>
+<p><b>キューブの数</b>  ロックなしは1個 · 1行ロックで2個 · 2行ロックで4個</p>
+<div class="gap"></div>
+<h2>1行がどれくらい強く出るか</h2>
+<p><span class="c" style="--c:#9aa0a6">下級</span>  +1,000~2,000 100.0%</p>
+<p><span class="c" style="--c:#3d8bfd">中級</span>  +1,000~2,000 63.0% · +2,000~3,000 37.0%</p>
+<p><span class="c" style="--c:#a54ee0">上級</span>  +1,000~2,000 48.1% · +2,000~3,000 28.2% · +3,000~4,000 23.7%</p>
+<p><span class="c" style="--c:#f5a623">最上級</span>  +1,000~2,000 39.7% · +2,000~3,000 23.3% · +3,000~4,000 19.6% · +4,000~5,000 17.5%</p>
+<div class="gap"></div>
+<h2>行の種類（1行ごと）</h2>
+<p>攻撃力  10%  (攻撃力が上がります)</p>
+<p>HP  10%  (HPが上がります)</p>
+<p>攻撃力とHP  10%  (攻撃力とHPが一緒に上がります)</p>
+<p>ボスへのダメージ  9%  (ボスには効果が1.5倍になります)</p>
+<p>特徴モンスターへのダメージ  9%  (特徴を持つモンスターには効果が1.5倍になります)</p>
+<p>スキルダメージ  9%  (スキルがもっと強くなります)</p>
+<p>会心ダメージ  9%  (会心がもっと強くなります)</p>
+<p>通常攻撃ダメージ  8%  (通常攻撃がもっと強くなります)</p>
+<p>有利属性へのダメージ  8%  (有利な属性の相手にもっと強くなります)</p>
+<p>回復量とシールド  6%  (回復量とシールドが増えます)</p>
+<p>被ダメージ軽減  8%  (攻撃を受けたときのダメージが減ります)</p>
+<p>闘技場でのダメージ  4%  (闘技場では効果が2.5倍になります)</p>
+<div class="gap"></div>
+<p><b>パーティーバフの行</b>  上級から、1行ごとに4%の確率で上の行の代わりに出ます（6種類とも同じ確率 · 戦闘力 +500〜2,500）。同じバフは1つだけ発動し、闘技場では戦闘力だけ上がります</p>
+<p>鷹の目  0.67%  （3人全員 会心率+10%）</p>
+<p>風の靴  0.67%  （3人全員 攻撃速度+10%）</p>
+<p>巨人の心臓  0.67%  （3人全員 最大HP+20%）</p>
+<p>鋼鉄の肌  0.67%  （3人全員 被ダメージ-10%）</p>
+<p>星の知恵  0.67%  （3人全員 スキルダメージ+15%）</p>
+<p>素早い砂時計  0.67%  （3人全員 クールタイム-10%）</p>
+<div class="gap"></div>
+<h2>黄金ゴブリン</h2>
+<p>ゲームを開いて狩りをしている間、5〜15分ごとに1回（平均10分 · 倍速ならその分早く）· 1日最大10体</p>
+<p>ボス·強化の階、無限の塔、神殿、オフライン報酬には出ません</p>
+<p>体力はその階のモンスターと同じで、攻撃も逃走もしません</p>
+<div class="gap"></div>
+<p>倒すともらえるもの</p>
+<p class="li">· ゴールド 100%（ボス5体分）</p>
+<p class="li">· 素材はひとつずつ別に抽選：強化石 60% · 属性石 50% · 精錬石 40% · エッセンス 40% · 成長の実 30% · 古代の欠片 30% · 結晶 30%</p>
+<p>  （量はその階で20分狩りをして得られる分）</p>
+<p class="li">· ジェム50個 5%</p>
+<p class="li">· 装備1個 3%（<span class="c" style="--c:#ffb51e">伝説 5%</span>  <span class="c" style="--c:#a463ff">英雄 25%</span>  <span class="c" style="--c:#4f95ff">希少 70%</span>）</p>
+<div class="gap"></div>
+<h2>タンク召喚 確率</h2>
 <p><b>等級別確率</b>  （基本確率 / 天井込みの実際の平均）</p>
 <p>  <span class="c" style="--c:#a9a3b8">一般</span>   45%   /   44.77%</p>
 <p>  <span class="c" style="--c:#62c94a">高級</span>   30%   /   29.85%</p>
@@ -104,40 +156,95 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI"
 <p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.96%</p>
 <p>  <span class="c" style="--c:#ffb51e">伝説</span>   2%   /   2.5%</p>
 <div class="gap"></div>
-<p><b>天井</b>  79回の間に伝説以上が出なければ、80回目は伝説確定。伝説以上が出ると0から数え直し</p>
+<p><b>天井</b>  79回の間に伝説以上が出なければ、80回目は必ず伝説です。伝説以上が出ると0から数え直します。</p>
+<p>天井の回数は、タンク · アタッカー · サポーターの召喚で共通です。</p>
 <p><b>マイレージ</b>  1回1点、300点で伝説キャラクター選択券</p>
 <p><b>同じ等級内では均等</b> · 所持キャラは突破 +1</p>
 <div class="gap"></div>
 <p><b>個別確率</b>（基本）</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ルーク   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ミナ   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  トト   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  シルヴィ   9%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ルル   9%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  エリン   6%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  カヤ   6%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  バウ   6%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  ベラ   6%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  マリン   6%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  アイビー   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  イグニス   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  ドダム   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  アルテ   3%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  ナヤ   3%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  シルフィア   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  カエン   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  ロカ   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  セレナ   1.6%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  シリン   1.6%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  シエル   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  イフリア   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  テラ   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  アルジェン   0.4%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ノクス   0.4%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ルーク (守護者)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  バウ (守護者)   15%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ボリ (聖騎士)   15%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  イグニス (狂戦士)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ドゥリ (斧戦士)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ホヤ (格闘家)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  カエン (狂戦士)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  モル (斧戦士)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  フローレン (聖騎士)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ウンビ (格闘家)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  アルジェン (守護者)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  フリーダ (狂戦士)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  グラニット (斧戦士)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  アルドリック (聖騎士)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ミル (格闘家)   0.4%</p>
 <div class="gap"></div>
 <p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
 <div class="gap"></div>
-<h2>装備召喚の確率</h2>
+<h2>アタッカー召喚 確率</h2>
+<p><b>等級別確率</b>  （基本確率 / 天井込みの実際の平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>天井</b>  79回の間に伝説以上が出なければ、80回目は必ず伝説です。伝説以上が出ると0から数え直します。</p>
+<p>天井の回数は、タンク · アタッカー · サポーターの召喚で共通です。</p>
+<p><b>マイレージ</b>  1回1点、300点で伝説キャラクター選択券</p>
+<p><b>同じ等級内では均等</b> · 所持キャラは突破 +1</p>
+<div class="gap"></div>
+<p><b>個別確率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  トト (狩人)   22.5%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ミナ (魔法使い)   22.5%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  カヤ (暗殺者)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  エリン (射手)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  マリン (魔法使い)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ナヤ (暗殺者)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  アルテ (射手)   5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  アイビー (呪術師)   5%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ロカ (狩人)   4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  シリン (呪術師)   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ノクス (暗殺者)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ヘソル (狩人)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  シエル (射手)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  イフリア (魔法使い)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  サハラ (呪術師)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
+<div class="gap"></div>
+<h2>サポーター召喚 確率</h2>
+<p><b>等級別確率</b>  （基本確率 / 天井込みの実際の平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>   45%   /   44.77%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   30%   /   29.85%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>   15%   /   14.92%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.96%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>   2%   /   2.5%</p>
+<div class="gap"></div>
+<p><b>天井</b>  79回の間に伝説以上が出なければ、80回目は必ず伝説です。伝説以上が出ると0から数え直します。</p>
+<p>天井の回数は、タンク · アタッカー · サポーターの召喚で共通です。</p>
+<p><b>マイレージ</b>  1回1点、300点で伝説キャラクター選択券</p>
+<p><b>同じ等級内では均等</b> · 所持キャラは突破 +1</p>
+<div class="gap"></div>
+<p><b>個別確率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ルル (治癒師)   45%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ベラ (司祭)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  メロ (吟遊詩人)   10%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ボグル (錬金術師)   10%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ドダム (治癒師)   7.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  デイジー (妖精)   7.5%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  シルフィア (司祭)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  カンタ (吟遊詩人)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  セージ (錬金術師)   2%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  チョロン (妖精)   2%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  テラ (司祭)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  フィニア (治癒師)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  セイレン (吟遊詩人)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  エリクシア (錬金術師)   0.4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ティターニア (妖精)   0.4%</p>
+<div class="gap"></div>
+<p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
+<div class="gap"></div>
+<h2>タンク用武器召喚 確率</h2>
 <p><b>等級別確率</b>  （基本確率 / 天井込みの実際の平均）</p>
 <p>  <span class="c" style="--c:#a9a3b8">一般</span>   40%   /   39.92%</p>
 <p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.24%</p>
@@ -148,143 +255,464 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI"
 <p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
 <p>  <span class="c" style="--c:#ffc94d">不滅</span>   0.05%   /   0.05%</p>
 <div class="gap"></div>
-<p><b>天井</b>  79回の間に伝説以上が出なければ、80回目は伝説確定。伝説以上が出ると0から数え直し</p>
+<p><b>天井</b>  79回の間に伝説以上が出なければ、80回目は必ず伝説です。伝説以上が出ると0から数え直します。</p>
+<p>天井の回数は、武器 · 防具 · アクセサリーは別々に、タンク · アタッカー · サポーターは共通で数えます。</p>
 <p><b>マイレージ</b>  1回1点、1000点で不滅装備選択券</p>
-<p><b>部位</b>  武器 40% · 防具 30% · アクセサリー 30%  · 部位内で種類は均等</p>
+<h2>同じ等級の中ではすべて同じ確率</h2>
 <div class="gap"></div>
 <p><b>個別確率</b>（基本）</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  剣（一般）   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  大剣（一般）   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  短剣（一般）   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  手裏剣（一般）   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  弓（一般）   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  クロスボウ（一般）   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  杖（一般）   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ワンド（一般）   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  オーブ（一般）   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  聖典（一般）   1.6%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ローブ（一般）   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  布の鎧（一般）   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  チェインメイル（一般）   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  指輪（一般）   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ネックレス（一般）   4%</p>
-<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ブレスレット（一般）   4%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  剣（高級）   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  大剣（高級）   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  短剣（高級）   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  手裏剣（高級）   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  弓（高級）   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  クロスボウ（高級）   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  杖（高級）   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  ワンド（高級）   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  オーブ（高級）   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  聖典（高級）   1.25%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  ローブ（高級）   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  布の鎧（高級）   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  チェインメイル（高級）   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  指輪（高級）   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  ネックレス（高級）   3.13%</p>
-<p>  <span class="c" style="--c:#62c94a">高級</span>  ブレスレット（高級）   3.13%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  剣（希少）   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  大剣（希少）   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  短剣（希少）   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  手裏剣（希少）   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  弓（希少）   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  クロスボウ（希少）   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  杖（希少）   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  ワンド（希少）   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  オーブ（希少）   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  聖典（希少）   0.68%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  ローブ（希少）   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  布の鎧（希少）   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  チェインメイル（希少）   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  指輪（希少）   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  ネックレス（希少）   1.7%</p>
-<p>  <span class="c" style="--c:#4f95ff">希少</span>  ブレスレット（希少）   1.7%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  剣（英雄）   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  大剣（英雄）   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  短剣（英雄）   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  手裏剣（英雄）   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  弓（英雄）   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  クロスボウ（英雄）   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  杖（英雄）   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  ワンド（英雄）   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  オーブ（英雄）   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  聖典（英雄）   0.32%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  ローブ（英雄）   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  布の鎧（英雄）   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  チェインメイル（英雄）   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  指輪（英雄）   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  ネックレス（英雄）   0.8%</p>
-<p>  <span class="c" style="--c:#a463ff">英雄</span>  ブレスレット（英雄）   0.8%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  剣（伝説）   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  大剣（伝説）   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  短剣（伝説）   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  手裏剣（伝説）   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  弓（伝説）   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  クロスボウ（伝説）   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  杖（伝説）   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ワンド（伝説）   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  オーブ（伝説）   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  聖典（伝説）   0.1%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ローブ（伝説）   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  布の鎧（伝説）   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  チェインメイル（伝説）   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  指輪（伝説）   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ネックレス（伝説）   0.25%</p>
-<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ブレスレット（伝説）   0.25%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  剣（神話）   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  大剣（神話）   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  短剣（神話）   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  手裏剣（神話）   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  弓（神話）   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  クロスボウ（神話）   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  杖（神話）   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  ワンド（神話）   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  オーブ（神話）   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  聖典（神話）   0.036%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  ローブ（神話）   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  布の鎧（神話）   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  チェインメイル（神話）   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  指輪（神話）   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  ネックレス（神話）   0.09%</p>
-<p>  <span class="c" style="--c:#ff4058">神話</span>  ブレスレット（神話）   0.09%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  剣（超越）   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  大剣（超越）   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  短剣（超越）   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  手裏剣（超越）   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  弓（超越）   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  クロスボウ（超越）   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  杖（超越）   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  ワンド（超越）   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  オーブ（超越）   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  聖典（超越）   0.01%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  ローブ（超越）   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  布の鎧（超越）   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  チェインメイル（超越）   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  指輪（超越）   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  ネックレス（超越）   0.025%</p>
-<p>  <span class="c" style="--c:#22d3b0">超越</span>  ブレスレット（超越）   0.025%</p>
-<p>  <span class="c" style="--c:#ffc94d">不滅</span>  剣（不滅）   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不滅</span>  大剣（不滅）   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不滅</span>  短剣（不滅）   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不滅</span>  手裏剣（不滅）   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不滅</span>  弓（不滅）   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不滅</span>  クロスボウ（不滅）   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不滅</span>  杖（不滅）   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ワンド（不滅）   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不滅</span>  オーブ（不滅）   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不滅</span>  聖典（不滅）   0.002%</p>
-<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ローブ（不滅）   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">不滅</span>  布の鎧（不滅）   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">不滅</span>  チェインメイル（不滅）   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">不滅</span>  指輪（不滅）   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ネックレス（不滅）   0.005%</p>
-<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ブレスレット（不滅）   0.005%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  剣   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  大剣   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  斧   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  盾   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ガントレット   8%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  剣   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  大剣   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  斧   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  盾   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ガントレット   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  剣   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  大剣   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  斧   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  盾   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ガントレット   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  剣   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  大剣   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  斧   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  盾   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ガントレット   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  剣   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  大剣   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  斧   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  盾   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ガントレット   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  剣   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  大剣   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  斧   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  盾   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  ガントレット   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  剣   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  大剣   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  斧   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  盾   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  ガントレット   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  剣   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  大剣   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  斧   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  盾   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ガントレット   0.01%</p>
 <div class="gap"></div>
 <p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
 <div class="gap"></div>
-<h2>遺物召喚の確率</h2>
+<h2>タンク用防具召喚 確率</h2>
+<p><b>等級別確率</b>  （基本確率 / 天井込みの実際の平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>天井</b>  79回の間に伝説以上が出なければ、80回目は必ず伝説です。伝説以上が出ると0から数え直します。</p>
+<p>天井の回数は、武器 · 防具 · アクセサリーは別々に、タンク · アタッカー · サポーターは共通で数えます。</p>
+<p><b>マイレージ</b>  1回1点、1000点で不滅装備選択券</p>
+<h2>同じ等級の中ではすべて同じ確率</h2>
+<div class="gap"></div>
+<p><b>個別確率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  板金鎧   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  毛皮の鎧   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ドワーフの重鎧   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  聖騎士の鎧   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  道着   8%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  板金鎧   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  毛皮の鎧   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ドワーフの重鎧   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  聖騎士の鎧   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  道着   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  板金鎧   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  毛皮の鎧   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ドワーフの重鎧   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  聖騎士の鎧   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  道着   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  板金鎧   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  毛皮の鎧   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ドワーフの重鎧   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  聖騎士の鎧   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  道着   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  板金鎧   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  毛皮の鎧   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ドワーフの重鎧   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  聖騎士の鎧   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  道着   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  板金鎧   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  毛皮の鎧   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  ドワーフの重鎧   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  聖騎士の鎧   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  道着   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  板金鎧   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  毛皮の鎧   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  ドワーフの重鎧   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  聖騎士の鎧   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  道着   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  板金鎧   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  毛皮の鎧   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ドワーフの重鎧   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  聖騎士の鎧   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  道着   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
+<div class="gap"></div>
+<h2>タンク用アクセサリー召喚 確率</h2>
+<p><b>等級別確率</b>  （基本確率 / 天井込みの実際の平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>天井</b>  99回の間に伝説以上が出なければ、100回目は必ず伝説です。伝説以上が出ると0から数え直します。</p>
+<p>天井の回数は、武器 · 防具 · アクセサリーは別々に、タンク · アタッカー · サポーターは共通で数えます。</p>
+<p><b>マイレージ</b>  1回1点、1000点で不滅装備選択券</p>
+<h2>同じ等級の中ではすべて同じ確率</h2>
+<div class="gap"></div>
+<p><b>個別確率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ブレスレット   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ベルト   20%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ブレスレット   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ベルト   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ブレスレット   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ベルト   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ブレスレット   4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ベルト   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ブレスレット   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ベルト   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  ブレスレット   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  ベルト   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  ブレスレット   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  ベルト   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ブレスレット   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ベルト   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
+<div class="gap"></div>
+<h2>アタッカー用武器召喚 確率</h2>
+<p><b>等級別確率</b>  （基本確率 / 天井込みの実際の平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>天井</b>  79回の間に伝説以上が出なければ、80回目は必ず伝説です。伝説以上が出ると0から数え直します。</p>
+<p>天井の回数は、武器 · 防具 · アクセサリーは別々に、タンク · アタッカー · サポーターは共通で数えます。</p>
+<p><b>マイレージ</b>  1回1点、1000点で不滅装備選択券</p>
+<h2>同じ等級の中ではすべて同じ確率</h2>
+<div class="gap"></div>
+<p><b>個別確率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  短剣   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  クロスボウ   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  弓   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  杖   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ワンド   8%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  短剣   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  クロスボウ   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  弓   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  杖   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ワンド   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  短剣   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  クロスボウ   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  弓   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  杖   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ワンド   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  短剣   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  クロスボウ   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  弓   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  杖   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ワンド   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  短剣   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  クロスボウ   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  弓   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  杖   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ワンド   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  短剣   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  クロスボウ   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  弓   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  杖   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  ワンド   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  短剣   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  クロスボウ   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  弓   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  杖   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  ワンド   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  短剣   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  クロスボウ   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  弓   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  杖   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ワンド   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
+<div class="gap"></div>
+<h2>アタッカー用防具召喚 確率</h2>
+<p><b>等級別確率</b>  （基本確率 / 天井込みの実際の平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>天井</b>  79回の間に伝説以上が出なければ、80回目は必ず伝説です。伝説以上が出ると0から数え直します。</p>
+<p>天井の回数は、武器 · 防具 · アクセサリーは別々に、タンク · アタッカー · サポーターは共通で数えます。</p>
+<p><b>マイレージ</b>  1回1点、1000点で不滅装備選択券</p>
+<h2>同じ等級の中ではすべて同じ確率</h2>
+<div class="gap"></div>
+<p><b>個別確率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  影の装束   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  狩猟コート   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  風の衣   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  星のローブ   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  呪術の羽織   8%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  影の装束   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  狩猟コート   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  風の衣   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  星のローブ   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  呪術の羽織   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  影の装束   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  狩猟コート   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  風の衣   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  星のローブ   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  呪術の羽織   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  影の装束   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  狩猟コート   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  風の衣   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  星のローブ   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  呪術の羽織   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  影の装束   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  狩猟コート   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  風の衣   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  星のローブ   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  呪術の羽織   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  影の装束   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  狩猟コート   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  風の衣   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  星のローブ   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  呪術の羽織   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  影の装束   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  狩猟コート   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  風の衣   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  星のローブ   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  呪術の羽織   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  影の装束   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  狩猟コート   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  風の衣   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  星のローブ   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  呪術の羽織   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
+<div class="gap"></div>
+<h2>アタッカー用アクセサリー召喚 確率</h2>
+<p><b>等級別確率</b>  （基本確率 / 天井込みの実際の平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>天井</b>  99回の間に伝説以上が出なければ、100回目は必ず伝説です。伝説以上が出ると0から数え直します。</p>
+<p>天井の回数は、武器 · 防具 · アクセサリーは別々に、タンク · アタッカー · サポーターは共通で数えます。</p>
+<p><b>マイレージ</b>  1回1点、1000点で不滅装備選択券</p>
+<h2>同じ等級の中ではすべて同じ確率</h2>
+<div class="gap"></div>
+<p><b>個別確率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  指輪   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ネックレス   20%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  指輪   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ネックレス   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  指輪   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ネックレス   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  指輪   4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ネックレス   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  指輪   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ネックレス   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  指輪   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  ネックレス   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  指輪   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  ネックレス   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  指輪   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ネックレス   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
+<div class="gap"></div>
+<h2>サポーター用武器召喚 確率</h2>
+<p><b>等級別確率</b>  （基本確率 / 天井込みの実際の平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>天井</b>  79回の間に伝説以上が出なければ、80回目は必ず伝説です。伝説以上が出ると0から数え直します。</p>
+<p>天井の回数は、武器 · 防具 · アクセサリーは別々に、タンク · アタッカー · サポーターは共通で数えます。</p>
+<p><b>マイレージ</b>  1回1点、1000点で不滅装備選択券</p>
+<h2>同じ等級の中ではすべて同じ確率</h2>
+<div class="gap"></div>
+<p><b>個別確率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  聖典   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  オーブ   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ハープ   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ポーション   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  花   8%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  聖典   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  オーブ   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ハープ   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ポーション   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  花   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  聖典   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  オーブ   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ハープ   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ポーション   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  花   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  聖典   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  オーブ   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ハープ   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ポーション   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  花   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  聖典   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  オーブ   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ハープ   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ポーション   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  花   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  聖典   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  オーブ   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  ハープ   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  ポーション   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  花   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  聖典   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  オーブ   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  ハープ   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  ポーション   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  花   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  聖典   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  オーブ   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ハープ   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ポーション   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  花   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
+<div class="gap"></div>
+<h2>サポーター用防具召喚 確率</h2>
+<p><b>等級別確率</b>  （基本確率 / 天井込みの実際の平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>   40%   /   39.92%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.24%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>   17%   /   16.97%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.98%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>   2.5%   /   2.69%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>天井</b>  79回の間に伝説以上が出なければ、80回目は必ず伝説です。伝説以上が出ると0から数え直します。</p>
+<p>天井の回数は、武器 · 防具 · アクセサリーは別々に、タンク · アタッカー · サポーターは共通で数えます。</p>
+<p><b>マイレージ</b>  1回1点、1000点で不滅装備選択券</p>
+<h2>同じ等級の中ではすべて同じ確率</h2>
+<div class="gap"></div>
+<p><b>個別確率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  司祭服   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  治癒師のガウン   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  燕尾服   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  研究者の白衣   8%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  花びらの衣   8%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  司祭服   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  治癒師のガウン   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  燕尾服   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  研究者の白衣   6.26%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  花びらの衣   6.26%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  司祭服   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  治癒師のガウン   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  燕尾服   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  研究者の白衣   3.4%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  花びらの衣   3.4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  司祭服   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  治癒師のガウン   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  燕尾服   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  研究者の白衣   1.6%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  花びらの衣   1.6%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  司祭服   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  治癒師のガウン   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  燕尾服   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  研究者の白衣   0.5%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  花びらの衣   0.5%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  司祭服   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  治癒師のガウン   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  燕尾服   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  研究者の白衣   0.18%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  花びらの衣   0.18%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  司祭服   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  治癒師のガウン   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  燕尾服   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  研究者の白衣   0.05%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  花びらの衣   0.05%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  司祭服   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  治癒師のガウン   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  燕尾服   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  研究者の白衣   0.01%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  花びらの衣   0.01%</p>
+<div class="gap"></div>
+<p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
+<div class="gap"></div>
+<h2>サポーター用アクセサリー召喚 確率</h2>
+<p><b>等級別確率</b>  （基本確率 / 天井込みの実際の平均）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>   40%   /   39.96%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>   31.3%   /   31.27%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>   17%   /   16.98%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>   8%   /   7.99%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>   2.5%   /   2.59%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>   0.9%   /   0.9%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>   0.25%   /   0.25%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>   0.05%   /   0.05%</p>
+<div class="gap"></div>
+<p><b>天井</b>  99回の間に伝説以上が出なければ、100回目は必ず伝説です。伝説以上が出ると0から数え直します。</p>
+<p>天井の回数は、武器 · 防具 · アクセサリーは別々に、タンク · アタッカー · サポーターは共通で数えます。</p>
+<p><b>マイレージ</b>  1回1点、1000点で不滅装備選択券</p>
+<h2>同じ等級の中ではすべて同じ確率</h2>
+<div class="gap"></div>
+<p><b>個別確率</b>（基本）</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  イヤリング   20%</p>
+<p>  <span class="c" style="--c:#a9a3b8">一般</span>  ブローチ   20%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  イヤリング   15.65%</p>
+<p>  <span class="c" style="--c:#62c94a">高級</span>  ブローチ   15.65%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  イヤリング   8.5%</p>
+<p>  <span class="c" style="--c:#4f95ff">希少</span>  ブローチ   8.5%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  イヤリング   4%</p>
+<p>  <span class="c" style="--c:#a463ff">英雄</span>  ブローチ   4%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  イヤリング   1.25%</p>
+<p>  <span class="c" style="--c:#ffb51e">伝説</span>  ブローチ   1.25%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  イヤリング   0.45%</p>
+<p>  <span class="c" style="--c:#ff4058">神話</span>  ブローチ   0.45%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  イヤリング   0.125%</p>
+<p>  <span class="c" style="--c:#22d3b0">超越</span>  ブローチ   0.125%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  イヤリング   0.025%</p>
+<p>  <span class="c" style="--c:#ffc94d">不滅</span>  ブローチ   0.025%</p>
+<div class="gap"></div>
+<p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
+<div class="gap"></div>
+<h2>遺物召喚 確率</h2>
 <p><b>等級別確率</b>  （基本 / 残り数 / 現在の確率 / 1個あたり現在）</p>
 <p>  <span class="c" style="--c:#a9a3b8">一般</span>   50%  /  24個  /  50%  /  2.08%</p>
 <p>  <span class="c" style="--c:#4f95ff">希少</span>   30%  /  20個  /  30%  /  1.5%</p>
@@ -395,7 +823,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI"
 <div class="gap"></div>
 <p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
 <div class="gap"></div>
-<h2>ペット召喚の確率</h2>
+<h2>ペット召喚 確率</h2>
 <p><b>等級別確率</b>  （基本 / 残り数 / 現在の確率 / 1個あたり現在）</p>
 <p>  <span class="c" style="--c:#a9a3b8">一般</span>   50%  /  30個  /  50%  /  1.67%</p>
 <p>  <span class="c" style="--c:#4f95ff">希少</span>   30%  /  24個  /  30%  /  1.25%</p>
@@ -506,6 +934,6 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Hiragino Sans","Yu Gothic UI"
 <div class="gap"></div>
 <p><span class="s">確率は小数点以下を四捨五入して表示しています。召喚結果はサーバーで決まります。</span></p>
 </main>
-<footer>モングルタワー · 更新 2026-12-14</footer>
+<footer>モングルタワー · 更新 2026-12-29</footer>
 </body>
 </html>
