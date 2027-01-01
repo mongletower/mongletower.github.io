@@ -41,9 +41,9 @@ h2{font-size:21px;line-height:1.3;margin:0 0 6px;color:var(--pink);text-wrap:bal
 #bar{height:9px;margin:0 8px 9px;border-radius:99px;background:#efe5f7;overflow:hidden}
 #bar i{display:block;height:100%;width:100%;border-radius:99px;background:linear-gradient(90deg,#c69cf0,#8a55c4)}
 .gw{position:relative;width:min(100%,calc(100vh - 150px));min-width:min(100%,300px);margin:0 auto}
-.g{position:relative;display:grid;grid-template-columns:repeat(var(--n,4),1fr);gap:4px;aspect-ratio:1}
-.g button{position:relative;padding:5%;border-radius:22%/22%;background:#f4edfb;min-width:0;transition:opacity .35s ease}
-.g img{display:block;width:100%;height:100%;object-fit:contain;pointer-events:none;-webkit-user-select:none;user-select:none}
+.g{position:relative;display:grid;grid-template-columns:repeat(var(--n,4),minmax(0,1fr));gap:4px}
+.g button{position:relative;display:block;width:100%;padding:0 0 100%;height:0;border-radius:22%/22%;background:#f4edfb;min-width:0;transition:opacity .35s ease}
+.g img{position:absolute;left:5%;top:5%;width:90%;height:90%;object-fit:contain;pointer-events:none;-webkit-user-select:none;user-select:none}
 .kf{transform:scaleX(-1)}
 .ks{transform:scale(.76)}
 .kh{filter:hue-rotate(75deg)}
@@ -64,8 +64,8 @@ h2{font-size:21px;line-height:1.3;margin:0 0 6px;color:var(--pink);text-wrap:bal
 .rs{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:12px 0 10px}
 .rs div{min-width:0;line-height:1.35}
 .rs span{display:block;font-size:13.5px;font-weight:700;color:var(--sub)}
-.rs i{position:relative;display:block;margin:4px auto;max-width:130px;aspect-ratio:1;border-radius:24%;background:#f4edfb;padding:8%}
-.rs img{display:block;width:100%;height:100%;object-fit:contain}
+.rs i{position:relative;display:block;margin:4px auto;width:min(100%,130px);aspect-ratio:1;border-radius:24%;background:#f4edfb}
+.rs img{position:absolute;left:8%;top:8%;width:84%;height:84%;object-fit:contain}
 .rs em{position:absolute;right:-3px;top:-4px;font:800 11px/1 system-ui,sans-serif;background:#f5a81d;color:#fff;border-radius:99px;padding:4px 7px}
 .rs b{font-size:17px;font-variant-numeric:tabular-nums}
 .tt{font-size:42px;font-weight:900;line-height:1.15;color:var(--ink);font-variant-numeric:tabular-nums}
